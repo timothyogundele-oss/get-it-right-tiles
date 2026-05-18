@@ -3,7 +3,7 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Marquee } from "@/components/site/Marquee";
 import { DatasheetForm } from "@/components/site/DatasheetForm";
-import { collections, getCollection } from "@/data/collections";
+import { collections, getCollection, type Collection } from "@/data/collections";
 
 export const Route = createFileRoute("/collections/$slug")({
   loader: ({ params }) => {
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/collections/$slug")({
 });
 
 function CollectionDetail() {
-  const { collection: c } = Route.useLoaderData();
+  const { collection: c } = Route.useLoaderData() as { collection: Collection };
 
   const others = collections.filter((x) => x.slug !== c.slug).slice(0, 3);
 
