@@ -1,10 +1,12 @@
+import { Link } from "@tanstack/react-router";
+
 const collections = [
-  { name: "Pietra", desc: "Stone effect", formats: "600×600 · 1200×600 · 1200×1200" },
-  { name: "Marmo", desc: "Marble effect", formats: "600×1200 · 800×800" },
-  { name: "Travertino", desc: "Travertine effect", formats: "600×600 · 1200×600" },
-  { name: "Cemento", desc: "Concrete effect", formats: "600×600 · 1200×600" },
-  { name: "Legno", desc: "Wood effect", formats: "200×1200 · 150×900" },
-  { name: "Maxima", desc: "Large-format slab", formats: "1600×3200 (6 mm)" },
+  { slug: "pietra", name: "Pietra", desc: "Stone effect", formats: "600×600 · 1200×600 · 1200×1200" },
+  { slug: "marmo", name: "Marmo", desc: "Marble effect", formats: "600×1200 · 800×800" },
+  { slug: "travertino", name: "Travertino", desc: "Travertine effect", formats: "600×600 · 1200×600" },
+  { slug: "cemento", name: "Cemento", desc: "Concrete effect", formats: "600×600 · 1200×600" },
+  { slug: "legno", name: "Legno", desc: "Wood effect", formats: "200×1200 · 150×900" },
+  { slug: "maxima", name: "Maxima", desc: "Large-format slab", formats: "1600×3200 (6 mm)" },
 ];
 
 export function Collections() {
@@ -29,9 +31,10 @@ export function Collections() {
 
         <div className="mt-16 grid gap-px bg-border md:grid-cols-3">
           {collections.map((c, i) => (
-            <a
+            <Link
               key={c.name}
-              href="#contact"
+              to="/collections/$slug"
+              params={{ slug: c.slug }}
               className="group flex items-end justify-between gap-6 bg-bone p-8 transition-colors hover:bg-background md:p-10"
             >
               <div>
@@ -50,7 +53,7 @@ export function Collections() {
               >
                 →
               </span>
-            </a>
+            </Link>
           ))}
         </div>
       </div>

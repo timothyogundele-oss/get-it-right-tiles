@@ -13,7 +13,7 @@ export function Nav() {
         </Link>
 
         <nav className="hidden items-center gap-9 text-[13px] font-medium text-ink-foreground/85 md:flex">
-          <a href="#collections" className="hover:text-ink-foreground">Collections</a>
+          <Link to="/collections" className="hover:text-ink-foreground">Collections</Link>
           <a href="#projects" className="hover:text-ink-foreground">Reference Projects</a>
           <a href="#specification" className="hover:text-ink-foreground">Specification</a>
           <a href="#heritage" className="hover:text-ink-foreground">Heritage</a>
