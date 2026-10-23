@@ -3,7 +3,8 @@ import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { Marquee } from "@/components/site/Marquee";
 import { DatasheetForm } from "@/components/site/DatasheetForm";
-import { collections, getCollection, type Collection } from "@/data/collections";
+import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
+import { collections, getCollection, type Collection, CATALOGUE_PDF, TECH_SPEC_PDF } from "@/data/collections";
 
 export const Route = createFileRoute("/collections/$slug")({
   loader: ({ params }) => {
@@ -16,15 +17,14 @@ export const Route = createFileRoute("/collections/$slug")({
     if (!c) return { meta: [{ title: "Collection — CDK" }] };
     return {
       meta: [
-        { title: `${c.name} — ${c.effect} porcelain · CDK` },
+        { title: `${c.name} Collection — CDK Porcelain Tiles` },
         {
           name: "description",
-          content: `${c.name} by CDK: ${c.tagline} Rectified porcelain, ≤ 0.5% absorption, EN 14411 / ISO 13006.`,
+          content: `${c.name} by CDK Integrated Industries: ${c.tagline} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.`,
         },
-        { property: "og:title", content: `${c.name} — CDK ${c.effect}` },
+        { property: "og:title", content: `${c.name} Collection — CDK` },
         { property: "og:description", content: c.tagline },
-        { property: "og:image", content: c.cover },
-        { name: "twitter:image", content: c.cover },
+        { property: "og:type", content: "website" },
       ],
     };
   },
@@ -64,11 +64,15 @@ function CollectionDetail() {
 
       {/* Hero */}
       <section className="relative isolate min-h-[78vh] w-full overflow-hidden bg-ink text-ink-foreground">
-        <img
-          src={c.cover}
-          alt={`${c.name} ${c.effect}, CDK porcelain`}
-          className="absolute inset-0 h-full w-full object-cover opacity-[0.45]"
-        />
+        {c.cover ? (
+          <img
+            src={c.cover}
+            alt={`${c.name} ${c.effect}, CDK porcelain`}
+            className="absolute inset-0 h-full w-full object-cover opacity-[0.45]"
+          />
+        ) : (
+          <div className="absolute inset-0 bg-ink" />
+        )}
         <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink/90" />
 
         <div className="relative z-10 max-frame container-edge flex min-h-[78vh] flex-col justify-end pb-16 pt-40">
@@ -116,12 +120,63 @@ function CollectionDetail() {
         </div>
       </section>
 
-      {/* Finishes */}
+      {/* Product gallery — images pending; labelled placeholders keep the layout honest */}
       <section className="bg-surface py-24 text-surface-foreground">
+        <div className="max-frame container-edge">
+          <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="eyebrow">02 — Product Gallery</p>
+              <h2 className="mt-6 font-display text-[clamp(1.75rem,3vw,2.5rem)]">
+                {c.name} in place.
+              </h2>
+            </div>
+            <p className="max-w-sm text-[13px] leading-relaxed text-muted-foreground">
+              Product photography to be inserted from the official CDK shoot. Layouts below
+              hold the intended image size for each reference.
+            </p>
+          </div>
+
+          {c.products.length > 0 ? (
+            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {c.products.slice(0, 6).map((p) => (
+                <figure key={`${p.name}-${p.size}-${p.finish}`}>
+                  <ImagePlaceholder
+                    label={`${p.name} · ${p.size} · ${p.finish}`}
+                    ratio="4 / 3"
+                  />
+                  <figcaption className="mt-4 flex items-baseline justify-between gap-4">
+                    <span className="font-display text-xl leading-none">{p.name}</span>
+                    <span className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                      {p.size} · {p.finish}
+                    </span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          ) : (
+            <div className="mt-12 grid gap-6 sm:grid-cols-3">
+              <ImagePlaceholder label={`${c.name} product 1`} ratio="4 / 3" />
+              <ImagePlaceholder label={`${c.name} product 2`} ratio="4 / 3" />
+              <ImagePlaceholder label={`${c.name} product 3`} ratio="4 / 3" />
+              <p className="text-[13px] leading-relaxed text-muted-foreground sm:col-span-3">
+                {c.note}
+              </p>
+            </div>
+          )}
+          {c.note && c.products.length > 0 && (
+            <p className="mt-8 text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
+              {c.note}
+            </p>
+          )}
+        </div>
+      </section>
+
+      {/* Finishes */}
+      <section className="bg-background py-24">
         <div className="max-frame container-edge">
           <div className="grid gap-10 md:grid-cols-12">
             <div className="md:col-span-4">
-              <p className="eyebrow">02 — Finishes</p>
+              <p className="eyebrow">03 — Finishes</p>
               <h2 className="mt-6 font-display text-[clamp(1.75rem,3vw,2.5rem)]">
                 Colourways &amp; surface.
               </h2>
@@ -142,7 +197,7 @@ function CollectionDetail() {
                     <div>
                       <p className="font-display text-2xl leading-none">{f.name}</p>
                       <p className="mt-2 text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
-                        Ref {f.code}
+                        Finish {f.code}
                       </p>
                     </div>
                   </div>
@@ -153,12 +208,12 @@ function CollectionDetail() {
         </div>
       </section>
 
-      {/* Formats / SKU table */}
-      <section className="bg-background py-24">
+      {/* Formats / Products table */}
+      <section className="bg-surface py-24 text-surface-foreground">
         <div className="max-frame container-edge">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <div>
-              <p className="eyebrow">03 — Formats &amp; SKUs</p>
+              <p className="eyebrow">04 — Formats &amp; Products</p>
               <h2 className="mt-6 font-display text-[clamp(1.75rem,3vw,2.5rem)]">
                 Available formats.
               </h2>
@@ -175,36 +230,82 @@ function CollectionDetail() {
             </div>
           </div>
 
-          <div className="mt-12 overflow-x-auto border-y border-border">
-            <table className="w-full min-w-[640px] border-collapse text-left">
-              <thead>
-                <tr className="border-b border-border text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
-                  <th className="py-4 pr-6 font-medium">SKU</th>
-                  <th className="py-4 pr-6 font-medium">Format (mm)</th>
-                  <th className="py-4 pr-6 font-medium">Thickness</th>
-                  <th className="py-4 pr-6 font-medium">Finish</th>
-                  <th className="py-4 pr-6 font-medium">Pcs / box</th>
-                  <th className="py-4 pr-6 font-medium">m² / box</th>
-                </tr>
-              </thead>
-              <tbody className="text-[14px] tabular-nums">
-                {c.skus.map((row) => (
-                  <tr key={row.sku} className="border-b border-border/60 last:border-0">
-                    <td className="py-4 pr-6 font-medium text-foreground">{row.sku}</td>
-                    <td className="py-4 pr-6">{row.format}</td>
-                    <td className="py-4 pr-6">{row.thickness}</td>
-                    <td className="py-4 pr-6">{row.finish}</td>
-                    <td className="py-4 pr-6">{row.pcsBox}</td>
-                    <td className="py-4 pr-6">{row.m2Box.toFixed(2)}</td>
+          {c.products.length > 0 ? (
+            <div className="mt-12 overflow-x-auto border-y border-border">
+              <table className="w-full min-w-[640px] border-collapse text-left">
+                <thead>
+                  <tr className="border-b border-border text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                    <th className="py-4 pr-6 font-medium">Product</th>
+                    <th className="py-4 pr-6 font-medium">Size (mm)</th>
+                    <th className="py-4 pr-6 font-medium">Finish</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+                </thead>
+                <tbody className="text-[14px]">
+                  {c.products.map((row) => (
+                    <tr key={`${row.name}-${row.size}-${row.finish}`} className="border-b border-border/60 last:border-0">
+                      <td className="py-4 pr-6 font-medium text-foreground">{row.name}</td>
+                      <td className="py-4 pr-6 tabular-nums">{row.size}</td>
+                      <td className="py-4 pr-6">{row.finish}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          ) : (
+            <p className="mt-12 border-y border-border py-10 text-[14px] text-muted-foreground">
+              {c.note ?? "Product list pending confirmation."} Contact{" "}
+              <a href="mailto:sales@cdkindustries.com" className="underline">
+                sales@cdkindustries.com
+              </a>{" "}
+              for the current look book.
+            </p>
+          )}
 
           <p className="mt-6 text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-            All references rectified · EN 14411 Annex G / ISO 13006 BIa
+            Glazed porcelain · fully vitrified · ISO 13006:2018 / EN 14411
           </p>
+        </div>
+      </section>
+
+      {/* Downloads */}
+      <section className="bg-background py-24">
+        <div className="max-frame container-edge grid gap-12 md:grid-cols-12">
+          <div className="md:col-span-5">
+            <p className="eyebrow">05 — Downloads</p>
+            <h2 className="mt-6 font-display text-[clamp(1.75rem,3.4vw,3rem)]">
+              Catalogue &amp; technical documents.
+            </h2>
+          </div>
+          <div className="md:col-span-6 md:col-start-7 space-y-4">
+            <a
+              href={CATALOGUE_PDF}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center justify-between border border-border bg-background px-6 py-5 transition-colors hover:bg-bone"
+            >
+              <span>
+                <span className="block font-display text-2xl leading-none">CDK Tiles Catalogue</span>
+                <span className="mt-2 block text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                  All collections · PDF (cdkindustriesng.com)
+                </span>
+              </span>
+              <span aria-hidden className="text-xl">↓</span>
+            </a>
+            <a
+              href={TECH_SPEC_PDF}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center justify-between border border-border bg-background px-6 py-5 transition-colors hover:bg-bone"
+            >
+              <span>
+                <span className="block font-display text-2xl leading-none">Technical Specification</span>
+                <span className="mt-2 block text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                  ISO 13006:2018 test data · PDF
+                </span>
+              </span>
+              <span aria-hidden className="text-xl">↓</span>
+            </a>
+          </div>
         </div>
       </section>
 
@@ -212,7 +313,7 @@ function CollectionDetail() {
       <section className="bg-bone py-24 text-bone-foreground">
         <div className="max-frame container-edge grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="eyebrow">04 — Specifier pack</p>
+            <p className="eyebrow">06 — Specifier pack</p>
             <h2 className="mt-6 font-display text-[clamp(1.75rem,3.4vw,3rem)]">
               The full technical pack — on request.
             </h2>
@@ -224,7 +325,7 @@ function CollectionDetail() {
                 <span className="text-clay">→</span> Slip &amp; absorption certificates
               </li>
               <li className="flex gap-3">
-                <span className="text-clay">→</span> CAD blocks &amp; BIM (Revit) families
+                <span className="text-clay">→</span> Custom designs for hotels &amp; institutions
               </li>
               <li className="flex gap-3">
                 <span className="text-clay">→</span> 100×100 production swatches
@@ -241,7 +342,7 @@ function CollectionDetail() {
       <section className="bg-background py-24">
         <div className="max-frame container-edge">
           <div className="flex items-end justify-between border-b border-border pb-6">
-            <p className="eyebrow">05 — Continue browsing</p>
+            <p className="eyebrow">07 — Continue browsing</p>
             <Link
               to="/collections"
               className="text-[12px] uppercase tracking-[0.16em] text-foreground underline-offset-8 hover:underline"
