@@ -1,13 +1,5 @@
 import { Link } from "@tanstack/react-router";
-
-const collections = [
-  { slug: "pietra", name: "Pietra", desc: "Stone effect", formats: "600×600 · 1200×600 · 1200×1200" },
-  { slug: "marmo", name: "Marmo", desc: "Marble effect", formats: "600×1200 · 800×800" },
-  { slug: "travertino", name: "Travertino", desc: "Travertine effect", formats: "600×600 · 1200×600" },
-  { slug: "cemento", name: "Cemento", desc: "Concrete effect", formats: "600×600 · 1200×600" },
-  { slug: "legno", name: "Legno", desc: "Wood effect", formats: "200×1200 · 150×900" },
-  { slug: "maxima", name: "Maxima", desc: "Large-format slab", formats: "1600×3200 (6 mm)" },
-];
+import { collections } from "@/data/collections";
 
 export function Collections() {
   return (
@@ -17,20 +9,21 @@ export function Collections() {
           <div className="md:col-span-5">
             <p className="eyebrow">05 — Collections</p>
             <h2 className="mt-6 font-display text-[clamp(2rem,4vw,3.5rem)]">
-              Six collections.
+              The collections.
               <br />
-              One standard.
+              <span className="italic text-muted-foreground">One standard.</span>
             </h2>
           </div>
           <p className="text-[15px] leading-relaxed text-bone-foreground/75 md:col-span-5 md:col-start-8">
-            Each CDK collection is engineered to a single specification ceiling — the
-            visual range changes, the body does not. Browse by effect, filter by format,
-            request samples in three clicks.
+            Concrete &amp; Stone. Uni. Marble. Rustic Punch. La Pared. Wood. Décor Series.
+            Metal Sugar Effect. Multi Pattern. Chrystal. Calacatta Marble — every one on the
+            same fully vitrified, fully rectified body. Browse by look, then request samples
+            in three clicks.
           </p>
         </div>
 
         <div className="mt-16 grid gap-px bg-border md:grid-cols-3">
-          {collections.map((c, i) => (
+          {collections.map((c) => (
             <Link
               key={c.name}
               to="/collections/$slug"
@@ -38,14 +31,14 @@ export function Collections() {
               className="group flex items-end justify-between gap-6 bg-bone p-8 transition-colors hover:bg-background md:p-10"
             >
               <div>
-                <span className="text-[11px] tabular-nums uppercase tracking-[0.16em] text-muted-foreground">
-                  0{i + 1}
+                <span className="text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                  {c.effect}
                 </span>
                 <h3 className="mt-4 font-display text-4xl">{c.name}</h3>
                 <p className="mt-2 text-[13px] uppercase tracking-[0.12em] text-muted-foreground">
-                  {c.desc}
+                  {c.tagline}
                 </p>
-                <p className="mt-6 text-[12.5px] text-bone-foreground/70">{c.formats}</p>
+                <p className="mt-6 text-[12.5px] text-bone-foreground/70">{c.formats.join(" · ")}</p>
               </div>
               <span
                 aria-hidden

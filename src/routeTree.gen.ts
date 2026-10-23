@@ -9,10 +9,46 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TilesCalculatorRouteImport } from './routes/tiles-calculator'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as DistributorsRouteImport } from './routes/distributors'
+import { Route as ContactUsRouteImport } from './routes/contact-us'
+import { Route as CompanyRouteImport } from './routes/company'
+import { Route as AreasRouteImport } from './routes/areas'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 
+const TilesCalculatorRoute = TilesCalculatorRouteImport.update({
+  id: '/tiles-calculator',
+  path: '/tiles-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DistributorsRoute = DistributorsRouteImport.update({
+  id: '/distributors',
+  path: '/distributors',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactUsRoute = ContactUsRouteImport.update({
+  id: '/contact-us',
+  path: '/contact-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyRoute = CompanyRouteImport.update({
+  id: '/company',
+  path: '/company',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AreasRoute = AreasRouteImport.update({
+  id: '/areas',
+  path: '/areas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -31,36 +67,130 @@ const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/areas': typeof AreasRoute
+  '/company': typeof CompanyRoute
+  '/contact-us': typeof ContactUsRoute
+  '/distributors': typeof DistributorsRoute
+  '/faq': typeof FaqRoute
+  '/tiles-calculator': typeof TilesCalculatorRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections/': typeof CollectionsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/areas': typeof AreasRoute
+  '/company': typeof CompanyRoute
+  '/contact-us': typeof ContactUsRoute
+  '/distributors': typeof DistributorsRoute
+  '/faq': typeof FaqRoute
+  '/tiles-calculator': typeof TilesCalculatorRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections': typeof CollectionsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/areas': typeof AreasRoute
+  '/company': typeof CompanyRoute
+  '/contact-us': typeof ContactUsRoute
+  '/distributors': typeof DistributorsRoute
+  '/faq': typeof FaqRoute
+  '/tiles-calculator': typeof TilesCalculatorRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections/': typeof CollectionsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/collections/$slug' | '/collections/'
+  fullPaths:
+    | '/'
+    | '/areas'
+    | '/company'
+    | '/contact-us'
+    | '/distributors'
+    | '/faq'
+    | '/tiles-calculator'
+    | '/collections/$slug'
+    | '/collections/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/collections/$slug' | '/collections'
-  id: '__root__' | '/' | '/collections/$slug' | '/collections/'
+  to:
+    | '/'
+    | '/areas'
+    | '/company'
+    | '/contact-us'
+    | '/distributors'
+    | '/faq'
+    | '/tiles-calculator'
+    | '/collections/$slug'
+    | '/collections'
+  id:
+    | '__root__'
+    | '/'
+    | '/areas'
+    | '/company'
+    | '/contact-us'
+    | '/distributors'
+    | '/faq'
+    | '/tiles-calculator'
+    | '/collections/$slug'
+    | '/collections/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AreasRoute: typeof AreasRoute
+  CompanyRoute: typeof CompanyRoute
+  ContactUsRoute: typeof ContactUsRoute
+  DistributorsRoute: typeof DistributorsRoute
+  FaqRoute: typeof FaqRoute
+  TilesCalculatorRoute: typeof TilesCalculatorRoute
   CollectionsSlugRoute: typeof CollectionsSlugRoute
   CollectionsIndexRoute: typeof CollectionsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/tiles-calculator': {
+      id: '/tiles-calculator'
+      path: '/tiles-calculator'
+      fullPath: '/tiles-calculator'
+      preLoaderRoute: typeof TilesCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/distributors': {
+      id: '/distributors'
+      path: '/distributors'
+      fullPath: '/distributors'
+      preLoaderRoute: typeof DistributorsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact-us': {
+      id: '/contact-us'
+      path: '/contact-us'
+      fullPath: '/contact-us'
+      preLoaderRoute: typeof ContactUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company': {
+      id: '/company'
+      path: '/company'
+      fullPath: '/company'
+      preLoaderRoute: typeof CompanyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/areas': {
+      id: '/areas'
+      path: '/areas'
+      fullPath: '/areas'
+      preLoaderRoute: typeof AreasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -87,6 +217,12 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AreasRoute: AreasRoute,
+  CompanyRoute: CompanyRoute,
+  ContactUsRoute: ContactUsRoute,
+  DistributorsRoute: DistributorsRoute,
+  FaqRoute: FaqRoute,
+  TilesCalculatorRoute: TilesCalculatorRoute,
   CollectionsSlugRoute: CollectionsSlugRoute,
   CollectionsIndexRoute: CollectionsIndexRoute,
 }
