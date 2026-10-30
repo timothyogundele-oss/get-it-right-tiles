@@ -39,11 +39,13 @@ export const Route = createFileRoute("/collections/$slug")({
       </div>
     </div>
   ),
-  errorComponent: ({ error }) => (
+  errorComponent: ({ error }: ErrorComponentProps) => (
     <div className="flex min-h-screen items-center justify-center bg-background px-6 text-center">
       <div>
         <h1 className="font-display text-3xl">This page didn’t load</h1>
-        <p className="mt-3 text-sm text-muted-foreground">{error.message}</p>
+        <p className="mt-3 text-sm text-muted-foreground">
+          {error instanceof Error ? error.message : "Something went wrong."}
+        </p>
         <Link to="/collections" className="mt-6 inline-block underline">
           ← Back to all collections
         </Link>
