@@ -33,8 +33,10 @@ export function computeTiles(areaSqm: number, tile: TileSize, wastage: boolean):
   const tileArea = (tile.w / 1000) * (tile.h / 1000);
   const tiles = Math.ceil(m2 / tileArea);
   const boxes = tile.pcsPerBox ? Math.ceil(tiles / tile.pcsPerBox) : null;
+  // Round to 2dp before ceiling so float drift (24.5*1.1 = 26.95000…003) doesn't bump the value.
+  const m2Required = Math.ceil(Number((m2 * 100).toFixed(6))) / 100;
   return {
-    m2Required: Math.ceil(m2 * 100) / 100,
+    m2Required,
     tiles,
     boxes,
   };

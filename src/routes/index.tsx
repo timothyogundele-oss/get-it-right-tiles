@@ -7,6 +7,7 @@ import { Projects } from "@/components/site/Projects";
 import { Specification } from "@/components/site/Specification";
 import { Audience } from "@/components/site/Audience";
 import { Collections } from "@/components/site/Collections";
+import { CatalogueBand } from "@/components/site/CatalogueBand";
 import { Heritage } from "@/components/site/Heritage";
 import { Footer } from "@/components/site/Footer";
 
@@ -42,6 +43,7 @@ function Home() {
       <Specification />
       <Audience />
       <Collections />
+      <CatalogueBand />
       <Heritage />
       <Footer />
     </main>

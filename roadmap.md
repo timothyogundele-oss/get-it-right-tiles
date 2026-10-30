@@ -10,16 +10,16 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 
 ## Tasks
 - [x] Audit project + reference site structure
-- [ ] Upload 9 look-book covers to Lovable Assets
-- [ ] ImagePlaceholder component (aspect-ratio, neutral, "Insert image here — label")
-- [ ] Rewrite src/data/collections.ts to 11 real CDK collections (9 covers + Chrystal + Calacatta Marble placeholders), verified intros/products, PDF links
-- [ ] Update Collections.tsx homepage section + collections.index.tsx + collections.$slug.tsx to new data (product cards with placeholders)
-- [ ] Nav: Collections dropdown, new page links, mobile menu
-- [ ] New pages: company, areas, distributors (honest UI), tiles-calculator (3-step flow), faq (accordion), contact-us (verified NAP + mailto form)
-- [ ] Homepage: add calculator/catalogue promo band (keep all existing sections)
-- [ ] Footer: real links + verified contact info
-- [ ] Calculator wastage logic test
-- [ ] Verify desktop/mobile, build green, final report
+- [x] Upload 9 look-book covers to Lovable Assets
+- [x] ImagePlaceholder component (aspect-ratio, neutral, "Insert image here — label")
+- [x] Rewrite src/data/collections.ts to 11 real CDK collections (9 covers + Chrystal + Calacatta Marble placeholders), verified intros/products, PDF links
+- [x] Update Collections.tsx homepage section + collections.index.tsx + collections.$slug.tsx to new data (product cards with placeholders)
+- [x] Nav: Collections dropdown, new page links, mobile menu
+- [x] New pages: company, areas, distributors (honest UI), tiles-calculator (3-step flow), faq (accordion), contact-us (verified NAP + mailto form)
+- [x] Homepage: add calculator/catalogue promo band (keep all existing sections)
+- [x] Footer: real links + verified contact info
+- [x] Calculator wastage logic test
+- [x] Verify desktop/mobile, build green, final report
 
 ## Verified sources
 - Contact: +234 906 206 9918 / +234 906 268 4840, sales@cdkindustries.com, Sagamu Interchange (After FRSC Station), Lagos-Ibadan Expressway, P.O. Box 833 Sagamu, Ogun State
