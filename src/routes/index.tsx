@@ -43,6 +43,7 @@ function Home() {
       <Specification />
       <Audience />
       <Collections />
+      <CatalogueBand />
       <Heritage />
       <Footer />
     </main>
