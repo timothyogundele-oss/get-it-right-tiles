@@ -13,22 +13,25 @@ describe("computeTiles", () => {
     expect(r.boxes).toBe(19);
   });
 
-  test("600×600, 24.5 m², without wastage → 24.5 m², 68 tiles, 17 cartons", () => {
+  test("600×600, 24.5 m², without wastage → 24.5 m², 69 tiles, 18 cartons", () => {
+    // 24.5 / 0.36 = 68.06 → 69 tiles (68 covers only 24.48 m²), ceil(69/4) = 18 cartons
     const r = computeTiles(24.5, size60, false);
     expect(r.m2Required).toBe(24.5);
-    expect(r.tiles).toBe(68);
-    expect(r.boxes).toBe(17);
+    expect(r.tiles).toBe(69);
+    expect(r.boxes).toBe(18);
   });
 
-  test("600×1200, 12 m², with wastage → 2 tiles per m², 14 tiles, 7 cartons", () => {
+  test("600×1200, 12 m², with wastage → 13.2 m², 19 tiles, 10 cartons", () => {
+    // 600×1200 = 0.72 m²/tile; 13.2 / 0.72 = 18.33 → 19 tiles; ceil(19/2) = 10 cartons
     const r = computeTiles(12, size60120, true);
-    expect(r.tiles).toBe(14);
-    expect(r.boxes).toBe(7);
+    expect(r.tiles).toBe(19);
+    expect(r.boxes).toBe(10);
   });
 
   test("300×600 has unverified carton quantity → boxes is null", () => {
+    // 300×600 = 0.18 m²/tile; 11 / 0.18 = 61.1 → 62 tiles
     const r = computeTiles(10, size3060, true);
-    expect(r.tiles).toBe(19);
+    expect(r.tiles).toBe(62);
     expect(r.boxes).toBeNull();
   });
 });
