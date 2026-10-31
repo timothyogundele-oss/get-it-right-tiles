@@ -20,6 +20,7 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 - [x] Footer: real links + verified contact info
 - [x] Calculator wastage logic test
 - [x] Verify desktop/mobile, build green, final report
+- [x] Menu restructure: About Us dropdown (Company, Areas, Distributors, FAQ, Blog), Collections, Contact Us, Tiles Calculator; header button = Request Quote; new honest /blog page; footer links updated
 
 ## Verified sources
 - Contact: +234 906 206 9918 / +234 906 268 4840, sales@cdkindustries.com, Sagamu Interchange (After FRSC Station), Lagos-Ibadan Expressway, P.O. Box 833 Sagamu, Ogun State

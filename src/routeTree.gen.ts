@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AreasRouteImport } from './routes/areas'
+import { Route as BlogRouteImport } from './routes/blog'
 import { Route as CompanyRouteImport } from './routes/company'
 import { Route as ContactUsRouteImport } from './routes/contact-us'
 import { Route as DistributorsRouteImport } from './routes/distributors'
@@ -27,6 +28,11 @@ const IndexRoute = IndexRouteImport.update({
 const AreasRoute = AreasRouteImport.update({
   id: '/areas',
   path: '/areas',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CompanyRoute = CompanyRouteImport.update({
@@ -68,6 +74,7 @@ const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/areas': typeof AreasRoute
+  '/blog': typeof BlogRoute
   '/company': typeof CompanyRoute
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
@@ -79,6 +86,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/areas': typeof AreasRoute
+  '/blog': typeof BlogRoute
   '/company': typeof CompanyRoute
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
@@ -91,6 +99,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/areas': typeof AreasRoute
+  '/blog': typeof BlogRoute
   '/company': typeof CompanyRoute
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
@@ -104,6 +113,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/areas'
+    | '/blog'
     | '/company'
     | '/contact-us'
     | '/distributors'
@@ -115,6 +125,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/areas'
+    | '/blog'
     | '/company'
     | '/contact-us'
     | '/distributors'
@@ -126,6 +137,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/areas'
+    | '/blog'
     | '/company'
     | '/contact-us'
     | '/distributors'
@@ -138,6 +150,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AreasRoute: typeof AreasRoute
+  BlogRoute: typeof BlogRoute
   CompanyRoute: typeof CompanyRoute
   ContactUsRoute: typeof ContactUsRoute
   DistributorsRoute: typeof DistributorsRoute
@@ -161,6 +174,13 @@ declare module '@tanstack/react-router' {
       path: '/areas'
       fullPath: '/areas'
       preLoaderRoute: typeof AreasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/company': {
@@ -218,6 +238,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AreasRoute: AreasRoute,
+  BlogRoute: BlogRoute,
   CompanyRoute: CompanyRoute,
   ContactUsRoute: ContactUsRoute,
   DistributorsRoute: DistributorsRoute,
