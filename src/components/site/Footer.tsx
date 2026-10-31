@@ -22,7 +22,7 @@ export function Footer() {
               to="/contact-us"
               className="mt-8 inline-flex items-center gap-3 border border-ink-foreground/40 px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-ink-foreground transition-colors hover:bg-ink-foreground hover:text-ink"
             >
-              Contact Us <span aria-hidden>→</span>
+              Request Quote <span aria-hidden>→</span>
             </Link>
           </div>
 
@@ -80,6 +80,7 @@ export function Footer() {
                 <li><Link to="/distributors" className="hover:text-ink-foreground">Distributors</Link></li>
                 <li><Link to="/tiles-calculator" className="hover:text-ink-foreground">Tile Calculator</Link></li>
                 <li><Link to="/faq" className="hover:text-ink-foreground">FAQ</Link></li>
+                <li><Link to="/blog" className="hover:text-ink-foreground">Blog</Link></li>
                 <li><Link to="/contact-us" className="hover:text-ink-foreground">Contact Us</Link></li>
               </ul>
               <p className="eyebrow mt-8 !text-ink-foreground/60">Featured</p>
