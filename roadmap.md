@@ -22,6 +22,10 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 - [x] Verify desktop/mobile, build green, final report
 - [x] Menu restructure: About Us dropdown (Company, Areas, Distributors, FAQ, Blog), Collections, Contact Us, Tiles Calculator; header button = Request Quote; new honest /blog page; footer links updated
 
+- [ ] Brochure upgrade: upload 9 collection PDFs as assets; Collections submenu in nav; per-collection brochure write-up summary, PDF download button, 5-image gallery + "view more" link
+- [ ] CDK logo: use uploaded logo in nav/footer + favicon in public/
+- [ ] AI lead scoring: new leads from contact/datasheet forms scored with Lovable AI against CDK's ideal customer profile, short summary, worth-a-call flag (needs Lovable Cloud + leads table)
+
 ## Verified sources
 - Contact: +234 906 206 9918 / +234 906 268 4840, sales@cdkindustries.com, Sagamu Interchange (After FRSC Station), Lagos-Ibadan Expressway, P.O. Box 833 Sagamu, Ogun State
 - Catalogue PDF: https://cdkindustriesng.com/wp-content/uploads/2025/12/CDK-TILES-CATALOGUE.pdf
