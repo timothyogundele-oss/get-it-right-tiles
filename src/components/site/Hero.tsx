@@ -15,7 +15,7 @@ export function Hero() {
 
       <div className="relative z-10 max-frame container-edge flex min-h-[92vh] flex-col justify-end pb-20 pt-40">
         <p className="eyebrow !text-ink-foreground/70">
-          CDK Integrated Industries  ·  A Chagoury Group Company
+          CDK INTEGRATED INDUSTRIES · TRUSTED NAME IN PORCELAIN TILES
         </p>
 
         <h1 className="mt-6 max-w-5xl font-display text-[clamp(2.75rem,7.5vw,7rem)] leading-[0.95] tracking-tight">
