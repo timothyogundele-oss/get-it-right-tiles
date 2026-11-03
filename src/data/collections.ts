@@ -7,6 +7,8 @@ import woodCover from "@/assets/covers/wood.jpeg.asset.json";
 import decorSeriesCover from "@/assets/covers/decor-series.jpeg.asset.json";
 import metalSugarCover from "@/assets/covers/metal-sugar-effect.jpeg.asset.json";
 import multiPatternCover from "@/assets/covers/multi-pattern.jpeg.asset.json";
+import { brochureProducts } from "./collection-products";
+import { galleryImages, brochurePdfs } from "./gallery";
 
 /**
  * Verified source material: cdkindustriesng.com (collections, company, FAQ pages)
@@ -42,6 +44,12 @@ export type Collection = {
   formats: string[];
   finishes: Finish[];
   products: Product[];
+  /** Five gallery images taken from the official look book */
+  gallery?: string[];
+  /** Official look-book PDF (CDN asset) */
+  pdfUrl?: string;
+  /** Grounded one-line summary of the brochure facts */
+  brochureSummary?: string;
   /** Copy from the original collection page (verified) */
   sourceUrl?: string;
   /** Set when product data still needs confirmation against the current look book */
@@ -67,6 +75,13 @@ const F_POLISH: Finish = { name: "Polish", code: "P", swatch: "oklch(0.92 0.008 
 const F_GLOSSY: Finish = { name: "Glossy", code: "GL", swatch: "oklch(0.95 0.006 80)" };
 const F_SATIN: Finish = { name: "Satin", code: "S", swatch: "oklch(0.88 0.010 75)" };
 const F_RUSTIC: Finish = { name: "Rustic", code: "R", swatch: "oklch(0.60 0.030 65)" };
+const F_HONED: Finish = { name: "Honed Matte", code: "HM", swatch: "oklch(0.84 0.008 75)" };
+const F_ULTRA: Finish = { name: "Ultra Polish", code: "UP", swatch: "oklch(0.94 0.005 80)" };
+const F_HDD: Finish = { name: "HDD Polish", code: "HDD", swatch: "oklch(0.90 0.006 80)" };
+const F_GLM: Finish = { name: "Gluecid Matte", code: "GM", swatch: "oklch(0.80 0.014 70)" };
+const F_GLE: Finish = { name: "Gluecid Effect", code: "GE", swatch: "oklch(0.72 0.030 60)" };
+const F_WG: Finish = { name: "Wall Glossy", code: "WG", swatch: "oklch(0.95 0.006 80)" };
+const F_WMS: Finish = { name: "Wall Metal Sugar", code: "WMS", swatch: "oklch(0.55 0.030 260)" };
 
 export const collections: Collection[] = [
   {
@@ -78,23 +93,14 @@ export const collections: Collection[] = [
     intro:
       "From sleek urban floors to earthy, grounded interiors, this collection offers sophisticated surfaces with the strength of porcelain. Perfect for interiors, commercial spaces, and minimalist homes, it’s where form meets function with effortless style.",
     cover: concreteStoneCover.url,
+    gallery: galleryImages["concrete-stone"],
+    pdfUrl: brochurePdfs["concrete-stone"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 35 products in the look book; 8–10 mm body; finishes Matte, Honed Matte, Satin, Ultra Polish and Matte Rustic; sizes 300×600 to 600×1200.",
     applications: ["Interiors", "Commercial spaces", "Minimalist homes"],
-    formats: ["600×600", "600×1200"],
-    finishes: [F_MATT, F_POLISH],
-    products: [
-      { name: "Tonirello", size: "600×600", finish: "Matt" },
-      { name: "Vivaster", size: "600×600", finish: "Matt" },
-      { name: "Arcadio (Doncem)", size: "600×600", finish: "Matt" },
-      { name: "Axor (Nort CRM)", size: "600×600", finish: "Matt" },
-      { name: "Mica Sand", size: "600×1200", finish: "Matt" },
-      { name: "Mica Sand", size: "600×600", finish: "Matt" },
-      { name: "Roca LGY", size: "600×600", finish: "Polish" },
-      { name: "Seaweed (Nero Strut)", size: "600×600", finish: "Matt" },
-      { name: "Palladiana", size: "600×600", finish: "Matt" },
-      { name: "Gregio Cora", size: "600×600", finish: "Matt" },
-      { name: "Menandro", size: "600×1200", finish: "Matt" },
-      { name: "Fien", size: "600×1200", finish: "Matt" },
-    ],
+    formats: ["600×600", "600×1200", "400×800", "300×600"],
+    finishes: [F_MATT, F_HONED, F_SATIN, F_ULTRA, F_RUSTIC],
+    products: brochureProducts["concrete-stone"],
     sourceUrl: "https://cdkindustriesng.com/porcelain-tiles/",
   },
   {
@@ -106,22 +112,14 @@ export const collections: Collection[] = [
     intro:
       "With a clean palette and versatile finish, Uni collection offers a canvas for architects and designers to craft calm, cohesive spaces that speak with quiet confidence. From understated luxury to bold monochromes, Uni collection brings harmony, clarity, and timeless style to every surface.",
     cover: uniCover.url,
+    gallery: galleryImages["uni"],
+    pdfUrl: brochurePdfs["uni"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 21 products in the look book; finishes Matte, Ultra Polish and Satin; sizes 400×800, 600×600 and 600×1200.",
     applications: ["Offices", "Residential floors", "Retail"],
-    formats: ["600×600"],
-    finishes: [F_SATIN, F_POLISH, F_MATT],
-    products: [
-      { name: "Uni Beige", size: "600×600", finish: "Satin | Polish" },
-      { name: "Uni Light Grey", size: "600×600", finish: "Satin | Polish" },
-      { name: "Uni Dark Grey", size: "600×600", finish: "Satin | Polish" },
-      { name: "Uni Ivory", size: "600×600", finish: "Satin | Polish" },
-      { name: "Uni RGY", size: "600×600", finish: "Satin | Polish" },
-      { name: "Uni White", size: "600×600", finish: "Satin | Polish" },
-      { name: "Brilliant White", size: "600×600", finish: "Matt" },
-      { name: "Space Grey", size: "600×600", finish: "Matt" },
-      { name: "Oyster White Plain", size: "600×600", finish: "Matt" },
-      { name: "Finestra Grigio", size: "600×600", finish: "Matt" },
-      { name: "Grigio Luce", size: "600×600", finish: "Matt" },
-    ],
+    formats: ["600×600", "600×1200", "400×800"],
+    finishes: [F_MATT, F_ULTRA, F_SATIN],
+    products: brochureProducts["uni"],
     sourceUrl: "https://cdkindustriesng.com/uni/",
   },
   {
@@ -133,26 +131,14 @@ export const collections: Collection[] = [
     intro:
       "Expertly crafted porcelain tiles that mirror the depth, veining, and prestige of natural marble. Designed for those who demand both beauty and performance. Each tile offers refined aesthetics with superior durability, transforming interiors into enduring works of art.",
     cover: marbleCover.url,
+    gallery: galleryImages["marble"],
+    pdfUrl: brochurePdfs["marble"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 87 products in the look book; 8–10 mm body; finishes Matte, Honed Matte, Satin, Ultra Polish, HDD Polish and Matte Rustic; sizes 300×600 to 600×1200.",
     applications: ["Hospitality", "Residential", "Feature floors"],
-    formats: ["600×600", "600×1200"],
-    finishes: [F_MATT, F_POLISH],
-    products: [
-      { name: "Light Mist Taupe", size: "600×600", finish: "Matt" },
-      { name: "Light Grey (full body)", size: "600×600", finish: "Polish" },
-      { name: "Dark Grey", size: "600×600", finish: "Polish" },
-      { name: "Space Grey", size: "600×600", finish: "Matt" },
-      { name: "Oyster White Plain", size: "600×600", finish: "Matt" },
-      { name: "Grigio Luce", size: "600×600", finish: "Matt" },
-      { name: "Brilliant White", size: "600×600", finish: "Matt" },
-      { name: "Figaro", size: "600×600", finish: "Matt" },
-      { name: "Fausto", size: "600×600", finish: "Matt" },
-      { name: "Bordoni", size: "600×600", finish: "Matt" },
-      { name: "Black Pearl", size: "600×600", finish: "Matt" },
-      { name: "Alesa Stone", size: "600×600", finish: "Matt" },
-      { name: "Alabaster", size: "600×600", finish: "Matt" },
-      { name: "Amarello", size: "600×600", finish: "Matt" },
-      { name: "Onyx Azure", size: "600×600", finish: "Matt" },
-    ],
+    formats: ["600×600", "600×1200", "400×800", "300×600"],
+    finishes: [F_MATT, F_HONED, F_SATIN, F_ULTRA, F_HDD, F_RUSTIC],
+    products: brochureProducts["marble"],
     sourceUrl: "https://cdkindustriesng.com/marble/",
   },
   {
@@ -164,12 +150,15 @@ export const collections: Collection[] = [
     intro:
       "Turn your space into a masterpiece with accent wall tiles in an array of geometric shapes and patterns. Each tile is a tactile experience, capturing the warmth of natural stone with the resilience and beauty of premium porcelain. Perfect for expressive spaces, bold interiors, and architectural depth.",
     cover: rusticPunchCover.url,
+    gallery: galleryImages["rustic-punch"],
+    pdfUrl: brochurePdfs["rustic-punch"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 28 wall decors in the look book; 8 mm; Wall Glossy finish; 300×600 mm.",
     applications: ["Accent walls", "Feature panels", "Bold interiors"],
     formats: ["300×600"],
-    finishes: [F_RUSTIC, F_MATT],
-    products: [{ name: "Celtic Decor 1", size: "300×600", finish: "Rustic" }],
+    finishes: [F_WG],
+    products: brochureProducts["rustic-punch"],
     sourceUrl: "https://cdkindustriesng.com/rustic-punch/",
-    note: "Full pattern index to be confirmed against the current look book.",
   },
   {
     slug: "la-pared",
@@ -180,21 +169,14 @@ export const collections: Collection[] = [
     intro:
       "From subtle, polished finishes to bold, sculptural patterns, La Pared is a curated expression of modern sophistication crafted for accent walls, feature panels, and interior spaces where design meets distinction. Designer-inspired 3D textures and finishes; ideal for living rooms, bathrooms and commercial interiors; durable, lightweight and easy to maintain; precision-crafted for seamless wall applications.",
     cover: laParedCover.url,
+    gallery: galleryImages["la-pared"],
+    pdfUrl: brochurePdfs["la-pared"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 38 wall decors in the look book; 8 mm; Wall Glossy finish; 300×600 mm with 400×800 mm options.",
     applications: ["Accent walls", "Feature panels", "Living rooms & bathrooms", "Commercial interiors"],
-    formats: ["300×600", "600×1200"],
-    finishes: [F_GLOSSY, F_MATT],
-    products: [
-      { name: "Basel Decor", size: "300×600", finish: "Glossy" },
-      { name: "Basel BR", size: "300×600", finish: "Glossy" },
-      { name: "Basel LYT", size: "300×600", finish: "Glossy" },
-      { name: "Celtic Decor", size: "600×1200", finish: "Matt" },
-      { name: "Celtic Uno Decor", size: "300×600", finish: "Matt" },
-      { name: "Celtic Due Decor", size: "300×600", finish: "Matt" },
-      { name: "Celtic Tre Decor", size: "300×600", finish: "Matt" },
-      { name: "Celtic Quattro Decor", size: "300×600", finish: "Matt" },
-      { name: "Sanomi Decor", size: "300×600", finish: "Matt" },
-      { name: "Diamond Decor", size: "300×600", finish: "Matt" },
-    ],
+    formats: ["300×600", "400×800"],
+    finishes: [F_WG],
+    products: brochureProducts["la-pared"],
     sourceUrl: "https://cdkindustriesng.com/la-pared/",
   },
   {
@@ -206,18 +188,14 @@ export const collections: Collection[] = [
     intro:
       "Feel at home on warm and cozy wood-look porcelain tiles from our Wood Collection. These floor tiles, ranging from light to dark wood effect, are suitable for bathrooms and living rooms — the visual of timber with the water performance of fully vitrified porcelain.",
     cover: woodCover.url,
+    gallery: galleryImages["wood"],
+    pdfUrl: brochurePdfs["wood"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 17 wood-look products in the look book; finishes Matte, Honed Matte, Ultra Polish and Matte Rustic; 150×1200 and 300×1200 planks.",
     applications: ["Bathrooms", "Living rooms", "Residential floors"],
-    formats: ["300×1200"],
-    finishes: [F_MATT],
-    products: [
-      { name: "Pinewood LBR", size: "300×1200", finish: "Matt" },
-      { name: "Amaiah", size: "300×1200", finish: "Matt" },
-      { name: "Amaiah BRZ", size: "300×1200", finish: "Matt" },
-      { name: "Everette", size: "300×1200", finish: "Matt" },
-      { name: "Everette BRZ", size: "300×1200", finish: "Matt" },
-      { name: "Nellie", size: "300×1200", finish: "Matt" },
-      { name: "Nellie BRZ", size: "300×1200", finish: "Matt" },
-    ],
+    formats: ["300×1200", "150×1200"],
+    finishes: [F_MATT, F_HONED, F_ULTRA, F_RUSTIC],
+    products: brochureProducts["wood"],
     sourceUrl: "https://cdkindustriesng.com/collections/",
   },
   {
@@ -229,22 +207,14 @@ export const collections: Collection[] = [
     intro:
       "The Décor Series gathers CDK’s patterned wall tiles — florals, geometrics, and textured reliefs from across the range — into one indexed look book. Pair a décor with its plain-field companion tile to build accent walls with a single specification.",
     cover: decorSeriesCover.url,
+    gallery: galleryImages["decor-series"],
+    pdfUrl: brochurePdfs["decor-series"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 9 patterned products including 4-piece laying sets (set dimension 1800×2400 mm); finishes Gluecid Matte, Gluecid Effect, Matte, Ultra Polish and Satin.",
     applications: ["Accent walls", "Feature panels", "Bathrooms"],
-    formats: ["300×600"],
-    finishes: [F_GLOSSY, F_MATT],
-    products: [
-      { name: "Ador Decor", size: "300×600", finish: "Glossy" },
-      { name: "Altea Decor", size: "300×600", finish: "Glossy" },
-      { name: "Diamond Classic Decor", size: "300×600", finish: "Matt" },
-      { name: "Morif Decor", size: "300×600", finish: "Matt" },
-      { name: "La Flor Alter Decor", size: "300×600", finish: "Matt" },
-      { name: "Neuva Decor", size: "300×600", finish: "Matt" },
-      { name: "Rubeus BR Decor", size: "300×600", finish: "Matt" },
-      { name: "Sanomi Decor", size: "300×600", finish: "Matt" },
-      { name: "Stripped Linen Decor", size: "300×600", finish: "Matt" },
-      { name: "Colosal Decor", size: "300×600", finish: "Matt" },
-    ],
-    note: "Sizes and finish per décor to be confirmed against the current look book.",
+    formats: ["600×600", "600×1200"],
+    finishes: [F_GLM, F_GLE, F_MATT, F_ULTRA, F_SATIN],
+    products: brochureProducts["decor-series"],
   },
   {
     slug: "metal-sugar-effect",
@@ -255,11 +225,14 @@ export const collections: Collection[] = [
     intro:
       "The Metal Sugar Effect Collection brings a granular, light-catching surface to feature walls — a metallic sheen fired into a fully vitrified porcelain body, so the effect stays crisp where paint, wallpaper, or foil would fail.",
     cover: metalSugarCover.url,
+    gallery: galleryImages["metal-sugar-effect"],
+    pdfUrl: brochurePdfs["metal-sugar-effect"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 6 metallic wall products in the look book; 10 mm; Wall Metal Sugar finish; 600×1200 mm.",
     applications: ["Feature walls", "Reception desks", "Retail"],
-    formats: ["300×600"],
-    finishes: [F_GLOSSY],
-    products: [],
-    note: "Product list to be confirmed against the current look book.",
+    formats: ["600×1200"],
+    finishes: [F_WMS],
+    products: brochureProducts["metal-sugar-effect"],
   },
   {
     slug: "multi-pattern",
@@ -270,11 +243,14 @@ export const collections: Collection[] = [
     intro:
       "Multi Pattern tiles are made for unique designs — mixed pattern bodies that read as a single composed surface once laid. Explore our Multi-Pattern tiles for interiors that refuse the ordinary.",
     cover: multiPatternCover.url,
+    gallery: galleryImages["multi-pattern"],
+    pdfUrl: brochurePdfs["multi-pattern"],
+    brochureSummary:
+      "Glazed porcelain, fully vitrified. 7 patterned products laid as 4-piece sets; 10 mm; finishes Matte, Honed Matte and Ultra Polish; 600×1200 mm.",
     applications: ["Feature floors", "Hospitality", "Boutique retail"],
-    formats: ["600×600"],
-    finishes: [F_MATT],
-    products: [],
-    note: "Product list to be confirmed against the current look book.",
+    formats: ["600×1200"],
+    finishes: [F_MATT, F_HONED, F_ULTRA],
+    products: brochureProducts["multi-pattern"],
   },
   {
     slug: "chrystal",
