@@ -107,6 +107,12 @@ function CollectionDetail() {
           </div>
           <div className="md:col-span-6 md:col-start-7">
             <p className="text-[15px] leading-relaxed text-foreground/80">{c.intro}</p>
+            {c.brochureSummary && (
+              <p className="mt-6 border-l-2 border-clay pl-4 font-display text-[15px] italic leading-relaxed text-foreground/70">
+                From the look book — {c.brochureSummary}
+              </p>
+            )}
+
             <div className="mt-10 border-t border-border pt-6">
               <p className="eyebrow">Specified for</p>
               <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-foreground">
@@ -292,11 +298,30 @@ function CollectionDetail() {
             </h2>
           </div>
           <div className="md:col-span-6 md:col-start-7 space-y-4">
+            {c.pdfUrl && (
+              <a
+                href={c.pdfUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between border border-clay bg-bone px-6 py-5 transition-colors hover:bg-clay/10"
+              >
+                <span>
+                  <span className="block font-display text-2xl leading-none">
+                    {c.name} — Look Book
+                  </span>
+                  <span className="mt-2 block text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                    This collection · official brochure · PDF
+                  </span>
+                </span>
+                <span aria-hidden className="text-xl">↓</span>
+              </a>
+            )}
             <a
               href={CATALOGUE_PDF}
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-between border border-border bg-background px-6 py-5 transition-colors hover:bg-bone"
+
             >
               <span>
                 <span className="block font-display text-2xl leading-none">CDK Tiles Catalogue</span>
