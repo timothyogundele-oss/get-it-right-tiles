@@ -139,23 +139,39 @@ function CollectionDetail() {
           </div>
 
 
-          {c.products.length > 0 ? (
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {c.products.slice(0, 6).map((p) => (
-                <figure key={`${p.name}-${p.size}-${p.finish}`}>
-                  <ImagePlaceholder
-                    label={`${p.name} · ${p.size} · ${p.finish}`}
-                    ratio="4 / 3"
-                  />
-                  <figcaption className="mt-4 flex items-baseline justify-between gap-4">
-                    <span className="font-display text-xl leading-none">{p.name}</span>
-                    <span className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                      {p.size} · {p.finish}
-                    </span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+          {c.gallery && c.gallery.length > 0 ? (
+            <>
+              <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {c.gallery.map((src, i) => (
+                  <figure
+                    key={src}
+                    className={i === 0 ? "sm:col-span-2 lg:row-span-2" : undefined}
+                  >
+                    <div className="overflow-hidden bg-bone">
+                      <img
+                        src={src}
+                        alt={`${c.name} porcelain tile look ${i + 1}`}
+                        loading="lazy"
+                        className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                      />
+                    </div>
+                    <figcaption className="mt-3 text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                      {c.name} · Look {String(i + 1).padStart(2, "0")}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+              {c.pdfUrl && (
+                <a
+                  href={c.pdfUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-10 inline-flex items-center gap-3 border border-border px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-foreground transition-colors hover:bg-ink hover:text-ink-foreground"
+                >
+                  View more in the brochure <span aria-hidden>↓</span>
+                </a>
+              )}
+            </>
           ) : (
             <div className="mt-12 grid gap-6 sm:grid-cols-3">
               <ImagePlaceholder label={`${c.name} product 1`} ratio="4 / 3" />
@@ -166,11 +182,7 @@ function CollectionDetail() {
               </p>
             </div>
           )}
-          {c.note && c.products.length > 0 && (
-            <p className="mt-8 text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-              {c.note}
-            </p>
-          )}
+
         </div>
       </section>
 
