@@ -107,6 +107,12 @@ function CollectionDetail() {
           </div>
           <div className="md:col-span-6 md:col-start-7">
             <p className="text-[15px] leading-relaxed text-foreground/80">{c.intro}</p>
+            {c.brochureSummary && (
+              <p className="mt-6 border-l-2 border-clay pl-4 font-display text-[15px] italic leading-relaxed text-foreground/70">
+                From the look book — {c.brochureSummary}
+              </p>
+            )}
+
             <div className="mt-10 border-t border-border pt-6">
               <p className="eyebrow">Specified for</p>
               <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[14px] text-foreground">
@@ -122,7 +128,7 @@ function CollectionDetail() {
         </div>
       </section>
 
-      {/* Product gallery — images pending; labelled placeholders keep the layout honest */}
+      {/* Product gallery — five looks straight from the official brochure */}
       <section className="bg-surface py-24 text-surface-foreground">
         <div className="max-frame container-edge">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -133,28 +139,45 @@ function CollectionDetail() {
               </h2>
             </div>
             <p className="max-w-sm text-[13px] leading-relaxed text-muted-foreground">
-              Product photography to be inserted from the official CDK shoot. Layouts below
-              hold the intended image size for each reference.
+              Five selected looks from the official {c.name} look book. The full
+              brochure carries the complete gallery and every format.
             </p>
           </div>
 
-          {c.products.length > 0 ? (
-            <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {c.products.slice(0, 6).map((p) => (
-                <figure key={`${p.name}-${p.size}-${p.finish}`}>
-                  <ImagePlaceholder
-                    label={`${p.name} · ${p.size} · ${p.finish}`}
-                    ratio="4 / 3"
-                  />
-                  <figcaption className="mt-4 flex items-baseline justify-between gap-4">
-                    <span className="font-display text-xl leading-none">{p.name}</span>
-                    <span className="text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                      {p.size} · {p.finish}
-                    </span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
+
+          {c.gallery && c.gallery.length > 0 ? (
+            <>
+              <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {c.gallery.map((src, i) => (
+                  <figure
+                    key={src}
+                    className={i === 0 ? "sm:col-span-2 lg:row-span-2" : undefined}
+                  >
+                    <div className="overflow-hidden bg-bone">
+                      <img
+                        src={src}
+                        alt={`${c.name} porcelain tile look ${i + 1}`}
+                        loading="lazy"
+                        className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                      />
+                    </div>
+                    <figcaption className="mt-3 text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                      {c.name} · Look {String(i + 1).padStart(2, "0")}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+              {c.pdfUrl && (
+                <a
+                  href={c.pdfUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="mt-10 inline-flex items-center gap-3 border border-border px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-foreground transition-colors hover:bg-ink hover:text-ink-foreground"
+                >
+                  View more in the brochure <span aria-hidden>↓</span>
+                </a>
+              )}
+            </>
           ) : (
             <div className="mt-12 grid gap-6 sm:grid-cols-3">
               <ImagePlaceholder label={`${c.name} product 1`} ratio="4 / 3" />
@@ -165,11 +188,7 @@ function CollectionDetail() {
               </p>
             </div>
           )}
-          {c.note && c.products.length > 0 && (
-            <p className="mt-8 text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-              {c.note}
-            </p>
-          )}
+
         </div>
       </section>
 
@@ -279,11 +298,30 @@ function CollectionDetail() {
             </h2>
           </div>
           <div className="md:col-span-6 md:col-start-7 space-y-4">
+            {c.pdfUrl && (
+              <a
+                href={c.pdfUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-between border border-clay bg-bone px-6 py-5 transition-colors hover:bg-clay/10"
+              >
+                <span>
+                  <span className="block font-display text-2xl leading-none">
+                    {c.name} — Look Book
+                  </span>
+                  <span className="mt-2 block text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
+                    This collection · official brochure · PDF
+                  </span>
+                </span>
+                <span aria-hidden className="text-xl">↓</span>
+              </a>
+            )}
             <a
               href={CATALOGUE_PDF}
               target="_blank"
               rel="noreferrer"
               className="flex items-center justify-between border border-border bg-background px-6 py-5 transition-colors hover:bg-bone"
+
             >
               <span>
                 <span className="block font-display text-2xl leading-none">CDK Tiles Catalogue</span>

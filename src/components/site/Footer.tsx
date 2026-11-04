@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { CONTACT, CATALOGUE_PDF, TECH_SPEC_PDF, collections } from "@/data/collections";
+import cdkLogo from "@/assets/cdk-logo.png.asset.json";
 
 export function Footer() {
   return (
@@ -7,7 +8,11 @@ export function Footer() {
       <div className="max-frame container-edge py-24">
         <div className="grid gap-16 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="eyebrow !text-ink-foreground/60">Specify CDK</p>
+            <span className="inline-flex items-center bg-bone px-4 py-2.5">
+              <img src={cdkLogo.url} alt="CDK Integrated Industries" className="h-8 w-auto" />
+            </span>
+            <p className="eyebrow mt-6 !text-ink-foreground/60">Specify CDK</p>
+
             <h2 className="mt-6 font-display text-[clamp(2.25rem,5vw,4.5rem)] leading-[0.98]">
               Begin the
               <br />
