@@ -122,7 +122,7 @@ function CollectionDetail() {
         </div>
       </section>
 
-      {/* Product gallery — images pending; labelled placeholders keep the layout honest */}
+      {/* Product gallery — five looks straight from the official brochure */}
       <section className="bg-surface py-24 text-surface-foreground">
         <div className="max-frame container-edge">
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
@@ -133,10 +133,11 @@ function CollectionDetail() {
               </h2>
             </div>
             <p className="max-w-sm text-[13px] leading-relaxed text-muted-foreground">
-              Product photography to be inserted from the official CDK shoot. Layouts below
-              hold the intended image size for each reference.
+              Five selected looks from the official {c.name} look book. The full
+              brochure carries the complete gallery and every format.
             </p>
           </div>
+
 
           {c.products.length > 0 ? (
             <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
