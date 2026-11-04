@@ -22,8 +22,8 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 - [x] Verify desktop/mobile, build green, final report
 - [x] Menu restructure: About Us dropdown (Company, Areas, Distributors, FAQ, Blog), Collections, Contact Us, Tiles Calculator; header button = Request Quote; new honest /blog page; footer links updated
 
-- [ ] Brochure upgrade: upload 9 collection PDFs as assets; Collections submenu in nav; per-collection brochure write-up summary, PDF download button, 5-image gallery + "view more" link
-- [ ] CDK logo: use uploaded logo in nav/footer + favicon in public/
+- [x] Brochure upgrade: 9 collection PDFs + 45 gallery images uploaded as assets; Collections submenu in nav; brochure write-up summary on each page, PDF download card, 5-image gallery + "view more" link
+- [x] CDK logo: real-colour logo (no white filter) on a bone plate in nav/footer + favicon.png in public/
 - [ ] AI lead scoring: new leads from contact/datasheet forms scored with Lovable AI against CDK's ideal customer profile, short summary, worth-a-call flag (needs Lovable Cloud + leads table)
 
 ## Verified sources
