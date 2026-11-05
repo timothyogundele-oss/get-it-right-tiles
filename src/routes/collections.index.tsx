@@ -13,13 +13,13 @@ export const Route = createFileRoute("/collections/")({
       {
         name: "description",
         content:
-          "CDK’s porcelain tile collections: Concrete & Stone, Uni, Marble, Rustic Punch, La Pared, Wood, Décor Series, Metal Sugar Effect, Multi Pattern, Chrystal and Calacatta Marble. Fully vitrified, fully rectified.",
+          "Explore CDK’s porcelain tile collections: Concrete & Stone, Uni, Marble, Rustic Punch, La Pared, Wood, Décor Series, Metal Sugar Effect and Multi Pattern. Fully vitrified, fully rectified.",
       },
       { property: "og:title", content: "CDK Collections — Premium Porcelain Tiles" },
       {
         property: "og:description",
         content:
-          "Eleven porcelain tile collections manufactured in Nigeria to ISO 13006 / EN 14411.",
+          "Nine porcelain tile collections manufactured in Nigeria to ISO 13006 / EN 14411.",
       },
       { property: "og:type", content: "website" },
     ],
@@ -49,8 +49,8 @@ function CollectionsIndex() {
           <p className="mt-8 max-w-xl text-[15px] leading-relaxed text-ink-foreground/75">
             From the modern Uni Collection to the timeless beauty of our Marble Collection,
             the rustic charm of Rustic Punch to the industrial appeal of Concrete &amp; Stone —
-            our Wood collection adds warmth, while the Chrystal and Calacatta Marble
-            collections exude luxury. Fully vitrified, fully rectified porcelain.
+            our Wood collection adds warmth, and Décor Series brings pattern. Fully vitrified,
+            fully rectified porcelain.
           </p>
         </div>
       </section>

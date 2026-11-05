@@ -12,7 +12,7 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 - [x] Audit project + reference site structure
 - [x] Upload 9 look-book covers to Lovable Assets
 - [x] ImagePlaceholder component (aspect-ratio, neutral, "Insert image here — label")
-- [x] Rewrite src/data/collections.ts to 11 real CDK collections (9 covers + Chrystal + Calacatta Marble placeholders), verified intros/products, PDF links
+- [x] Rewrite src/data/collections.ts to the 9 standalone CDK collections with verified brochure data and PDF links
 - [x] Update Collections.tsx homepage section + collections.index.tsx + collections.$slug.tsx to new data (product cards with placeholders)
 - [x] Nav: Collections dropdown, new page links, mobile menu
 - [x] New pages: company, areas, distributors (honest UI), tiles-calculator (3-step flow), faq (accordion), contact-us (verified NAP + mailto form)

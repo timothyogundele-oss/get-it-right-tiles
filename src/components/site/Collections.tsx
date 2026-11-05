@@ -16,9 +16,8 @@ export function Collections() {
           </div>
           <p className="text-[15px] leading-relaxed text-bone-foreground/75 md:col-span-5 md:col-start-8">
             Concrete &amp; Stone. Uni. Marble. Rustic Punch. La Pared. Wood. Décor Series.
-            Metal Sugar Effect. Multi Pattern. Chrystal. Calacatta Marble — every one on the
-            same fully vitrified, fully rectified body. Browse by look, then request samples
-            in three clicks.
+            Metal Sugar Effect. Multi Pattern — every one on the same fully vitrified, fully
+            rectified body. Browse by look, then request samples in three clicks.
           </p>
         </div>
 

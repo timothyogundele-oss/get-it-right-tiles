@@ -252,36 +252,6 @@ export const collections: Collection[] = [
     finishes: [F_MATT, F_HONED, F_ULTRA],
     products: brochureProducts["multi-pattern"],
   },
-  {
-    slug: "chrystal",
-    name: "Chrystal",
-    effect: "Chrystal",
-    group: "Special",
-    tagline: "The luxury polish in the range.",
-    intro:
-      "The Chrystal collection is CDK’s crystal-polish finish — a deep-gloss surface treatment over marble-look porcelain that reads like polished stone under showroom light. Exuding luxury, easy to maintain.",
-    cover: null,
-    applications: ["Feature floors", "Lobbies", "Residential"],
-    formats: ["600×1200"],
-    finishes: [{ name: "Chrystal Polish", code: "CP", swatch: "oklch(0.96 0.004 85)" }],
-    products: [{ name: "Menandro", size: "600×1200", finish: "Chrystal Polish" }],
-    note: "Cover image and full product list pending confirmation.",
-  },
-  {
-    slug: "calacatta-marble",
-    name: "Calacatta Marble",
-    effect: "Calacatta Marble",
-    group: "Marble",
-    tagline: "The canonical white, in porcelain.",
-    intro:
-      "The Calacatta Marble collection exudes luxury: bold golden-grey veining over a bright white body, reproduced in fully vitrified porcelain without the maintenance claim of quarried stone.",
-    cover: null,
-    applications: ["Hospitality", "Bathrooms", "Feature walls"],
-    formats: ["600×1200"],
-    finishes: [F_POLISH],
-    products: [{ name: "Onyx Azure", size: "600×1200", finish: "Polish" }],
-    note: "Cover image and full product list pending confirmation.",
-  },
 ];
 
 export function getCollection(slug: string) {
