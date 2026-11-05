@@ -22,13 +22,11 @@ export function Nav() {
     <header className="absolute inset-x-0 top-0 z-30">
       <div className="max-frame container-edge flex items-center justify-between py-6 text-ink-foreground">
         <Link to="/" className="flex items-center gap-3">
-          <span className="flex items-center bg-bone px-3 py-2">
-            <img
-              src={cdkLogo.url}
-              alt="CDK Integrated Industries"
-              className="h-7 w-auto"
-            />
-          </span>
+          <img
+            src={cdkLogo.url}
+            alt="CDK Integrated Industries"
+            className="h-7 w-auto"
+          />
 
           <span className="hidden h-3 w-px bg-ink-foreground/40 sm:block" />
           <span className="hidden text-[10px] uppercase tracking-[0.22em] text-ink-foreground/70 sm:block">
