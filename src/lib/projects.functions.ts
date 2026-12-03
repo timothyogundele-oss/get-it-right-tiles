@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { createClient } from "@supabase/supabase-js";
 import type { Database } from "@/integrations/supabase/types";
+import { canSignProjectPhoto } from "@/lib/project-photo-access";
 import { PROJECT_IMAGE_BUCKET } from "@/lib/projects-admin";
 
 type ProjectRow = Database["public"]["Tables"]["projects"]["Row"];
@@ -49,7 +50,7 @@ export const getPublishedProjects = createServerFn({ method: "GET" }).handler(as
 
   const { data, error } = await client
     .from("projects")
-    .select("id, title, sector, location, summary, specification, image_url, image_alt")
+    .select("id, title, sector, location, summary, specification, image_url, image_alt, published")
     .eq("published", true)
     .order("sort_order", { ascending: true })
     .order("created_at", { ascending: false });
@@ -59,17 +60,56 @@ export const getPublishedProjects = createServerFn({ method: "GET" }).handler(as
     return [] satisfies PublishedProject[];
   }
 
+  const projects = data ?? [];
+  let signPublishedImage: ((path: string) => Promise<string | null>) | undefined;
+
+  if (projects.some(canSignProjectPhoto)) {
+    try {
+      const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
+      signPublishedImage = async (path) => {
+        try {
+          const { data: signedImage, error: imageError } = await supabaseAdmin.storage
+            .from(PROJECT_IMAGE_BUCKET)
+            .createSignedUrl(path, 60 * 60 * 24);
+
+          if (imageError) {
+            console.error("A published project photo could not be prepared.");
+            return null;
+          }
+
+          return signedImage.signedUrl;
+        } catch {
+          console.error("A published project photo could not be prepared.");
+          return null;
+        }
+      };
+    } catch {
+      console.error("Published CDK project photos could not be prepared.");
+    }
+  }
+
   return Promise.all(
-    (data ?? []).map(async (project): Promise<PublishedProject> => {
-      if (!project.image_url) return { ...project, imagePreviewUrl: null };
+    projects.map(async (project): Promise<PublishedProject> => {
+      const projectDetails = {
+        id: project.id,
+        title: project.title,
+        sector: project.sector,
+        location: project.location,
+        summary: project.summary,
+        specification: project.specification,
+        image_url: project.image_url,
+        image_alt: project.image_alt,
+      };
 
-      const { data: signedImage, error: imageError } = await client.storage
-        .from(PROJECT_IMAGE_BUCKET)
-        .createSignedUrl(project.image_url, 60 * 60 * 24);
+      if (!canSignProjectPhoto(project)) {
+        return { ...projectDetails, imagePreviewUrl: null };
+      }
 
-      if (imageError) console.error("A published project photo could not be prepared.");
+      const imagePreviewUrl = signPublishedImage
+        ? await signPublishedImage(project.image_url)
+        : null;
 
-      return { ...project, imagePreviewUrl: signedImage?.signedUrl ?? null };
+      return { ...projectDetails, imagePreviewUrl };
     }),
   );
 });

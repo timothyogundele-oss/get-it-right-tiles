@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Published CDK project photos are visible" ON storage.objects;
