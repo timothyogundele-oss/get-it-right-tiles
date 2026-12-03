@@ -1,4 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useSuspenseQuery } from "@tanstack/react-query";
+import { publishedProjectsQuery } from "@/data/projects";
 import { Nav } from "@/components/site/Nav";
 import { Hero } from "@/components/site/Hero";
 import { Marquee } from "@/components/site/Marquee";
@@ -12,6 +14,7 @@ import { Heritage } from "@/components/site/Heritage";
 import { Footer } from "@/components/site/Footer";
 
 export const Route = createFileRoute("/")({
+  loader: ({ context }) => context.queryClient.ensureQueryData(publishedProjectsQuery),
   head: () => ({
     meta: [
       { title: "CDK — Specification-grade porcelain, made in Nigeria" },
@@ -33,13 +36,15 @@ export const Route = createFileRoute("/")({
 });
 
 function Home() {
+  const { data: projects } = useSuspenseQuery(publishedProjectsQuery);
+
   return (
     <main className="min-h-screen bg-background text-foreground">
       <Nav />
       <Hero />
       <Marquee />
       <Positioning />
-      <Projects />
+      <Projects projects={projects} />
       <Specification />
       <Audience />
       <Collections />

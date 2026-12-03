@@ -16,7 +16,9 @@ import { Route as CompanyRouteImport } from './routes/company'
 import { Route as ContactUsRouteImport } from './routes/contact-us'
 import { Route as DistributorsRouteImport } from './routes/distributors'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as ProjectsRouteImport } from './routes/projects'
 import { Route as TilesCalculatorRouteImport } from './routes/tiles-calculator'
+import { Route as AdminProjectsRouteImport } from './routes/admin.projects'
 import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
 
@@ -55,9 +57,19 @@ const FaqRoute = FaqRouteImport.update({
   path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TilesCalculatorRoute = TilesCalculatorRouteImport.update({
   id: '/tiles-calculator',
   path: '/tiles-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminProjectsRoute = AdminProjectsRouteImport.update({
+  id: '/admin/projects',
+  path: '/admin/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CollectionsIndexRoute = CollectionsIndexRouteImport.update({
@@ -79,7 +91,9 @@ export interface FileRoutesByFullPath {
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
+  '/projects': typeof ProjectsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
+  '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections/': typeof CollectionsIndexRoute
 }
@@ -91,7 +105,9 @@ export interface FileRoutesByTo {
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
+  '/projects': typeof ProjectsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
+  '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections': typeof CollectionsIndexRoute
 }
@@ -104,7 +120,9 @@ export interface FileRoutesById {
   '/contact-us': typeof ContactUsRoute
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
+  '/projects': typeof ProjectsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
+  '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
   '/collections/': typeof CollectionsIndexRoute
 }
@@ -118,7 +136,9 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/distributors'
     | '/faq'
+    | '/projects'
     | '/tiles-calculator'
+    | '/admin/projects'
     | '/collections/$slug'
     | '/collections/'
   fileRoutesByTo: FileRoutesByTo
@@ -130,7 +150,9 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/distributors'
     | '/faq'
+    | '/projects'
     | '/tiles-calculator'
+    | '/admin/projects'
     | '/collections/$slug'
     | '/collections'
   id:
@@ -142,7 +164,9 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/distributors'
     | '/faq'
+    | '/projects'
     | '/tiles-calculator'
+    | '/admin/projects'
     | '/collections/$slug'
     | '/collections/'
   fileRoutesById: FileRoutesById
@@ -155,7 +179,9 @@ export interface RootRouteChildren {
   ContactUsRoute: typeof ContactUsRoute
   DistributorsRoute: typeof DistributorsRoute
   FaqRoute: typeof FaqRoute
+  ProjectsRoute: typeof ProjectsRoute
   TilesCalculatorRoute: typeof TilesCalculatorRoute
+  AdminProjectsRoute: typeof AdminProjectsRoute
   CollectionsSlugRoute: typeof CollectionsSlugRoute
   CollectionsIndexRoute: typeof CollectionsIndexRoute
 }
@@ -211,11 +237,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tiles-calculator': {
       id: '/tiles-calculator'
       path: '/tiles-calculator'
       fullPath: '/tiles-calculator'
       preLoaderRoute: typeof TilesCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin/projects': {
+      id: '/admin/projects'
+      path: '/admin/projects'
+      fullPath: '/admin/projects'
+      preLoaderRoute: typeof AdminProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/collections/': {
@@ -243,7 +283,9 @@ const rootRouteChildren: RootRouteChildren = {
   ContactUsRoute: ContactUsRoute,
   DistributorsRoute: DistributorsRoute,
   FaqRoute: FaqRoute,
+  ProjectsRoute: ProjectsRoute,
   TilesCalculatorRoute: TilesCalculatorRoute,
+  AdminProjectsRoute: AdminProjectsRoute,
   CollectionsSlugRoute: CollectionsSlugRoute,
   CollectionsIndexRoute: CollectionsIndexRoute,
 }

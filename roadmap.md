@@ -24,8 +24,9 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 
 - [x] Brochure upgrade: 9 collection PDFs + 45 gallery images uploaded as assets; Collections submenu in nav; brochure write-up summary on each page, PDF download card, 5-image gallery + "view more" link
 - [x] CDK logo: user's transparent logo in nav/footer without a background plate; matching transparent favicon
-- [ ] AI lead scoring: new leads from contact/datasheet forms scored with Lovable AI against CDK's ideal customer profile, short summary, worth-a-call flag (needs Lovable Cloud + leads table)
-- [ ] Replace About Us → Areas with an Our Projects portfolio and admin-managed project CMS; admin email: timothy.ogundele@cdkindustries.com
+- [ ] AI lead scoring: score new contact/datasheet leads with Lovable AI, summarize them and flag call-worthy leads (awaits CDK ideal-customer criteria and lead-form integration)
+- [x] Replace About Us → Areas with an Our Projects portfolio and admin-managed project CMS; admin email: timothy.ogundele@cdkindustries.com
+- [ ] Populate the portfolio with verified CDK project details and real photography (awaiting approved project content and images)
 
 ## Verified sources
 - Contact: +234 906 206 9918 / +234 906 268 4840, sales@cdkindustries.com, Sagamu Interchange (After FRSC Station), Lagos-Ibadan Expressway, P.O. Box 833 Sagamu, Ogun State

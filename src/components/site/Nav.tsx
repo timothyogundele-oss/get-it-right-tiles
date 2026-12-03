@@ -6,7 +6,7 @@ import cdkLogo from "@/assets/cdk-logo.png.asset.json";
 
 const aboutLinks = [
   { to: "/company", label: "Company" },
-  { to: "/areas", label: "Areas" },
+  { to: "/projects", label: "Our Projects" },
   { to: "/distributors", label: "Distributors" },
   { to: "/faq", label: "FAQ" },
   { to: "/blog", label: "Blog" },
