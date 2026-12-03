@@ -29,6 +29,20 @@
       "when": 1796283208873,
       "tag": "0003_remove_public_project_photo_reads",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796286274732,
+      "tag": "0004_add_super_admin_role",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796286292273,
+      "tag": "0005_secure_super_admin_role_management",
+      "breakpoints": true
     }
   ]
 }

@@ -85,9 +85,17 @@ export type Database = {
     }
     Functions: {
       is_cdk_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      is_cdk_super_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
+      set_cdk_user_role: {
+        Args: {
+          _role: Database["public"]["Enums"]["app_role"]
+          _target_user_id: string
+        }
+        Returns: undefined
+      }
     }
     Enums: {
-      app_role: "admin"
+      app_role: "admin" | "super_admin"
     }
     CompositeTypes: {
       [_ in never]: never
@@ -215,7 +223,7 @@ export type CompositeTypes<
 export const Constants = {
   public: {
     Enums: {
-      app_role: ["admin"],
+      app_role: ["admin", "super_admin"],
     },
   },
 } as const
