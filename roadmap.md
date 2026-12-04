@@ -27,7 +27,8 @@ Reference: https://cdkindustriesng.com/ (unreachable from sandbox; audited via w
 - [ ] AI lead scoring: score new contact/datasheet leads with Lovable AI, summarize them and flag call-worthy leads (awaits CDK ideal-customer criteria and lead-form integration)
 - [x] Replace About Us → Areas with an Our Projects portfolio and admin-managed project CMS; admin email: timothy.ogundele@cdkindustries.com
 - [ ] Populate the portfolio with verified CDK project details and real photography (awaiting approved project content and images)
-- [ ] Promote timothy.ogundele@cdkindustries.com to Super Admin and add protected invitations/role management for Admin and Super Admin accounts
+- [x] Promote timothy.ogundele@cdkindustries.com to Super Admin on account creation; add protected invitations and role management for Admin and Super Admin accounts
+- [ ] Create and confirm the designated Super Admin login (awaiting Timothy to enter a password in the account screen)
 
 ## Verified sources
 - Contact: +234 906 206 9918 / +234 906 268 4840, sales@cdkindustries.com, Sagamu Interchange (After FRSC Station), Lagos-Ibadan Expressway, P.O. Box 833 Sagamu, Ogun State

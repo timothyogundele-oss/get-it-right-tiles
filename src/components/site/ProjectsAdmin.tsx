@@ -11,8 +11,9 @@ import { Textarea } from "@/components/ui/textarea";
 import { Footer } from "@/components/site/Footer";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { Nav } from "@/components/site/Nav";
+import { CdkUserAccessManager } from "@/components/site/CdkUserAccessManager";
 import {
-  canCreateProjectAdminAccount,
+  canCreateProjectSuperAdminAccount,
   CDK_PROJECT_ADMIN_EMAIL,
   isValidProjectImage,
   PROJECT_IMAGE_BUCKET,
@@ -50,6 +51,7 @@ export function ProjectsAdmin() {
   const [user, setUser] = useState<User | null>(null);
   const [authLoading, setAuthLoading] = useState(true);
   const [access, setAccess] = useState<AccessState>("checking");
+  const [isSuperAdmin, setIsSuperAdmin] = useState(false);
   const [accountMode, setAccountMode] = useState<AccountMode>("sign-in");
   const [email, setEmail] = useState(CDK_PROJECT_ADMIN_EMAIL);
   const [password, setPassword] = useState("");
@@ -86,14 +88,16 @@ export function ProjectsAdmin() {
   useEffect(() => {
     if (!user) {
       setAccess("denied");
+      setIsSuperAdmin(false);
       return;
     }
 
     let active = true;
     setAccess("checking");
-    void supabase.rpc("is_cdk_admin").then(({ data, error }) => {
+    void Promise.all([supabase.rpc("is_cdk_admin"), supabase.rpc("is_cdk_super_admin")]).then(([adminResult, superAdminResult]) => {
       if (!active) return;
-      setAccess(!error && data ? "admin" : "denied");
+      setAccess(!adminResult.error && adminResult.data ? "admin" : "denied");
+      setIsSuperAdmin(!superAdminResult.error && superAdminResult.data);
     });
 
     return () => {
@@ -106,7 +110,7 @@ export function ProjectsAdmin() {
     setFeedback(null);
     const normalizedEmail = email.trim().toLowerCase();
 
-    if (accountMode === "register" && !canCreateProjectAdminAccount(normalizedEmail)) {
+    if (accountMode === "register" && !canCreateProjectSuperAdminAccount(normalizedEmail)) {
       setFeedback({ kind: "error", message: "Only the designated CDK administrator can create this account." });
       return;
     }
@@ -126,8 +130,8 @@ export function ProjectsAdmin() {
       setFeedback({
         kind: "success",
         message: data.session
-          ? "Administrator account created. Access is being checked."
-          : "Account created. Confirm the email sent to the administrator address, then sign in.",
+          ? "Super Admin account created. Access is being checked."
+          : "Account created. Confirm the email sent to the Super Admin address, then sign in.",
       });
       setAccountMode("sign-in");
       setPassword("");
@@ -180,7 +184,7 @@ export function ProjectsAdmin() {
             <div className="max-w-xl border border-border p-6 md:p-10">
               <p className="eyebrow">Administrator access</p>
               <h2 className="mt-4 font-display text-3xl">
-                {accountMode === "register" ? "Create the administrator account." : "Sign in to manage projects."}
+                {accountMode === "register" ? "Create the Super Admin account." : "Sign in to manage projects."}
               </h2>
               <div className="mt-7 flex gap-2 border-b border-border pb-3">
                 <Button
@@ -228,12 +232,12 @@ export function ProjectsAdmin() {
                 </div>
                 {accountMode === "register" && (
                   <p className="text-[12px] leading-relaxed text-muted-foreground">
-                    Registration is restricted to the designated CDK administrator. Email confirmation is required.
+                    Registration is restricted to the designated CDK Super Admin. Email confirmation is required.
                   </p>
                 )}
                 {feedback && <FeedbackMessage feedback={feedback} />}
                 <Button type="submit" disabled={authBusy} className="w-full">
-                  {authBusy ? "Please wait…" : accountMode === "register" ? "Create administrator account" : "Sign in"}
+                  {authBusy ? "Please wait…" : accountMode === "register" ? "Create Super Admin account" : "Sign in"}
                 </Button>
               </form>
             </div>
@@ -250,7 +254,7 @@ export function ProjectsAdmin() {
               </Button>
             </div>
           ) : (
-            <ProjectManager user={user} onSignOut={handleSignOut} />
+            <ProjectManager user={user} onSignOut={handleSignOut} isSuperAdmin={isSuperAdmin} />
           )}
         </div>
       </section>
@@ -259,7 +263,7 @@ export function ProjectsAdmin() {
   );
 }
 
-function ProjectManager({ user, onSignOut }: { user: User; onSignOut: () => void }) {
+function ProjectManager({ user, onSignOut, isSuperAdmin }: { user: User; onSignOut: () => void; isSuperAdmin: boolean }) {
   const [projects, setProjects] = useState<Project[]>([]);
   const [previewUrls, setPreviewUrls] = useState<Record<string, string>>({});
   const [editing, setEditing] = useState<Project | null>(null);
@@ -478,6 +482,8 @@ function ProjectManager({ user, onSignOut }: { user: User; onSignOut: () => void
       </div>
 
       {feedback && <div className="mt-6"><FeedbackMessage feedback={feedback} /></div>}
+
+      {isSuperAdmin && <CdkUserAccessManager currentUserId={user.id} />}
 
       <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
         {formOpen && (
