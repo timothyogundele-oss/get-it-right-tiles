@@ -111,7 +111,7 @@ export function ProjectsAdmin() {
     const normalizedEmail = email.trim().toLowerCase();
 
     if (accountMode === "register" && !canCreateProjectSuperAdminAccount(normalizedEmail)) {
-      setFeedback({ kind: "error", message: "Only the designated CDK administrator can create this account." });
+      setFeedback({ kind: "error", message: "Only the designated CDK Super Admin can create this account." });
       return;
     }
 
@@ -206,13 +206,14 @@ export function ProjectsAdmin() {
               </div>
               <form className="mt-6 space-y-5" onSubmit={handleAccountSubmit}>
                 <div className="space-y-2">
-                  <Label htmlFor="admin-email">Administrator email</Label>
+                  <Label htmlFor="admin-email">Super Admin email</Label>
                   <Input
                     id="admin-email"
                     type="email"
                     autoComplete="email"
                     maxLength={255}
                     required
+                    className="text-xs"
                     value={email}
                     onChange={(event) => setEmail(event.target.value)}
                   />

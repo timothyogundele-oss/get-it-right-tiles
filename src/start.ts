@@ -1,5 +1,5 @@
 import { createStart, createMiddleware } from "@tanstack/react-start";
-import { attachSupabaseAuth } from "@/integrations/supabase/auth-attacher";
+import { supabase } from "@/integrations/supabase/client";
 
 import { renderErrorPage } from "./lib/error-page";
 
@@ -16,6 +16,12 @@ const errorMiddleware = createMiddleware().server(async ({ next }) => {
       headers: { "content-type": "text/html; charset=utf-8" },
     });
   }
+});
+
+const attachSupabaseAuth = createMiddleware({ type: "function" }).client(async ({ next }) => {
+  const { data: { session } } = await supabase.auth.getSession();
+  if (!session?.access_token) return next();
+  return next({ headers: { Authorization: `Bearer ${session.access_token}` } });
 });
 
 export const startInstance = createStart(() => ({

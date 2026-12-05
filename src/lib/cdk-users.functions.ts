@@ -52,11 +52,15 @@ export const listCdkUsers = createServerFn({ method: "GET" })
 
 export const inviteOrSetCdkUserRole = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: { email: string; role: string }) => {
-    const email = normalizeCdkUserEmail(input.email);
+  .inputValidator((input: unknown) => {
+    if (typeof input !== "object" || input === null) throw new Error("Enter a valid email address and role.");
+    const candidate = input as Record<string, unknown>;
+    if (typeof candidate.email !== "string") throw new Error("Enter a valid email address.");
+    const email = normalizeCdkUserEmail(candidate.email);
     if (!isValidCdkUserEmail(email)) throw new Error("Enter a valid email address.");
-    if (!isCdkUserRole(input.role)) throw new Error("Choose Admin or Super Admin.");
-    return { email, role: input.role };
+    const role = candidate.role;
+    if (!isCdkUserRole(role)) throw new Error("Choose Admin or Super Admin.");
+    return { email, role };
   })
   .handler(async ({ data, context }) => {
     const { data: isSuperAdmin, error: accessError } = await context.supabase.rpc("is_cdk_super_admin");

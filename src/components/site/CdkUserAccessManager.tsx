@@ -12,7 +12,13 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { CDK_PROJECT_ADMIN_EMAIL } from "@/lib/projects-admin";
-import { isCdkUserRole, isValidCdkUserEmail, type CdkUserRole, type ManagedCdkUser } from "@/lib/cdk-user-access";
+import {
+  canChangeCdkUserRole,
+  isCdkUserRole,
+  isValidCdkUserEmail,
+  type CdkUserRole,
+  type ManagedCdkUser,
+} from "@/lib/cdk-user-access";
 import { inviteOrSetCdkUserRole, listCdkUsers } from "@/lib/cdk-users.functions";
 
 type Feedback = { kind: "success" | "error"; message: string };
@@ -32,6 +38,7 @@ export function CdkUserAccessManager({ currentUserId }: { currentUserId: string 
   const [saving, setSaving] = useState(false);
   const [busyUserId, setBusyUserId] = useState<string | null>(null);
   const [feedback, setFeedback] = useState<Feedback | null>(null);
+  const superAdminCount = members.filter((member) => member.role === "super_admin").length;
 
   const refreshUsers = useCallback(async () => {
     setLoading(true);
@@ -162,6 +169,22 @@ export function CdkUserAccessManager({ currentUserId }: { currentUserId: string 
                 const protectedAccount = member.email.toLowerCase() === CDK_PROJECT_ADMIN_EMAIL;
                 const isCurrentUser = member.id === currentUserId;
                 const roleLocked = protectedAccount || isCurrentUser;
+                const canAssignAdmin = canChangeCdkUserRole({
+                  actorUserId: currentUserId,
+                  targetUserId: member.id,
+                  targetEmail: member.email,
+                  targetCurrentRole: member.role,
+                  requestedRole: "admin",
+                  superAdminCount,
+                });
+                const canSaveSelectedRole = canChangeCdkUserRole({
+                  actorUserId: currentUserId,
+                  targetUserId: member.id,
+                  targetEmail: member.email,
+                  targetCurrentRole: member.role,
+                  requestedRole: selectedRole,
+                  superAdminCount,
+                });
                 return (
                   <div key={member.id} className="grid gap-3 py-4 sm:grid-cols-[minmax(0,1fr)_180px_auto] sm:items-center">
                     <div className="min-w-0">
@@ -183,14 +206,14 @@ export function CdkUserAccessManager({ currentUserId }: { currentUserId: string 
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="admin">Admin</SelectItem>
+                        <SelectItem value="admin" disabled={!canAssignAdmin}>Admin</SelectItem>
                         <SelectItem value="super_admin">Super Admin</SelectItem>
                       </SelectContent>
                     </Select>
                     <Button
                       type="button"
                       variant="outline"
-                      disabled={roleLocked || busyUserId === member.id || selectedRole === member.role}
+                      disabled={roleLocked || busyUserId === member.id || selectedRole === member.role || !canSaveSelectedRole}
                       onClick={() => void handleRoleSave(member)}
                     >
                       {busyUserId === member.id ? "Saving…" : "Save role"}

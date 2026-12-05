@@ -43,6 +43,20 @@
       "when": 1796286292273,
       "tag": "0005_secure_super_admin_role_management",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796443656701,
+      "tag": "0006_serialize_super_admin_changes",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796443693088,
+      "tag": "0007_restrict_role_writes_to_guarded_function",
+      "breakpoints": true
     }
   ]
 }
