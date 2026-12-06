@@ -1,5 +1,4 @@
 import { createServerFn } from "@tanstack/react-start";
-import { getRequest } from "@tanstack/react-start/server";
 import type { User } from "@supabase/supabase-js";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import type { Database } from "@/integrations/supabase/types";
@@ -84,10 +83,7 @@ export const inviteOrSetCdkUserRole = createServerFn({ method: "POST" })
 
     let invited = false;
     if (!targetUser) {
-      const request = getRequest();
-      if (!request) throw new Error("The invitation could not be prepared. Please try again.");
-      const redirectTo = new URL("/admin/projects", request.url).toString();
-      const { data: invitation, error } = await supabaseAdmin.auth.admin.inviteUserByEmail(data.email, { redirectTo });
+      const { data: invitation, error } = await supabaseAdmin.auth.admin.inviteUserByEmail(data.email);
       if (error || !invitation.user) {
         console.error("Could not send a CDK team invitation.");
         throw new Error("The invitation could not be sent. Check the email address and try again.");
