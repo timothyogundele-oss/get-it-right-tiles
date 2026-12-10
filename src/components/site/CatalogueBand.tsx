@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { CATALOGUE_PDF, TECH_SPEC_PDF } from "@/data/collections";
+import { ImageSlot } from "@/components/site/ImageSlot";
 
 /** Homepage band promoting the tile calculator and the official downloads. */
 export function CatalogueBand() {
@@ -63,6 +64,7 @@ export function CatalogueBand() {
             </span>
           </a>
         </div>
+        <ImageSlot slot="home.catalogue-band" className="md:col-span-6 md:col-start-7" />
       </div>
     </section>
   );

@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
+import { ImageSlot } from "@/components/site/ImageSlot";
 import { projectContexts } from "@/data/project-contexts";
 import type { PublishedProject } from "@/lib/projects.functions";
 
@@ -14,6 +15,7 @@ export function Projects({ projects }: { projects: PublishedProject[] }) {
           caption: project.location,
           imageUrl: project.imagePreviewUrl,
           imageAlt: project.image_alt || `${project.title}, ${project.location}`,
+          imageSlot: null,
         }))
       : projectContexts.map((context) => ({
           id: context.id,
@@ -22,6 +24,7 @@ export function Projects({ projects }: { projects: PublishedProject[] }) {
           caption: "Project photography to be added",
           imageUrl: null,
           imageAlt: context.imageLabel,
+          imageSlot: `home.projects.${context.id}` as const,
         }));
 
   return (
@@ -49,6 +52,12 @@ export function Projects({ projects }: { projects: PublishedProject[] }) {
                     alt={project.imageAlt}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
+                  />
+                ) : project.imageSlot ? (
+                  <ImageSlot
+                    slot={project.imageSlot}
+                    ratio="4 / 5"
+                    className="h-full w-full border-0"
                   />
                 ) : (
                   <ImagePlaceholder

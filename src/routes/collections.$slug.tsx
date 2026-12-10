@@ -5,6 +5,7 @@ import { Marquee } from "@/components/site/Marquee";
 import { DatasheetForm } from "@/components/site/DatasheetForm";
 import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
 import { collections, getCollection, type Collection, CATALOGUE_PDF, TECH_SPEC_PDF } from "@/data/collections";
+import { galleryAlts } from "@/data/gallery-alts";
 
 export const Route = createFileRoute("/collections/$slug")({
   loader: ({ params }) => {
@@ -66,9 +67,9 @@ function CollectionDetail() {
 
       {/* Hero */}
       <section className="relative isolate min-h-[78vh] w-full overflow-hidden bg-ink text-ink-foreground">
-        {c.cover ? (
+        {c.hero || c.cover ? (
           <img
-            src={c.cover}
+            src={c.hero || c.cover || undefined}
             alt={`${c.name} ${c.effect}, CDK porcelain`}
             className="absolute inset-0 h-full w-full object-cover opacity-[0.45]"
           />
@@ -156,7 +157,7 @@ function CollectionDetail() {
                     <div className="overflow-hidden bg-bone">
                       <img
                         src={src}
-                        alt={`${c.name} porcelain tile look ${i + 1}`}
+                        alt={galleryAlts[c.slug as keyof typeof galleryAlts]?.[i] ?? `${c.name} porcelain tile look ${i + 1}`}
                         loading="lazy"
                         className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
                       />

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page hero image review</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #202124; background: #f4f5f6; }
+    body { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    h1, h2 { line-height: 1.2; }
+    .note { padding: 1rem; background: #fff2d6; border-left: 4px solid #c78200; }
+    section { margin: 2rem 0; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 1rem; }
+    article { background: white; padding: 1rem; border-radius: 8px; box-shadow: 0 1px 4px #0002; }
+    img { display: block; width: 100%; aspect-ratio: 16/9; object-fit: cover; background: #ddd; }
+    code { overflow-wrap: anywhere; }
+    dt { font-weight: 700; margin-top: .5rem; }
+    dd { margin-left: 0; }
+    .missing { padding: 1rem; border: 1px dashed #777; background: white; }
+  </style>
+</head>
+<body>
+  <h1>Page hero image review</h1>
+  <p>Step 1 review only. Each candidate is a unique landscape image from <code>public/images/spaces/interior/</code>. The thumbnails are local, git-ignored files under <code>docs/review/thumbs/</code>. No code or page behavior has been changed.</p>
+  <p class="note"><strong>Coverage limit:</strong> the available library does not contain 24 distinct, compliant landscape room images. Eighteen broad interior scenes are listed below. The remaining two pages have no candidate cards rather than reusing an image or selecting a factory, showroom, map, client-project-looking exterior, product board, or close-up product image. Some room scenes show distinctive stone or wood finishes; those are flagged where they may read as a specific material.</p>
+
+  <section id="company"><h2>Company</h2><div class="grid">
+    <article><h3>1. interior-012.webp</h3><img src="review/thumbs/interior-012.webp" alt=""><code>public/images/spaces/interior/interior-012.webp</code><dl><dt>Reason</dt><dd>Wide modern stair hall with a large calm wall and open left side for banner copy.</dd><dt>Proposed alt</dt><dd>Modern interior with a sculptural staircase and indoor tree.</dd><dt>Flaws</dt><dd>Strongly stylised architectural rendering; no visible text, watermark, or face.</dd></dl></article>
+    <article><h3>2. interior-027.webp</h3><img src="review/thumbs/interior-027.webp" alt=""><code>public/images/spaces/interior/interior-027.webp</code><dl><dt>Reason</dt><dd>Quiet dark lounge with broad open wall and balanced wide composition.</dd><dt>Proposed alt</dt><dd>Contemporary lounge with low seating and large windows.</dd><dt>Flaws</dt><dd>Dark overall; floor has a pronounced stone appearance that could suggest a material style.</dd></dl></article>
+    <article><h3>3. interior-050.webp</h3><img src="review/thumbs/interior-050.webp" alt=""><code>public/images/spaces/interior/interior-050.webp</code><dl><dt>Reason</dt><dd>Bright living room with broad window light and uncluttered banner area.</dd><dt>Proposed alt</dt><dd>Bright contemporary living room with a sofa and large windows.</dd><dt>Flaws</dt><dd>Room-scene rendering could be mistaken for a client interior; no visible text or face.</dd></dl></article>
+  </div></section>
+
+  <section id="projects"><h2>Projects</h2><div class="grid">
+    <article><h3>1. interior-025.webp</h3><img src="review/thumbs/interior-025.webp" alt=""><code>public/images/spaces/interior/interior-025.webp</code><dl><dt>Reason</dt><dd>Wide, warm living space with a quiet wall area and clear focal point.</dd><dt>Proposed alt</dt><dd>Warm contemporary living room with a sofa and indoor plants.</dd><dt>Flaws</dt><dd>Rendered room could be mistaken for a completed client project; floor is visually prominent.</dd></dl></article>
+    <article><h3>2. interior-021.webp</h3><img src="review/thumbs/interior-021.webp" alt=""><code>public/images/spaces/interior/interior-021.webp</code><dl><dt>Reason</dt><dd>Wide open lounge with substantial calm wall and floor area for an overlay.</dd><dt>Proposed alt</dt><dd>Minimal contemporary lounge with a low sofa and indoor tree.</dd><dt>Flaws</dt><dd>Rendered scene; gray stone-like floor is prominent and may read as a material example.</dd></dl></article>
+    <article><h3>3. interior-031.webp</h3><img src="review/thumbs/interior-031.webp" alt=""><code>public/images/spaces/interior/interior-031.webp</code><dl><dt>Reason</dt><dd>Broad bright room composition with open space around the seating.</dd><dt>Proposed alt</dt><dd>Bright modern lounge with curved seating and tall windows.</dd><dt>Flaws</dt><dd>Rendered room with a noticeable wood-toned floor; could be mistaken for a client project or product example.</dd></dl></article>
+  </div></section>
+
+  <section id="faq"><h2>FAQ</h2><div class="grid">
+    <article><h3>1. interior-009.webp</h3><img src="review/thumbs/interior-009.webp" alt=""><code>public/images/spaces/interior/interior-009.webp</code><dl><dt>Reason</dt><dd>Quiet neutral room with a wide, mostly uninterrupted wall.</dd><dt>Proposed alt</dt><dd>Neutral modern sitting room with a low sofa and a potted plant.</dd><dt>Flaws</dt><dd>Rendered scene; textured floor is prominent but not a close-up or sample display.</dd></dl></article>
+    <article><h3>2. interior-010.webp</h3><img src="review/thumbs/interior-010.webp" alt=""><code>public/images/spaces/interior/interior-010.webp</code><dl><dt>Reason</dt><dd>Light corridor with generous blank wall and calm, uncluttered composition.</dd><dt>Proposed alt</dt><dd>Minimal bright interior corridor with a long bench and garden view.</dd><dt>Flaws</dt><dd>Rendered architecture; some wall artwork is visible but contains no legible text.</dd></dl></article>
+    <article><h3>3. interior-030.webp</h3><img src="review/thumbs/interior-030.webp" alt=""><code>public/images/spaces/interior/interior-030.webp</code><dl><dt>Reason</dt><dd>Very light open room, with a calm wall and large areas for legible banner text.</dd><dt>Proposed alt</dt><dd>Minimal light room with a low bench and indoor tree.</dd><dt>Flaws</dt><dd>Rendered room; pale stone-like surfaces are prominent.</dd></dl></article>
+  </div></section>
+
+  <section id="blog"><h2>Blog</h2><div class="grid">
+    <article><h3>1. interior-007.webp</h3><img src="review/thumbs/interior-007.webp" alt=""><code>public/images/spaces/interior/interior-007.webp</code><dl><dt>Reason</dt><dd>Wide relaxed lounge with open foreground and room for a title overlay.</dd><dt>Proposed alt</dt><dd>Modern lounge with a curved sofa and wide windows.</dd><dt>Flaws</dt><dd>Wood-toned floor is prominent and could imply a particular finish; no visible text or face.</dd></dl></article>
+    <article><h3>2. interior-053.webp</h3><img src="review/thumbs/interior-053.webp" alt=""><code>public/images/spaces/interior/interior-053.webp</code><dl><dt>Reason</dt><dd>Softly lit bedroom with a calm upper wall and uncluttered wide framing.</dd><dt>Proposed alt</dt><dd>Calm bedroom with a neutral bed and large window.</dd><dt>Flaws</dt><dd>Room-scene rendering; pale floor is visible.</dd></dl></article>
+    <article><h3>3. interior-028.webp</h3><img src="review/thumbs/interior-028.webp" alt=""><code>public/images/spaces/interior/interior-028.webp</code><dl><dt>Reason</dt><dd>Wide architectural lounge with a broad uncluttered wall and open foreground.</dd><dt>Proposed alt</dt><dd>Contemporary lounge with a long bench and curved seating.</dd><dt>Flaws</dt><dd>Prominent wood-grain wall and floor could imply a specific wood-look finish.</dd></dl></article>
+  </div></section>
+
+  <section id="contact-us"><h2>Contact Us</h2><div class="grid">
+    <article><h3>1. interior-011.webp</h3><img src="review/thumbs/interior-011.webp" alt=""><code>public/images/spaces/interior/interior-011.webp</code><dl><dt>Reason</dt><dd>Wide dark lounge with a calm wall area on the left for copy.</dd><dt>Proposed alt</dt><dd>Modern dark lounge with a green chair and framed abstract artwork.</dd><dt>Flaws</dt><dd>Low overall brightness; wall art and room styling are prominent.</dd></dl></article>
+    <article><h3>2. interior-026.webp</h3><img src="review/thumbs/interior-026.webp" alt=""><code>public/images/spaces/interior/interior-026.webp</code><dl><dt>Reason</dt><dd>Long corridor composition with open negative space and a clear wide crop.</dd><dt>Proposed alt</dt><dd>Modern corridor with tall windows and a small seating area.</dd><dt>Flaws</dt><dd>Rendered architecture; no visible text or faces.</dd></dl></article>
+    <article><h3>3. interior-023.webp</h3><img src="review/thumbs/interior-023.webp" alt=""><code>public/images/spaces/interior/interior-023.webp</code><dl><dt>Reason</dt><dd>Wide room with dark side space and a clear central composition.</dd><dt>Proposed alt</dt><dd>Modern interior with a sculptural chair and large windows.</dd><dt>Flaws</dt><dd>Floor has strong marble-like veining and may imply a specific product style.</dd></dl></article>
+  </div></section>
+
+  <section id="tiles-calculator"><h2>Tiles Calculator</h2><div class="grid">
+    <article><h3>1. interior-029.webp</h3><img src="review/thumbs/interior-029.webp" alt=""><code>public/images/spaces/interior/interior-029.webp</code><dl><dt>Reason</dt><dd>Wide, bright interior with a calm wall and clear copy space.</dd><dt>Proposed alt</dt><dd>Bright modern interior with a curved staircase and large windows.</dd><dt>Flaws</dt><dd>Strong marble-like floor pattern may imply a specific finish or collection.</dd></dl></article>
+    <article><h3>2. interior-022.webp</h3><img src="review/thumbs/interior-022.webp" alt=""><code>public/images/spaces/interior/interior-022.webp</code><dl><dt>Reason</dt><dd>Wide dark interior with simple background and foreground space.</dd><dt>Proposed alt</dt><dd>Dark modern interior with a planted courtyard and low seating.</dd><dt>Flaws</dt><dd>Obvious AI-style floating bench and stone-patterned floor; not recommended without approval.</dd></dl></article>
+    <article><h3>3. interior-008.webp</h3><img src="review/thumbs/interior-008.webp" alt=""><code>public/images/spaces/interior/interior-008.webp</code><dl><dt>Reason</dt><dd>Wide minimalist bathroom with open wall and floor areas that support a banner crop.</dd><dt>Proposed alt</dt><dd>Minimal dark bathroom with a freestanding tub and window.</dd><dt>Flaws</dt><dd>Bathroom scene and tiled surfaces may imply a specific product application.</dd></dl></article>
+  </div></section>
+
+  <section id="distributors"><h2>Distributors</h2><p class="missing">No compliant unused landscape candidate identified. Avoid the distributor map placeholder and images that look like a specific partner location. The remaining pool does not support three unique choices under the stated rules.</p></section>
+  <section id="collections"><h2>Collections index</h2><p class="missing">No compliant unused landscape candidate identified. Avoid collection-specific tile displays or sample boards because they imply a specific product match. The remaining pool does not support three unique choices under the stated rules.</p></section>
+
+  <section><h2>Legacy folder hash comparison</h2><p><code>public/Product page hero images/</code> contains one ZIP archive, not image copies. Its SHA-256 is <code>89e1f832ea0ee9f8b9dd3a2f160d0f1cd1c07b19bb8a8ffe2bb39dfd333f4dac</code>. No file hash matches the nine files in <code>public/images/heroes/</code>. The folder does not appear to contain old hero copies, so I do not propose deleting it on that basis.</p></section>
+</body>
+</html>

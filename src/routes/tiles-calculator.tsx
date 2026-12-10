@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PageHero } from "@/components/site/PageHero";
 import { useState } from "react";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
@@ -78,7 +79,7 @@ function CalculatorPage() {
     <main className="min-h-screen bg-background text-foreground">
       <Nav />
 
-      <section className="relative isolate bg-ink pb-20 pt-40 text-ink-foreground">
+      <PageHero page="tiles-calculator">
         <div className="max-frame container-edge">
           <p className="eyebrow !text-ink-foreground/60">Tools</p>
           <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.98]">
@@ -91,7 +92,7 @@ function CalculatorPage() {
             tiles and cartons to order.
           </p>
         </div>
-      </section>
+      </PageHero>
 
       <section className="bg-background py-24">
         <div className="max-frame container-edge">

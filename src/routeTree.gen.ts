@@ -17,6 +17,7 @@ import { Route as ContactUsRouteImport } from './routes/contact-us'
 import { Route as DistributorsRouteImport } from './routes/distributors'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as ShowroomsRouteImport } from './routes/showrooms'
 import { Route as TilesCalculatorRouteImport } from './routes/tiles-calculator'
 import { Route as AdminProjectsRouteImport } from './routes/admin.projects'
 import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
@@ -62,6 +63,11 @@ const ProjectsRoute = ProjectsRouteImport.update({
   path: '/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ShowroomsRoute = ShowroomsRouteImport.update({
+  id: '/showrooms',
+  path: '/showrooms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TilesCalculatorRoute = TilesCalculatorRouteImport.update({
   id: '/tiles-calculator',
   path: '/tiles-calculator',
@@ -92,6 +98,7 @@ export interface FileRoutesByFullPath {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
@@ -106,6 +113,7 @@ export interface FileRoutesByTo {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
@@ -121,6 +129,7 @@ export interface FileRoutesById {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
@@ -137,6 +146,7 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
@@ -151,6 +161,7 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
@@ -165,6 +176,7 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
@@ -180,6 +192,7 @@ export interface RootRouteChildren {
   DistributorsRoute: typeof DistributorsRoute
   FaqRoute: typeof FaqRoute
   ProjectsRoute: typeof ProjectsRoute
+  ShowroomsRoute: typeof ShowroomsRoute
   TilesCalculatorRoute: typeof TilesCalculatorRoute
   AdminProjectsRoute: typeof AdminProjectsRoute
   CollectionsSlugRoute: typeof CollectionsSlugRoute
@@ -244,6 +257,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/showrooms': {
+      id: '/showrooms'
+      path: '/showrooms'
+      fullPath: '/showrooms'
+      preLoaderRoute: typeof ShowroomsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tiles-calculator': {
       id: '/tiles-calculator'
       path: '/tiles-calculator'
@@ -284,6 +304,7 @@ const rootRouteChildren: RootRouteChildren = {
   DistributorsRoute: DistributorsRoute,
   FaqRoute: FaqRoute,
   ProjectsRoute: ProjectsRoute,
+  ShowroomsRoute: ShowroomsRoute,
   TilesCalculatorRoute: TilesCalculatorRoute,
   AdminProjectsRoute: AdminProjectsRoute,
   CollectionsSlugRoute: CollectionsSlugRoute,

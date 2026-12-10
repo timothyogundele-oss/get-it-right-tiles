@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageHero } from "@/components/site/PageHero";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
-import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
+import { ImageSlot } from "@/components/site/ImageSlot";
 
 export const Route = createFileRoute("/company")({
   head: () => ({
@@ -28,7 +29,7 @@ function CompanyPage() {
     <main className="min-h-screen bg-background text-foreground">
       <Nav />
 
-      <section className="relative isolate bg-ink pb-20 pt-40 text-ink-foreground">
+      <PageHero page="company">
         <div className="max-frame container-edge">
           <p className="eyebrow !text-ink-foreground/60">Company</p>
           <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.98]">
@@ -43,7 +44,7 @@ function CompanyPage() {
             finishes.
           </p>
         </div>
-      </section>
+      </PageHero>
 
       <section className="bg-background py-24">
         <div className="max-frame container-edge grid gap-16 md:grid-cols-12">
@@ -67,12 +68,14 @@ function CompanyPage() {
               maintenance, making them a dependable choice for any space.
             </p>
           </div>
+        <ImageSlot slot="company.applications" className="mt-8 md:col-span-12" />
         </div>
+        <ImageSlot slot="company.applications" className="mt-8 md:col-span-12" />
 
         <div className="mt-20 grid gap-px border-y border-border bg-border md:grid-cols-3">
-          <ImagePlaceholder label="factory — Sagamu plant" ratio="4 / 3" className="bg-background" />
-          <ImagePlaceholder label="production line" ratio="4 / 3" className="bg-background" />
-          <ImagePlaceholder label="showroom" ratio="4 / 3" className="bg-background" />
+          <ImageSlot slot="company.facility.factory" className="bg-background" />
+          <ImageSlot slot="company.facility.production-line" className="bg-background" />
+          <ImageSlot slot="company.facility.showroom" className="bg-background" />
         </div>
       </section>
 

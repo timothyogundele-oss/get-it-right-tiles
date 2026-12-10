@@ -1,13 +1,17 @@
-import heroImg from "@/assets/hero-lobby.jpg";
+import { homeImageAssets } from "@/lib/assets";
 
 export function Hero() {
   return (
     <section className="relative isolate min-h-[92vh] w-full overflow-hidden bg-ink text-ink-foreground">
       <img
-        src={heroImg}
-        alt="CDK porcelain installation, hospitality lobby, Lagos"
+        src={homeImageAssets.hero.src}
+        srcSet={`${homeImageAssets.hero.mobileSrc} 960w, ${homeImageAssets.hero.src} 1920w`}
+        sizes="100vw"
+        alt={homeImageAssets.hero.alt}
         width={1920}
         height={1080}
+        loading="eager"
+        fetchPriority="high"
         className="absolute inset-0 h-full w-full object-cover opacity-[0.55]"
       />
       <div className="absolute inset-0 bg-gradient-to-b from-ink/70 via-ink/40 to-ink/85" />

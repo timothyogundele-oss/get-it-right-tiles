@@ -1,6 +1,5 @@
 import { Link } from "@tanstack/react-router";
 import { CONTACT, CATALOGUE_PDF, TECH_SPEC_PDF, collections } from "@/data/collections";
-import cdkLogo from "@/assets/cdk-logo.png.asset.json";
 
 export function Footer() {
   return (
@@ -8,7 +7,7 @@ export function Footer() {
       <div className="max-frame container-edge py-24">
         <div className="grid gap-16 md:grid-cols-12">
           <div className="md:col-span-5">
-            <img src={cdkLogo.url} alt="CDK Integrated Industries" className="h-8 w-auto" />
+            <img src="/images/brand/cdk-logo-white.webp" alt="CDK Integrated Industries" className="h-8 w-auto" />
             <p className="eyebrow mt-6 !text-ink-foreground/60">Specify CDK</p>
 
             <h2 className="mt-6 font-display text-[clamp(2.25rem,5vw,4.5rem)] leading-[0.98]">
@@ -80,7 +79,7 @@ export function Footer() {
                 <li><Link to="/collections" className="hover:text-ink-foreground">Collections</Link></li>
                 <li><Link to="/company" className="hover:text-ink-foreground">Company</Link></li>
                 <li><Link to="/projects" className="hover:text-ink-foreground">Our Projects</Link></li>
-                <li><Link to="/distributors" className="hover:text-ink-foreground">Distributors</Link></li>
+                <li><Link to="/showrooms" className="hover:text-ink-foreground">Our Showrooms</Link></li>
                 <li><Link to="/tiles-calculator" className="hover:text-ink-foreground">Tile Calculator</Link></li>
                 <li><Link to="/faq" className="hover:text-ink-foreground">FAQ</Link></li>
                 <li><Link to="/blog" className="hover:text-ink-foreground">Blog</Link></li>

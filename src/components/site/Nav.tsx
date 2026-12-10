@@ -2,12 +2,11 @@ import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { collections } from "@/data/collections";
-import cdkLogo from "@/assets/cdk-logo.png.asset.json";
 
 const aboutLinks = [
   { to: "/company", label: "Company" },
   { to: "/projects", label: "Our Projects" },
-  { to: "/distributors", label: "Distributors" },
+  { to: "/showrooms", label: "Our Showrooms" },
   { to: "/faq", label: "FAQ" },
   { to: "/blog", label: "Blog" },
 ] as const;
@@ -21,27 +20,27 @@ export function Nav() {
   return (
     <header className="absolute inset-x-0 top-0 z-30">
       <div className="max-frame container-edge flex items-center justify-between py-6 text-ink-foreground">
-        <Link to="/" className="flex items-center gap-3">
+        <Link to="/" className="-ml-1 flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:gap-3">
           <img
-            src={cdkLogo.url}
+            src="/images/brand/cdk-logo-white.webp"
             alt="CDK Integrated Industries"
-            className="h-7 w-auto"
+            className="h-16 w-auto"
           />
 
           <span className="hidden h-3 w-px bg-ink-foreground/40 sm:block" />
-          <span className="hidden text-[10px] uppercase tracking-[0.22em] text-ink-foreground/70 sm:block">
+          <span className="whitespace-nowrap text-xs uppercase tracking-[0.22em] text-ink-foreground/85">
             Tiles &amp; Surfaces — Nigeria
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-9 text-[13px] font-medium text-ink-foreground/85 md:flex">
+        <nav className="hidden items-center gap-6 whitespace-nowrap text-sm font-medium text-ink-foreground/85 md:flex">
           {/* About Us dropdown */}
           <div className="group relative">
             <Link to="/company" className="hover:text-ink-foreground">
               About Us
             </Link>
             <div className={dropdownFrame}>
-              <div className="w-56 border border-ink-foreground/15 bg-ink p-6 text-[13px] shadow-2xl">
+              <div className="w-56 border border-ink-foreground/15 bg-ink p-6 text-sm shadow-2xl">
                 <div className="flex flex-col gap-2.5">
                   {aboutLinks.map((l) => (
                     <Link
@@ -55,7 +54,7 @@ export function Nav() {
                 </div>
                 <Link
                   to="/company"
-                  className="mt-3 block border-t border-ink-foreground/15 pt-3 text-[11px] uppercase tracking-[0.16em] text-ink-foreground/60 hover:text-ink-foreground"
+                  className="mt-3 block border-t border-ink-foreground/15 pt-3 text-xs uppercase tracking-[0.16em] text-ink-foreground/60 hover:text-ink-foreground"
                 >
                   About CDK →
                 </Link>
@@ -69,8 +68,8 @@ export function Nav() {
               Collections
             </Link>
             <div className={dropdownFrame}>
-              <div className="max-h-[70vh] w-64 overflow-y-auto border border-ink-foreground/15 bg-ink p-6 text-[13px] shadow-2xl">
-                <p className="text-[10px] uppercase tracking-[0.2em] text-ink-foreground/50">
+              <div className="max-h-[70vh] w-64 overflow-y-auto border border-ink-foreground/15 bg-ink p-6 text-sm shadow-2xl">
+                <p className="text-xs uppercase tracking-[0.2em] text-ink-foreground/50">
                   The Collections
                 </p>
                 <div className="mt-3 flex flex-col gap-2.5">
@@ -87,7 +86,7 @@ export function Nav() {
                 </div>
                 <Link
                   to="/collections"
-                  className="mt-3 block border-t border-ink-foreground/15 pt-3 text-[11px] uppercase tracking-[0.16em] text-ink-foreground/60 hover:text-ink-foreground"
+                  className="mt-3 block border-t border-ink-foreground/15 pt-3 text-xs uppercase tracking-[0.16em] text-ink-foreground/60 hover:text-ink-foreground"
                 >
                   All collections →
                 </Link>
@@ -106,7 +105,7 @@ export function Nav() {
         <div className="flex items-center gap-3">
           <Link
             to="/contact-us"
-            className="group hidden items-center gap-2 border border-ink-foreground/30 px-4 py-2 text-[12px] font-medium uppercase tracking-[0.16em] text-ink-foreground transition-colors hover:bg-ink-foreground hover:text-ink sm:inline-flex"
+            className="group hidden items-center gap-2 whitespace-nowrap border border-ink-foreground/30 px-4 py-2 text-sm font-medium uppercase tracking-[0.16em] text-ink-foreground transition-colors hover:bg-ink-foreground hover:text-ink sm:inline-flex"
           >
             Request Quote
             <span aria-hidden className="transition-transform group-hover:translate-x-0.5">
@@ -128,14 +127,14 @@ export function Nav() {
       {/* Mobile menu */}
       {open && (
         <div className="absolute inset-x-0 top-full z-40 border-y border-ink-foreground/15 bg-ink px-6 pb-8 pt-4 text-ink-foreground md:hidden">
-          <nav className="flex flex-col gap-4 text-[15px] font-medium">
-            <p className="text-[11px] uppercase tracking-[0.2em] text-ink-foreground/50">About Us</p>
+          <nav className="flex flex-col gap-4 text-base font-medium">
+            <p className="text-xs uppercase tracking-[0.2em] text-ink-foreground/50">About Us</p>
             {aboutLinks.map((l) => (
               <Link
                 key={l.to}
                 to={l.to}
                 onClick={() => setOpen(false)}
-                className="pl-4 text-[13.5px] text-ink-foreground/70"
+                className="whitespace-nowrap pl-4 text-sm text-ink-foreground/70"
               >
                 {l.label}
               </Link>
@@ -152,7 +151,7 @@ export function Nav() {
                 to="/collections/$slug"
                 params={{ slug: c.slug }}
                 onClick={() => setOpen(false)}
-                className="pl-4 text-[13.5px] text-ink-foreground/70"
+                className="whitespace-nowrap pl-4 text-sm text-ink-foreground/70"
               >
                 {c.name}
               </Link>
