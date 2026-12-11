@@ -14,7 +14,7 @@ export type TileSize = {
 export const TILE_SIZES: TileSize[] = [
   { id: "300x300", label: "300 × 300", w: 300, h: 300, pcsPerBox: null },
   { id: "300x600", label: "300 × 600", w: 300, h: 600, pcsPerBox: null },
-  { id: "400x400", label: "400 × 400", w: 400, h: 400, pcsPerBox: null },
+  { id: "400x800", label: "400 × 800", w: 400, h: 800, pcsPerBox: null },
   { id: "600x600", label: "600 × 600", w: 600, h: 600, pcsPerBox: 4 },
   { id: "600x1200", label: "600 × 1200", w: 600, h: 1200, pcsPerBox: 2 },
 ];

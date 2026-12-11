@@ -1,3 +1,5 @@
+import { ImageSlot } from "@/components/site/ImageSlot";
+
 export function Heritage() {
   return (
     <section id="heritage" className="bg-background py-28">
@@ -28,6 +30,7 @@ export function Heritage() {
             <span>CDK · 2008</span>
           </div>
         </div>
+        <ImageSlot slot="home.heritage" className="mt-8 md:col-span-12" />
       </div>
     </section>
   );

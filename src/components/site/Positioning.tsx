@@ -1,4 +1,4 @@
-import materialImg from "@/assets/material-detail.jpg";
+import { homeImageAssets } from "@/lib/assets";
 
 export function Positioning() {
   return (
@@ -39,8 +39,8 @@ export function Positioning() {
 
       <div className="mt-24">
         <img
-          src={materialImg}
-          alt="Rectified porcelain edge detail, CDK"
+          src={homeImageAssets.positioning.src}
+          alt={homeImageAssets.positioning.alt}
           width={1920}
           height={900}
           loading="lazy"

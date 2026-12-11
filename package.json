@@ -9,7 +9,9 @@
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "registry:check": "bun scripts/validate-registry.mjs",
+    "brochures:sizes": "bun scripts/generate-brochure-sizes.mjs"
   },
   "dependencies": {
     "@cloudflare/vite-plugin": "^1.25.5",

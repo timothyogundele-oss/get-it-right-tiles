@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageHero } from "@/components/site/PageHero";
 import { useState } from "react";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
@@ -38,7 +39,7 @@ function CollectionsIndex() {
       <Nav />
 
       {/* Header band */}
-      <section className="relative isolate bg-ink pb-20 pt-40 text-ink-foreground">
+      <PageHero page="collections">
         <div className="max-frame container-edge">
           <p className="eyebrow !text-ink-foreground/60">Collections</p>
           <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.98]">
@@ -53,7 +54,7 @@ function CollectionsIndex() {
             fully rectified porcelain.
           </p>
         </div>
-      </section>
+      </PageHero>
 
       <Marquee />
 

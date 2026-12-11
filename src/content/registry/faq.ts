@@ -1,0 +1,101 @@
+import type { RegistryEntry } from "./types";
+import { pageHeroAssets } from "../../lib/assets";
+
+export const faqRegistry: RegistryEntry[] = [
+  {
+    key: "faq.meta.title",
+    label: "Title",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 100,
+    defaultValue: "FAQ — CDK Integrated Industries" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.meta.description",
+    label: "Description",
+    type: "longtext",
+    page: "faq",
+    group: "faq",
+    maxLength: 300,
+    defaultValue: "Frequently asked questions about CDK porcelain tiles: where to buy, custom designs, carton quantities, pricing, and porcelain vs ceramic." as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.meta.og_title",
+    label: "Og Title",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 100,
+    defaultValue: "CDK — Frequently Asked Questions" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.meta.og_description",
+    label: "Og Description",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 300,
+    defaultValue: "Answers on buying, cartons, pricing, and porcelain performance." as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.hero.eyebrow",
+    label: "Eyebrow",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 100,
+    defaultValue: "Answers" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.hero.title",
+    label: "Title",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 180,
+    defaultValue: "Frequently asked questions." as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.hero.image",
+    label: "Image",
+    type: "image",
+    page: "faq",
+    group: "faq",
+    maxLength: 500,
+    defaultValue: { src: pageHeroAssets["faq"].hero.image.src, alt: pageHeroAssets["faq"].hero.image.alt, isPlaceholder: pageHeroAssets["faq"].hero.image.isPlaceholder } as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.contact.prompt",
+    label: "Prompt",
+    type: "text",
+    page: "faq",
+    group: "faq",
+    maxLength: 100,
+    defaultValue: "Question not answered?" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.contact.link",
+    label: "Link",
+    type: "link",
+    page: "faq",
+    group: "faq",
+    maxLength: 100,
+    defaultValue: {
+  "label": "Contact CDK",
+  "href": "/contact-us"
+} as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "faq.contact.email",
+    label: "Email",
+    type: "link",
+    page: "faq",
+    group: "faq",
+    maxLength: 300,
+    defaultValue: {
+  "label": "{{contact_email}}",
+  "href": "mailto:{{contact_email}}"
+} as RegistryEntry["defaultValue"],
+  },
+];

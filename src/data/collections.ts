@@ -1,12 +1,4 @@
-import concreteStoneCover from "@/assets/covers/concrete-stone.jpeg.asset.json";
-import uniCover from "@/assets/covers/uni.jpeg.asset.json";
-import marbleCover from "@/assets/covers/marble.jpeg.asset.json";
-import rusticPunchCover from "@/assets/covers/rustic-punch.jpeg.asset.json";
-import laParedCover from "@/assets/covers/la-pared.jpeg.asset.json";
-import woodCover from "@/assets/covers/wood.jpeg.asset.json";
-import decorSeriesCover from "@/assets/covers/decor-series.jpeg.asset.json";
-import metalSugarCover from "@/assets/covers/metal-sugar-effect.jpeg.asset.json";
-import multiPatternCover from "@/assets/covers/multi-pattern.jpeg.asset.json";
+import { collectionAssetPaths } from "@/lib/assets";
 import { brochureProducts } from "./collection-products";
 import { galleryImages, brochurePdfs } from "./gallery";
 
@@ -38,8 +30,9 @@ export type Collection = {
   group: "Stone & Concrete" | "Marble" | "Uni" | "Wood" | "Wall & Décor" | "Special";
   tagline: string;
   intro: string;
-  /** CDN cover (look-book) or null when the image still needs to be supplied */
+  /** Public collection cover and hero images */
   cover: string | null;
+  hero?: string | null;
   applications: string[];
   formats: string[];
   finishes: Finish[];
@@ -92,7 +85,8 @@ export const collections: Collection[] = [
     tagline: "Earth toned. Urban inspired.",
     intro:
       "From sleek urban floors to earthy, grounded interiors, this collection offers sophisticated surfaces with the strength of porcelain. Perfect for interiors, commercial spaces, and minimalist homes, it’s where form meets function with effortless style.",
-    cover: concreteStoneCover.url,
+    cover: collectionAssetPaths("concrete-stone").cover,
+    hero: collectionAssetPaths("concrete-stone").hero,
     gallery: galleryImages["concrete-stone"],
     pdfUrl: brochurePdfs["concrete-stone"],
     brochureSummary:
@@ -111,7 +105,8 @@ export const collections: Collection[] = [
     tagline: "Elegant surfaces for modern living.",
     intro:
       "With a clean palette and versatile finish, Uni collection offers a canvas for architects and designers to craft calm, cohesive spaces that speak with quiet confidence. From understated luxury to bold monochromes, Uni collection brings harmony, clarity, and timeless style to every surface.",
-    cover: uniCover.url,
+    cover: collectionAssetPaths("uni").cover,
+    hero: collectionAssetPaths("uni").hero,
     gallery: galleryImages["uni"],
     pdfUrl: brochurePdfs["uni"],
     brochureSummary:
@@ -130,7 +125,8 @@ export const collections: Collection[] = [
     tagline: "Crafted for beauty. Built to endure.",
     intro:
       "Expertly crafted porcelain tiles that mirror the depth, veining, and prestige of natural marble. Designed for those who demand both beauty and performance. Each tile offers refined aesthetics with superior durability, transforming interiors into enduring works of art.",
-    cover: marbleCover.url,
+    cover: collectionAssetPaths("marble").cover,
+    hero: collectionAssetPaths("marble").hero,
     gallery: galleryImages["marble"],
     pdfUrl: brochurePdfs["marble"],
     brochureSummary:
@@ -149,7 +145,8 @@ export const collections: Collection[] = [
     tagline: "Bold surfaces. Lasting impressions.",
     intro:
       "Turn your space into a masterpiece with accent wall tiles in an array of geometric shapes and patterns. Each tile is a tactile experience, capturing the warmth of natural stone with the resilience and beauty of premium porcelain. Perfect for expressive spaces, bold interiors, and architectural depth.",
-    cover: rusticPunchCover.url,
+    cover: collectionAssetPaths("rustic-punch").cover,
+    hero: collectionAssetPaths("rustic-punch").hero,
     gallery: galleryImages["rustic-punch"],
     pdfUrl: brochurePdfs["rustic-punch"],
     brochureSummary:
@@ -168,7 +165,8 @@ export const collections: Collection[] = [
     tagline: "Because ordinary is never enough.",
     intro:
       "From subtle, polished finishes to bold, sculptural patterns, La Pared is a curated expression of modern sophistication crafted for accent walls, feature panels, and interior spaces where design meets distinction. Designer-inspired 3D textures and finishes; ideal for living rooms, bathrooms and commercial interiors; durable, lightweight and easy to maintain; precision-crafted for seamless wall applications.",
-    cover: laParedCover.url,
+    cover: collectionAssetPaths("la-pared").cover,
+    hero: collectionAssetPaths("la-pared").hero,
     gallery: galleryImages["la-pared"],
     pdfUrl: brochurePdfs["la-pared"],
     brochureSummary:
@@ -187,7 +185,8 @@ export const collections: Collection[] = [
     tagline: "Warm, cozy, and fully vitrified.",
     intro:
       "Feel at home on warm and cozy wood-look porcelain tiles from our Wood Collection. These floor tiles, ranging from light to dark wood effect, are suitable for bathrooms and living rooms — the visual of timber with the water performance of fully vitrified porcelain.",
-    cover: woodCover.url,
+    cover: collectionAssetPaths("wood").cover,
+    hero: collectionAssetPaths("wood").hero,
     gallery: galleryImages["wood"],
     pdfUrl: brochurePdfs["wood"],
     brochureSummary:
@@ -206,7 +205,8 @@ export const collections: Collection[] = [
     tagline: "Patterns with personality.",
     intro:
       "The Décor Series gathers CDK’s patterned wall tiles — florals, geometrics, and textured reliefs from across the range — into one indexed look book. Pair a décor with its plain-field companion tile to build accent walls with a single specification.",
-    cover: decorSeriesCover.url,
+    cover: collectionAssetPaths("decor-series").cover,
+    hero: collectionAssetPaths("decor-series").hero,
     gallery: galleryImages["decor-series"],
     pdfUrl: brochurePdfs["decor-series"],
     brochureSummary:
@@ -224,7 +224,8 @@ export const collections: Collection[] = [
     tagline: "A shimmer that holds its edge.",
     intro:
       "The Metal Sugar Effect Collection brings a granular, light-catching surface to feature walls — a metallic sheen fired into a fully vitrified porcelain body, so the effect stays crisp where paint, wallpaper, or foil would fail.",
-    cover: metalSugarCover.url,
+    cover: collectionAssetPaths("metal-sugar-effect").cover,
+    hero: collectionAssetPaths("metal-sugar-effect").hero,
     gallery: galleryImages["metal-sugar-effect"],
     pdfUrl: brochurePdfs["metal-sugar-effect"],
     brochureSummary:
@@ -242,7 +243,8 @@ export const collections: Collection[] = [
     tagline: "One floor. Many voices.",
     intro:
       "Multi Pattern tiles are made for unique designs — mixed pattern bodies that read as a single composed surface once laid. Explore our Multi-Pattern tiles for interiors that refuse the ordinary.",
-    cover: multiPatternCover.url,
+    cover: collectionAssetPaths("multi-pattern").cover,
+    hero: collectionAssetPaths("multi-pattern").hero,
     gallery: galleryImages["multi-pattern"],
     pdfUrl: brochurePdfs["multi-pattern"],
     brochureSummary:

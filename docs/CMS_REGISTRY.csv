@@ -1,0 +1,610 @@
+key,page,group,type,default,max_length,source_file,store,phase
+home.meta.title,home,SEO,text,"CDK — Specification-grade porcelain, made in Nigeria",100,src/routes/index.tsx,registry,4
+home.meta.description,home,SEO,longtext,CDK Integrated Industries. Rectified porcelain tile manufactured to EN 14411 / ISO 13006 in Nigeria. Get it right — you can't afford to do it again.,300,src/routes/index.tsx,registry,4
+home.meta.og_title,home,SEO,text,CDK — Get it right. You can't afford to do it again.,100,src/routes/index.tsx,registry,4
+home.meta.og_description,home,SEO,longtext,"Specification-grade porcelain by CDK Integrated Industries, a Chagoury Group company.",300,src/routes/index.tsx,registry,4
+home.hero.eyebrow,home,Hero,text,CDK INTEGRATED INDUSTRIES · TRUSTED NAME IN PORCELAIN TILES,100,src/components/site/Hero.tsx,registry,4
+home.hero.title,home,Hero,longtext,Get It Right. You Can’t Afford to Do It Again.,180,src/components/site/Hero.tsx,registry,4
+home.hero.body,home,Hero,longtext,"Specification-grade porcelain, manufactured in Nigeria to EN 14411 / ISO 13006. Built for the projects you will be judged on a decade from now.",500,src/components/site/Hero.tsx,registry,4
+home.hero.cta.projects,home,Hero,link,"{""label"":""See Reference Projects"",""href"":""#projects""}",200,src/components/site/Hero.tsx,registry,4
+home.hero.cta.datasheet,home,Hero,link,"{""label"":""Request Datasheet"",""href"":""#audience""}",200,src/components/site/Hero.tsx,registry,4
+home.hero.image,home,Hero,image,"{""src"":""/images/site/hero-lobby.webp"",""alt"":""CDK porcelain installation, hospitality lobby, Lagos""}",500,src/components/site/Hero.tsx,registry,7
+home.marquee.items.1,home,Proof points,list-item,"[""EN 14411 / ISO 13006""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.2,home,Proof points,list-item,"[""Water Absorption ≤ 0.5%""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.3,home,Proof points,list-item,"[""Rectified Edge""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.4,home,Proof points,list-item,"[""PEI Class IV–V""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.5,home,Proof points,list-item,"[""DCOF Compliant""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.6,home,Proof points,list-item,"[""Manufactured in Nigeria""]",100,src/components/site/Marquee.tsx,registry,4
+home.marquee.items.7,home,Proof points,list-item,"[""Chagoury Group""]",100,src/components/site/Marquee.tsx,registry,4
+home.positioning.eyebrow,home,Positioning,text,01 — The Brief,100,src/components/site/Positioning.tsx,registry,4
+home.positioning.title,home,Positioning,longtext,A floor specified today will be judged in 2040.,200,src/components/site/Positioning.tsx,registry,4
+home.positioning.body.1,home,Positioning,longtext,"Tile is the single longest-lived material decision on a project. It outlasts the furniture, the fixtures, the paint, and most of the people who specified it. Choosing on price alone is a debt the building inherits — re-laid lobbies, crazed glaze in year three, slip claims in year five, replacement runs that no longer match.",1000,src/components/site/Positioning.tsx,registry,4
+home.positioning.body.2,home,Positioning,longtext,"CDK is engineered against that outcome. Rectified porcelain, sub-half-percent absorption, manufactured to European specification on Nigerian soil. We are not the cheapest tile in the market. We are the one you do not have to replace.",800,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.1.value,home,Positioning,list-item,"[""≤ 0.5%""]",30,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.1.label,home,Positioning,list-item,"[""Water absorption""]",80,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.2.value,home,Positioning,list-item,[14411],30,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.2.label,home,Positioning,list-item,"[""EN / ISO standard""]",80,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.3.value,home,Positioning,list-item,"[""V""]",30,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.3.label,home,Positioning,list-item,"[""PEI abrasion class""]",80,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.4.value,home,Positioning,list-item,[1973],30,src/components/site/Positioning.tsx,registry,4
+home.positioning.stats.4.label,home,Positioning,list-item,"[""Chagoury Group, est.""]",80,src/components/site/Positioning.tsx,registry,4
+home.positioning.image,home,Positioning,image,"{""src"":""/images/site/material-detail.webp"",""alt"":""Rectified porcelain edge detail, CDK""}",500,src/components/site/Positioning.tsx,registry,4
+home.projects.eyebrow,home,Projects,text,02 — Our Projects,100,src/components/site/Projects.tsx,registry,4
+home.projects.title,home,Projects,text,Spaces made to last.,120,src/components/site/Projects.tsx,registry,4
+home.projects.cta,home,Projects,link,"{""label"":""Explore our projects"",""href"":""/projects""}",200,src/components/site/Projects.tsx,registry,4
+home.projects.empty_caption,home,Projects,text,Project photography to be added,120,src/components/site/Projects.tsx,registry,4
+home.specification.eyebrow,home,Specification,text,03 — Specification,100,src/components/site/Specification.tsx,registry,4
+home.specification.title,home,Specification,longtext,For the people who write the schedule of finishes.,180,src/components/site/Specification.tsx,registry,4
+home.specification.body,home,Specification,longtext,"Every CDK SKU is tested and documented to the European norm. Architects and specifiers can request the full datasheet, technical drawings, and CAD/BIM blocks for any active collection.",500,src/components/site/Specification.tsx,registry,4
+home.specification.cta,home,Specification,link,"{""label"":""Request Datasheet"",""href"":""#contact""}",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.1.label,home,Specification,list-item,"[""Standard""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.1.value,home,Specification,list-item,"[""EN 14411 Annex G / ISO 13006 BIa""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.1.note,home,Specification,list-item,"[""Dry-pressed porcelain, group BIa""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.2.label,home,Specification,list-item,"[""Water absorption""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.2.value,home,Specification,list-item,"[""≤ 0.5%""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.2.note,home,Specification,list-item,"[""Per ISO 10545-3""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.3.label,home,Specification,list-item,"[""Modulus of rupture""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.3.value,home,Specification,list-item,"[""≥ 35 N/mm²""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.3.note,home,Specification,list-item,"[""Per ISO 10545-4""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.4.label,home,Specification,list-item,"[""Abrasion resistance""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.4.value,home,Specification,list-item,"[""PEI Class IV–V""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.4.note,home,Specification,list-item,"[""Per ISO 10545-7, glazed tiles""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.5.label,home,Specification,list-item,"[""Slip resistance""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.5.value,home,Specification,list-item,"[""R10 / R11 · DCOF ≥ 0.42""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.5.note,home,Specification,list-item,"[""Per DIN 51130 / ANSI A326.3""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.6.label,home,Specification,list-item,"[""Edge""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.6.value,home,Specification,list-item,"[""Rectified""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.6.note,home,Specification,list-item,"[""Calibrated for 2 mm joint""]",200,src/components/site/Specification.tsx,registry,4
+home.specification.rows.7.label,home,Specification,list-item,"[""Certification""]",80,src/components/site/Specification.tsx,registry,4
+home.specification.rows.7.value,home,Specification,list-item,"[""SON · MAN · NEPC · CE marked""]",120,src/components/site/Specification.tsx,registry,4
+home.specification.rows.7.note,home,Specification,list-item,"[""On request""]",200,src/components/site/Specification.tsx,registry,4
+home.audience.eyebrow,home,Audience,text,04 — Choose your door,100,src/components/site/Audience.tsx,registry,4
+home.audience.title,home,Audience,text,Three audiences. Three honest paths.,160,src/components/site/Audience.tsx,registry,4
+home.audience.intro,home,Audience,longtext,"One funnel does not serve a homeowner, a specifier, and a distributor. We stopped pretending it did.",300,src/components/site/Audience.tsx,registry,4
+home.audience.items.1.number,home,Audience,list-item,"[""I""]",10,src/components/site/Audience.tsx,registry,4
+home.audience.items.1.label,home,Audience,list-item,"[""Homeowner""]",80,src/components/site/Audience.tsx,registry,4
+home.audience.items.1.title,home,Audience,list-item,"[""Designing a home you intend to keep.""]",180,src/components/site/Audience.tsx,registry,4
+home.audience.items.1.body,home,Audience,list-item,"[""Visit a CDK showroom, take samples home, and have your contractor specify against a real datasheet — not a market guess.""]",500,src/components/site/Audience.tsx,registry,4
+home.audience.items.1.cta,home,Audience,link,"{""label"":""Find a showroom"",""href"":""#contact""}",100,src/components/site/Audience.tsx,registry,4
+home.audience.items.2.number,home,Audience,list-item,"[""II""]",10,src/components/site/Audience.tsx,registry,4
+home.audience.items.2.label,home,Audience,list-item,"[""Architect & Specifier""]",80,src/components/site/Audience.tsx,registry,4
+home.audience.items.2.title,home,Audience,list-item,"[""Writing tile into the schedule of finishes.""]",180,src/components/site/Audience.tsx,registry,4
+home.audience.items.2.body,home,Audience,list-item,"[""Download datasheets, CAD/BIM blocks, slip and absorption certificates. Order specifier samples direct from the factory.""]",500,src/components/site/Audience.tsx,registry,4
+home.audience.items.2.cta,home,Audience,link,"{""label"":""Open the specifier portal"",""href"":""#contact""}",100,src/components/site/Audience.tsx,registry,4
+home.audience.items.3.number,home,Audience,list-item,"[""III""]",10,src/components/site/Audience.tsx,registry,4
+home.audience.items.3.label,home,Audience,list-item,"[""Distributor & Trade""]",80,src/components/site/Audience.tsx,registry,4
+home.audience.items.3.title,home,Audience,list-item,"[""Stocking a brand that doesn’t come back.""]",180,src/components/site/Audience.tsx,registry,4
+home.audience.items.3.body,home,Audience,list-item,"[""Apply for CDK trade terms. Consistent supply, protected pricing, marketing assets and showroom support for activated dealers.""]",500,src/components/site/Audience.tsx,registry,4
+home.audience.items.3.cta,home,Audience,link,"{""label"":""Apply for trade terms"",""href"":""#contact""}",100,src/components/site/Audience.tsx,registry,4
+home.collections.eyebrow,home,Collections,text,05 — Collections,100,src/components/site/Collections.tsx,registry,4
+home.collections.title,home,Collections,text,The collections. One standard.,160,src/components/site/Collections.tsx,registry,4
+home.collections.intro,home,Collections,longtext,"Concrete & Stone. Uni. Marble. Rustic Punch. La Pared. Wood. Décor Series. Metal Sugar Effect. Multi Pattern — every one on the same fully vitrified, fully rectified body. Browse by look, then request samples in three clicks.",600,src/components/site/Collections.tsx,registry,4
+home.heritage.eyebrow,home,Heritage,text,06 — Heritage,100,src/components/site/Heritage.tsx,registry,4
+home.heritage.title,home,Heritage,text,Backed by half a century of building Nigeria.,180,src/components/site/Heritage.tsx,registry,4
+home.heritage.body.1,home,Heritage,longtext,"CDK Integrated Industries is part of the Chagoury Group — the institutional builder behind Eko Atlantic, the Eko Hotel, and five decades of Nigeria’s most consequential infrastructure.",500,src/components/site/Heritage.tsx,registry,4
+home.heritage.body.2,home,Heritage,longtext,"That lineage is not décor. It is the reason a CDK warranty means something, the reason our supply runs hold across calendar years, and the reason we specify to the standards European mills specify to. Our address has not changed. Our standard has not slipped.",600,src/components/site/Heritage.tsx,registry,4
+home.heritage.facts.1,home,Heritage,list-item,"[""Chagoury Group""]",100,src/components/site/Heritage.tsx,registry,4
+home.heritage.facts.2,home,Heritage,list-item,"[""Est. 1971 · Lagos""]",100,src/components/site/Heritage.tsx,registry,4
+home.heritage.facts.3,home,Heritage,list-item,"[""CDK · 2008""]",100,src/components/site/Heritage.tsx,registry,4
+home.catalogue.eyebrow,home,Catalogue,text,07 — Plan & specify,100,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.title,home,Catalogue,longtext,"Estimate your order, then hold the catalogue.",180,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.calculator.title,home,Catalogue,list-item,"[""Tile Calculator""]",100,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.calculator.note,home,Catalogue,list-item,"[""Room area + 10% wastage → tiles and cartons""]",160,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.pdf.title,home,Catalogue,list-item,"[""Tiles Catalogue (PDF)""]",100,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.pdf.note,home,Catalogue,list-item,"[""All collections · official CDK brochure""]",160,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.spec.title,home,Catalogue,list-item,"[""Technical Specification (PDF)""]",100,src/components/site/CatalogueBand.tsx,registry,4
+home.catalogue.spec.note,home,Catalogue,list-item,"[""ISO 13006:2018 test data""]",160,src/components/site/CatalogueBand.tsx,registry,4
+company.meta.title,company,SEO,text,About Us — CDK Integrated Industries,100,src/routes/company.tsx,registry,4
+company.meta.description,company,SEO,longtext,"CDK Integrated Industries manufactures premium porcelain tiles in Sagamu, Ogun State — 600×1200 to 300×300, in matt, gloss, rustic and polished finishes. Mission and vision.",300,src/routes/company.tsx,registry,4
+company.meta.og_title,company,SEO,text,About CDK Integrated Industries,100,src/routes/company.tsx,registry,4
+company.meta.og_description,company,SEO,longtext,A world-class Nigerian manufacturer of premium porcelain tiles.,300,src/routes/company.tsx,registry,4
+company.hero.eyebrow,company,Hero,text,Company,100,src/routes/company.tsx,registry,4
+company.hero.title,company,Hero,text,About Us.,150,src/routes/company.tsx,registry,4
+company.hero.subtitle,company,Hero,text,Best in the art of tiles.,180,src/routes/company.tsx,registry,4
+company.hero.body,company,Hero,longtext,"CDK Porcelain Tiles provide a versatile tiling solution for residential and commercial spaces — with contemporary designs and various sizes (600×1200, 600×600, 400×400, 300×600, 300×300) in matt, gloss, rustic, and polished finishes.",600,src/routes/company.tsx,registry,4
+company.hero.image,company,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/company.tsx,registry,7
+company.applications.eyebrow,company,Applications,text,01 — Where CDK tiles belong,100,src/routes/company.tsx,registry,4
+company.applications.title,company,Applications,text,One body. Many rooms.,150,src/routes/company.tsx,registry,4
+company.applications.body.1,company,Applications,longtext,"In residential settings, these tiles enhance the living room, bedroom, bathroom, and kitchen — offering both aesthetics and comfort. In commercial spaces like offices, reception areas, lounges, and showrooms, they create a professional and lasting impression.",700,src/routes/company.tsx,registry,4
+company.applications.body.2,company,Applications,longtext,"Furthermore, CDK Porcelain Tiles are ideal for high-traffic areas — hotels, malls, hospitals, and schools — thanks to their durability and contemporary designs. They surpass international standards, ensuring longevity and easy maintenance, making them a dependable choice for any space.",700,src/routes/company.tsx,registry,4
+company.facilities.1.label,company,Facilities,text,factory — Sagamu plant placeholder,100,src/routes/company.tsx,registry,4
+company.facilities.1.image,company,Facilities,image,"{""src"":null,""alt"":""Verified factory image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.facilities.2.label,company,Facilities,text,production line placeholder,100,src/routes/company.tsx,registry,4
+company.facilities.2.image,company,Facilities,image,"{""src"":null,""alt"":""Verified production line image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.facilities.3.label,company,Facilities,text,showroom placeholder,100,src/routes/company.tsx,registry,4
+company.facilities.3.image,company,Facilities,image,"{""src"":null,""alt"":""Verified showroom image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.mission.section,company,Mission,text,02 — Mission & Vision,100,src/routes/company.tsx,registry,4
+company.mission.title,company,Mission,text,What we are here to do.,150,src/routes/company.tsx,registry,4
+company.mission.label,company,Mission,text,Mission,60,src/routes/company.tsx,registry,4
+company.mission.body,company,Mission,longtext,"Our mission is to create value for our customers, employees, shareholders and communities through the production and sales of products that meet and exceed international standards, without compromising our core values.",700,src/routes/company.tsx,registry,4
+company.vision.label,company,Vision,text,Vision,60,src/routes/company.tsx,registry,4
+company.vision.body,company,Vision,longtext,"Our vision is to become a world-class Nigerian manufacturer, renowned globally for delivering premium-quality tiles and setting the benchmark for excellence, innovation, and reliability in the building materials industry.",700,src/routes/company.tsx,registry,4
+company.range.section,company,Range,text,03 — The range,100,src/routes/company.tsx,registry,4
+company.range.title,company,Range,text,Sizes & finishes.,150,src/routes/company.tsx,registry,4
+company.range.sizes.label,company,Range,text,Sizes,60,src/routes/company.tsx,registry,4
+company.range.sizes.1,company,Range,list-item,"[""600×1200""]",40,src/routes/company.tsx,registry,4
+company.range.sizes.2,company,Range,list-item,"[""600×600""]",40,src/routes/company.tsx,registry,4
+company.range.sizes.3,company,Range,list-item,"[""400×400""]",40,src/routes/company.tsx,registry,4
+company.range.sizes.4,company,Range,list-item,"[""300×600""]",40,src/routes/company.tsx,registry,4
+company.range.sizes.5,company,Range,list-item,"[""300×300""]",40,src/routes/company.tsx,registry,4
+company.range.finishes.label,company,Range,text,Finishes,60,src/routes/company.tsx,registry,4
+company.range.finishes.1,company,Range,list-item,"[""Matt""]",40,src/routes/company.tsx,registry,4
+company.range.finishes.2,company,Range,list-item,"[""Gloss""]",40,src/routes/company.tsx,registry,4
+company.range.finishes.3,company,Range,list-item,"[""Rustic""]",40,src/routes/company.tsx,registry,4
+company.range.finishes.4,company,Range,list-item,"[""Polished""]",40,src/routes/company.tsx,registry,4
+company.range.attributes,company,Range,longtext,"Attribute highlights reported for the range: 0.5% water absorption ratio, resistance to crazing, surface and deep abrasion, stain and chemical resistance, and thermal shock.",500,src/routes/company.tsx,registry,4
+company.range.cta,company,Range,link,"{""label"":""Explore the collections"",""href"":""/collections""}",180,src/routes/company.tsx,registry,4
+projects.meta.title,projects,SEO,text,Our Projects — CDK Integrated Industries,100,src/routes/projects.tsx,registry,4
+projects.meta.description,projects,SEO,longtext,"Explore CDK Integrated Industries projects and the residential, hospitality and commercial spaces finished with porcelain tile.",300,src/routes/projects.tsx,registry,4
+projects.meta.og_title,projects,SEO,text,Our Projects — CDK Integrated Industries,100,src/routes/projects.tsx,registry,4
+projects.meta.og_description,projects,SEO,text,"Project references from CDK Integrated Industries, Nigeria.",300,src/routes/projects.tsx,registry,4
+projects.hero.eyebrow,projects,Hero,text,CDK Integrated Industries,100,src/routes/projects.tsx,registry,4
+projects.hero.title,projects,Hero,text,Our Projects.,150,src/routes/projects.tsx,registry,4
+projects.hero.subtitle,projects,Hero,text,Built to belong.,150,src/routes/projects.tsx,registry,4
+projects.hero.body,projects,Hero,longtext,"A considered surface can change how a room feels and how it performs. Explore CDK project references across homes, hospitality and commercial spaces.",500,src/routes/projects.tsx,registry,4
+projects.hero.location,projects,Hero,text,Nigeria · Porcelain surfaces,120,src/routes/projects.tsx,registry,4
+projects.hero.image,projects,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/projects.tsx,registry,7
+projects.archive.eyebrow,projects,Archive,text,01 — Project archive,100,src/routes/projects.tsx,registry,4
+projects.archive.title,projects,Archive,text,"Work, in context.",150,src/routes/projects.tsx,registry,4
+projects.archive.filter_aria,projects,Archive,text,Filter projects by sector,100,src/routes/projects.tsx,registry,4
+projects.empty.body,projects,Archive,longtext,Project photography and verified project details are being prepared. These spaces mark the kinds of settings CDK serves; they are not project credits.,500,src/routes/projects.tsx,registry,4
+projects.fallback.caption,projects,Archive,text,Project photography to be added,100,src/components/site/Projects.tsx,registry,4
+projects.cta.eyebrow,projects,CTA,text,Start a conversation,100,src/routes/projects.tsx,registry,4
+projects.cta.title,projects,CTA,text,Tell us what you are building.,180,src/routes/projects.tsx,registry,4
+projects.cta.button,projects,CTA,link,"{""label"":""Request a quote"",""href"":""/contact-us""}",180,src/routes/projects.tsx,registry,4
+faq.meta.title,faq,SEO,text,FAQ — CDK Integrated Industries,100,src/routes/faq.tsx,registry,3
+faq.meta.description,faq,SEO,longtext,"Frequently asked questions about CDK porcelain tiles: where to buy, custom designs, carton quantities, pricing, and porcelain vs ceramic.",300,src/routes/faq.tsx,registry,3
+faq.meta.og_title,faq,SEO,text,CDK — Frequently Asked Questions,100,src/routes/faq.tsx,registry,3
+faq.meta.og_description,faq,SEO,text,"Answers on buying, cartons, pricing, and porcelain performance.",300,src/routes/faq.tsx,registry,3
+faq.hero.eyebrow,faq,Hero,text,Answers,100,src/routes/faq.tsx,registry,3
+faq.hero.title,faq,Hero,text,Frequently asked questions.,180,src/routes/faq.tsx,registry,3
+faq.hero.image,faq,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/faq.tsx,registry,3
+faq.contact.prompt,faq,Contact,text,Question not answered?,100,src/routes/faq.tsx,registry,3
+faq.contact.link,faq,Contact,link,"{""label"":""Contact CDK"",""href"":""/contact-us""}",100,src/routes/faq.tsx,registry,3
+faq.items.1.question,faq,FAQs,text,"[""Where can I buy CDK tiles?""]",250,src/routes/faq.tsx,table,5
+faq.items.1.answer,faq,FAQs,longtext,CDK porcelain tiles can be bought at building materials markets and through our network of authorized distributors located nationwide.,1500,src/routes/faq.tsx,table,5
+faq.items.2.question,faq,FAQs,text,"[""Does CDK produce custom tiles for projects?""]",250,src/routes/faq.tsx,table,5
+faq.items.2.answer,faq,FAQs,longtext,"Yes — CDK offers custom tile design services and has produced bespoke porcelain tiles for hotels, religious, and corporate institutions in Nigeria. Email sales@cdkindustries.com to bring your vision to life.",1500,src/routes/faq.tsx,table,5
+faq.items.3.question,faq,FAQs,text,"[""How many tiles are in a carton?""]",250,src/routes/faq.tsx,table,5
+faq.items.3.answer,faq,FAQs,longtext,"The number of tiles in a carton depends on the size and type. For CDK’s 60×60 tiles, a carton typically includes 4 tiles. For specific quantities and products available in Nigeria, please contact our customer support.",1500,src/routes/faq.tsx,table,5
+faq.items.4.question,faq,FAQs,text,"[""How much are CDK tiles?""]",250,src/routes/faq.tsx,table,5
+faq.items.4.answer,faq,FAQs,longtext,"The cost of CDK porcelain tiles depends on factors such as the tile series, size, design, and quantity. To get accurate pricing tailored to your needs, request a free quote from the CDK team — sales@cdkindustries.com.",1500,src/routes/faq.tsx,table,5
+faq.items.5.question,faq,FAQs,text,"[""What is the difference between porcelain and ceramic tiles?""]",250,src/routes/faq.tsx,table,5
+faq.items.5.answer,faq,FAQs,longtext,"Porcelain tiles are denser, less porous, and more durable than ceramic tiles, making them better for heavy traffic and outdoor use, while ceramic tiles are lighter and easier to cut.",1500,src/routes/faq.tsx,table,5
+faq.items.6.question,faq,FAQs,text,"[""Are porcelain tiles vitrified?""]",250,src/routes/faq.tsx,table,5
+faq.items.6.answer,faq,FAQs,longtext,"Yes, porcelain tiles are vitrified because they are fired at very high temperatures, making them dense, non-porous, and highly durable.",1500,src/routes/faq.tsx,table,5
+blog.meta.title,blog,SEO,text,Blog — CDK Integrated Industries,100,src/routes/blog.tsx,registry,4
+blog.meta.description,blog,SEO,longtext,"The CDK journal: technical guidance, project notes and news from Nigeria's porcelain tile manufacturer. First stories in preparation.",300,src/routes/blog.tsx,registry,4
+blog.meta.og_title,blog,SEO,text,The CDK Journal,100,src/routes/blog.tsx,registry,4
+blog.meta.og_description,blog,SEO,text,"Technical guidance, project notes and news from CDK Integrated Industries.",300,src/routes/blog.tsx,registry,4
+blog.hero.eyebrow,blog,Hero,text,Journal,100,src/routes/blog.tsx,registry,4
+blog.hero.title,blog,Hero,text,Notes from the factory floor.,180,src/routes/blog.tsx,registry,4
+blog.hero.intro,blog,Hero,longtext,"The CDK journal — technical guidance, project notes and trade news from our Sagamu plant. The first stories are in preparation; nothing is published until it is verified.",500,src/routes/blog.tsx,registry,4
+blog.hero.image,blog,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/blog.tsx,registry,7
+blog.topics.1.category,blog,Topics,text,Technical,80,src/routes/blog.tsx,table,5
+blog.topics.1.title,blog,Topics,text,Why 0.5% water absorption decides whether a tile survives,180,src/routes/blog.tsx,table,5
+blog.topics.1.body,blog,Topics,longtext,The single specification that separates porcelain from ordinary ceramic — and what EN 14411 / ISO 13006 testing actually proves.,500,src/routes/blog.tsx,table,5
+blog.topics.1.status,blog,Topics,text,In preparation,80,src/routes/blog.tsx,table,5
+blog.topics.2.category,blog,Topics,text,Projects,80,src/routes/blog.tsx,table,5
+blog.topics.2.title,blog,Topics,text,"Case study: hotel-scale tiling, from spec to handover",180,src/routes/blog.tsx,table,5
+blog.topics.2.body,blog,Topics,longtext,A walkthrough of a large Nigerian hospitality installation using CDK porcelain — pending project photography.,500,src/routes/blog.tsx,table,5
+blog.topics.2.status,blog,Topics,text,In preparation,80,src/routes/blog.tsx,table,5
+blog.topics.3.category,blog,Topics,text,Trade,80,src/routes/blog.tsx,table,5
+blog.topics.3.title,blog,Topics,text,What “not biscuits like others” means in practice,180,src/routes/blog.tsx,table,5
+blog.topics.3.body,blog,Topics,longtext,"Full-body porcelain versus glazed biscuit tiles, explained for distributors and their customers.",500,src/routes/blog.tsx,table,5
+blog.topics.3.status,blog,Topics,text,In preparation,80,src/routes/blog.tsx,table,5
+blog.topics.4.category,blog,Topics,text,Guides,80,src/routes/blog.tsx,table,5
+blog.topics.4.title,blog,Topics,text,How much tile do you actually need?,180,src/routes/blog.tsx,table,5
+blog.topics.4.body,blog,Topics,longtext,"Room measurement, wastage allowances and format choice — the method behind our tiles calculator.",500,src/routes/blog.tsx,table,5
+blog.topics.4.status,blog,Topics,text,In preparation,80,src/routes/blog.tsx,table,5
+blog.cta.eyebrow,blog,CTA,text,Have a question while you wait?,120,src/routes/blog.tsx,registry,4
+blog.cta.title,blog,CTA,text,Ask us directly.,120,src/routes/blog.tsx,registry,4
+blog.cta.quote,blog,CTA,link,"{""label"":""Request a quote"",""href"":""/contact-us""}",160,src/routes/blog.tsx,registry,4
+blog.cta.email_prefix,blog,CTA,text,Email,60,src/routes/blog.tsx,registry,4
+contact.meta.title,contact-us,SEO,text,Contact Us — CDK Integrated Industries,100,src/routes/contact-us.tsx,registry,4
+contact.meta.description,contact-us,SEO,longtext,"Contact CDK Integrated Industries: Sagamu Interchange, Lagos–Ibadan Expressway, Ogun State. Phone +234 906 206 9918 · sales@cdkindustries.com.",300,src/routes/contact-us.tsx,registry,4
+contact.meta.og_title,contact-us,SEO,text,Contact CDK Integrated Industries,100,src/routes/contact-us.tsx,registry,4
+contact.meta.og_description,contact-us,SEO,text,"Phones, email and address for CDK porcelain tiles, Nigeria.",300,src/routes/contact-us.tsx,registry,4
+contact.hero.eyebrow,contact-us,Hero,text,Contact,100,src/routes/contact-us.tsx,registry,4
+contact.hero.title,contact-us,Hero,text,Contact us today to schedule a consultation.,180,src/routes/contact-us.tsx,registry,4
+contact.hero.image,contact-us,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/contact-us.tsx,registry,7
+contact.details.section,contact-us,Details,text,01 — Reach CDK,100,src/routes/contact-us.tsx,registry,4
+contact.details.phone_label,contact-us,Details,text,Phone,60,src/routes/contact-us.tsx,registry,4
+contact.details.email_label,contact-us,Details,text,Email,60,src/routes/contact-us.tsx,registry,4
+contact.details.address_label,contact-us,Details,text,Address,60,src/routes/contact-us.tsx,registry,4
+contact.details.hours,contact-us,Details,longtext,"Factory and head office at Sagamu Interchange, Ogun State — open Monday to Friday, 8am–5pm; Saturday, 8am–2pm.",300,src/routes/contact-us.tsx,registry,4
+contact.form.section,contact-us,Form,text,02 — Send a message,100,src/routes/contact-us.tsx,registry,4
+contact.form.title,contact-us,Form,text,Tell us about your project.,180,src/routes/contact-us.tsx,registry,4
+contact.form.disclosure,contact-us,Form,longtext,Submitting opens your email app with this message addressed to CDK sales — nothing is sent until you press send in your mail client.,400,src/routes/contact-us.tsx,registry,4
+contact.form.name_label,contact-us,Form,text,Full name,80,src/routes/contact-us.tsx,registry,4
+contact.form.email_label,contact-us,Form,text,Email,80,src/routes/contact-us.tsx,registry,4
+contact.form.phone_label,contact-us,Form,text,Phone,80,src/routes/contact-us.tsx,registry,4
+contact.form.message_label,contact-us,Form,text,Message *,80,src/routes/contact-us.tsx,registry,4
+contact.form.success_eyebrow,contact-us,Form,text,Opening your email app,100,src/routes/contact-us.tsx,registry,4
+contact.form.success_body,contact-us,Form,longtext,"Your email client should now open with this message addressed to {{contact_email}}. If nothing happens, write to us directly at [contact email].",500,src/routes/contact-us.tsx,registry,4
+contact.form.edit,contact-us,Form,text,← Edit message,80,src/routes/contact-us.tsx,registry,4
+calculator.meta.title,tiles-calculator,SEO,text,Tile Calculator — CDK Integrated Industries,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.meta.description,tiles-calculator,SEO,longtext,"Work out how many CDK porcelain tiles and cartons your room needs: select the tile size, enter the room area in square metres, add 10% wastage, and get the result.",300,src/routes/tiles-calculator.tsx,registry,4
+calculator.meta.og_title,tiles-calculator,SEO,text,CDK Tile Calculator,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.meta.og_description,tiles-calculator,SEO,text,"Select tile size, enter room area and wastage — get tiles and cartons.",300,src/routes/tiles-calculator.tsx,registry,4
+calculator.hero.eyebrow,tiles-calculator,Hero,text,Tools,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.hero.title,tiles-calculator,Hero,text,Tile calculator.,180,src/routes/tiles-calculator.tsx,registry,4
+calculator.hero.intro,tiles-calculator,Hero,longtext,"Three steps: select the tile size, enter the room details, get the number of tiles and cartons to order.",400,src/routes/tiles-calculator.tsx,registry,4
+calculator.hero.image,tiles-calculator,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/tiles-calculator.tsx,registry,7
+calculator.step.1,tiles-calculator,Calculator,text,Select tile size,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.step.2,tiles-calculator,Calculator,text,Room details,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.step.3,tiles-calculator,Calculator,text,Result,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.size.title,tiles-calculator,Calculator,text,Select the tile size.,120,src/routes/tiles-calculator.tsx,registry,4
+calculator.size.body,tiles-calculator,Calculator,longtext,Sizes CDK manufactures. Carton quantities for 600×600 (4 tiles) and 600×1200 (2 tiles) are confirmed; for the others the result shows tiles only.,400,src/routes/tiles-calculator.tsx,registry,4
+calculator.size.units,tiles-calculator,Calculator,text,mm,30,src/routes/tiles-calculator.tsx,registry,4
+calculator.size.carton_suffix,tiles-calculator,Calculator,text,tiles per carton,80,src/routes/tiles-calculator.tsx,registry,4
+calculator.size.request_suffix,tiles-calculator,Calculator,text,carton qty on request,80,src/routes/tiles-calculator.tsx,registry,4
+calculator.room.title,tiles-calculator,Calculator,text,Room details.,120,src/routes/tiles-calculator.tsx,registry,4
+calculator.room.selected_prefix,tiles-calculator,Calculator,text,Tile size selected:,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.field.tile_name,tiles-calculator,Calculator,text,Tile name (optional),100,src/routes/tiles-calculator.tsx,registry,4
+calculator.field.tile_name_placeholder,tiles-calculator,Calculator,text,e.g. Uni Beige 600×600,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.field.area,tiles-calculator,Calculator,text,Total room area (sqm) *,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.field.area_placeholder,tiles-calculator,Calculator,text,e.g. 24.5,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.wastage_label,tiles-calculator,Calculator,text,Include 10% wastage,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.action.calculate,tiles-calculator,Calculator,text,Calculate,60,src/routes/tiles-calculator.tsx,registry,4
+calculator.action.back,tiles-calculator,Calculator,text,← Back,60,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.title,tiles-calculator,Calculator,text,Result.,100,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.area,tiles-calculator,Calculator,text,Area to cover,80,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.tiles,tiles-calculator,Calculator,text,Tiles to order,80,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.cartons,tiles-calculator,Calculator,text,Cartons to order,80,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.on_request,tiles-calculator,Calculator,text,On request,60,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.disclaimer,tiles-calculator,Calculator,longtext,Figures are indicative. Confirm final quantities with your tiler or CDK sales before ordering.,300,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.download,tiles-calculator,Calculator,text,Download PDF,60,src/routes/tiles-calculator.tsx,registry,4
+calculator.result.restart,tiles-calculator,Calculator,text,Start again,60,src/routes/tiles-calculator.tsx,registry,4
+distributors.meta.title,distributors,SEO,text,Distributors — CDK Integrated Industries,100,src/routes/distributors.tsx,registry,4
+distributors.meta.description,distributors,SEO,longtext,Where to buy CDK porcelain tiles: building materials markets and CDK's network of authorized distributors nationwide. Talk to CDK for the nearest distributor.,300,src/routes/distributors.tsx,registry,4
+distributors.meta.og_title,distributors,SEO,text,CDK Distributors — Where to Buy,100,src/routes/distributors.tsx,registry,4
+distributors.meta.og_description,distributors,SEO,text,CDK porcelain tiles are available nationwide through authorized distributors.,300,src/routes/distributors.tsx,registry,4
+distributors.hero.eyebrow,distributors,Hero,text,Where to buy,100,src/routes/distributors.tsx,registry,4
+distributors.hero.title,distributors,Hero,text,Distributors nationwide.,180,src/routes/distributors.tsx,registry,4
+distributors.hero.intro,distributors,Hero,longtext,CDK porcelain tiles can be bought at building materials markets and through our network of authorized distributors located nationwide.,400,src/routes/distributors.tsx,registry,4
+distributors.locator.eyebrow,distributors,Locator,text,01 — Find a stockist,100,src/routes/distributors.tsx,registry,4
+distributors.locator.title,distributors,Locator,text,Near your site.,120,src/routes/distributors.tsx,registry,4
+distributors.locator.body,distributors,Locator,longtext,"The interactive locator below will list authorized distributors by state with directions, once the verified distributor directory is connected. In the meantime, contact CDK directly and the team will point you to the nearest stockist.",500,src/routes/distributors.tsx,registry,4
+distributors.locator.phone_label,distributors,Locator,text,Phone,60,src/routes/distributors.tsx,registry,4
+distributors.locator.email_label,distributors,Locator,text,Email,60,src/routes/distributors.tsx,registry,4
+distributors.locator.map_disclosure,distributors,Locator,text,Interactive map pending a verified distributor data source,180,src/routes/distributors.tsx,registry,4
+distributors.trade.eyebrow,distributors,Trade,text,02 — Trade terms,100,src/routes/distributors.tsx,registry,4
+distributors.trade.title,distributors,Trade,text,Stock a brand that doesn’t come back.,160,src/routes/distributors.tsx,registry,4
+distributors.trade.body,distributors,Trade,longtext,"CDK Integrated Industries manufactures, distributes, and exports premium porcelain tiles produced from top-grade raw materials on cutting-edge technology. Apply for CDK trade terms — consistent supply and showroom support for activated dealers.",600,src/routes/distributors.tsx,registry,4
+distributors.trade.apply,distributors,Trade,link,"{""label"":""Apply for trade terms"",""href"":""/contact-us""}",180,src/routes/distributors.tsx,registry,4
+distributors.trade.collections,distributors,Trade,link,"{""label"":""See the range"",""href"":""/collections""}",180,src/routes/distributors.tsx,registry,4
+collections.index.meta.title,collections,SEO,text,Collections — CDK Integrated Industries,100,src/routes/collections.index.tsx,registry,4
+collections.index.meta.description,collections,SEO,longtext,"Explore CDK’s porcelain tile collections: Concrete & Stone, Uni, Marble, Rustic Punch, La Pared, Wood, Décor Series, Metal Sugar Effect and Multi Pattern. Fully vitrified, fully rectified.",300,src/routes/collections.index.tsx,registry,4
+collections.index.meta.og_title,collections,SEO,text,CDK Collections — Premium Porcelain Tiles,100,src/routes/collections.index.tsx,registry,4
+collections.index.meta.og_description,collections,SEO,text,Nine porcelain tile collections manufactured in Nigeria to ISO 13006 / EN 14411.,300,src/routes/collections.index.tsx,registry,4
+collections.index.hero.eyebrow,collections,Hero,text,Collections,100,src/routes/collections.index.tsx,registry,4
+collections.index.hero.title,collections,Hero,longtext,Discover CDK’s diverse porcelain collections.,180,src/routes/collections.index.tsx,registry,4
+collections.index.hero.intro,collections,Hero,longtext,"From the modern Uni Collection to the timeless beauty of our Marble Collection, the rustic charm of Rustic Punch to the industrial appeal of Concrete & Stone — our Wood collection adds warmth, and Décor Series brings pattern. Fully vitrified, fully rectified porcelain.",600,src/routes/collections.index.tsx,registry,4
+collections.index.filters.all,collections,Filters,list-item,"[""All""]",60,src/routes/collections.index.tsx,registry,4
+collections.index.filters.stone,collections,Filters,list-item,"[""Stone & Concrete""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.filters.marble,collections,Filters,list-item,"[""Marble""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.filters.uni,collections,Filters,list-item,"[""Uni""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.filters.wood,collections,Filters,list-item,"[""Wood""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.filters.wall,collections,Filters,list-item,"[""Wall & Décor""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.filters.special,collections,Filters,list-item,"[""Special""]",80,src/routes/collections.index.tsx,registry,4
+collections.index.count_label,collections,Grid,text,format(s),40,src/routes/collections.index.tsx,registry,4
+global.nav.logo,shared,Navigation,image,"{""src"":""/images/brand/cdk-logo-white.webp"",""alt"":""CDK Integrated Industries logo""}",500,src/components/site/Nav.tsx,registry,3
+global.nav.descriptor,shared,Navigation,text,Tiles & Surfaces — Nigeria,100,src/components/site/Nav.tsx,registry,3
+global.nav.about,shared,Navigation,link,"{""label"":""About Us"",""href"":""/company""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.company,shared,Navigation,list-item,"[{""label"":""Company"",""href"":""/company""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.projects,shared,Navigation,list-item,"[{""label"":""Our Projects"",""href"":""/projects""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.distributors,shared,Navigation,list-item,"[{""label"":""Distributors"",""href"":""/distributors""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.faq,shared,Navigation,list-item,"[{""label"":""FAQ"",""href"":""/faq""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.blog,shared,Navigation,list-item,"[{""label"":""Blog"",""href"":""/blog""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.collections,shared,Navigation,list-item,"[{""label"":""Collections"",""href"":""/collections""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.calculator,shared,Navigation,list-item,"[{""label"":""Tile Calculator"",""href"":""/tiles-calculator""}]",100,src/components/site/Nav.tsx,registry,3
+global.nav.items.contact,shared,Navigation,list-item,"[{""label"":""Contact"",""href"":""/contact-us""}]",100,src/components/site/Nav.tsx,registry,3
+global.footer.logo,shared,Footer,image,"{""src"":""/images/brand/cdk-logo-white.webp"",""alt"":""CDK Integrated Industries logo""}",500,src/components/site/Footer.tsx,registry,3
+global.footer.eyebrow,shared,Footer,text,Specify CDK,100,src/components/site/Footer.tsx,registry,3
+global.footer.title,shared,Footer,longtext,Begin the specification.,180,src/components/site/Footer.tsx,registry,3
+global.footer.body,shared,Footer,longtext,"Tell us the project, the audience, and the timeline. A CDK specialist responds with samples, datasheets, and the right distributor for your location.",500,src/components/site/Footer.tsx,registry,3
+global.footer.quote,shared,Footer,link,"{""label"":""Request Quote"",""href"":""/contact-us""}",150,src/components/site/Footer.tsx,registry,3
+global.footer.office_label,shared,Footer,text,Head Office,100,src/components/site/Footer.tsx,registry,3
+global.footer.office_name,shared,Footer,text,CDK Integrated Industries Ltd.,150,src/components/site/Footer.tsx,registry,3
+global.footer.direct_label,shared,Footer,text,Direct,80,src/components/site/Footer.tsx,registry,3
+global.footer.downloads_label,shared,Footer,text,Downloads,80,src/components/site/Footer.tsx,registry,3
+global.footer.navigation_label,shared,Footer,text,Explore,80,src/components/site/Footer.tsx,registry,3
+global.not_found.code,shared,Errors,text,404,10,src/routes/__root.tsx,registry,3
+global.not_found.title,shared,Errors,text,Page not found,100,src/routes/__root.tsx,registry,3
+global.not_found.body,shared,Errors,longtext,The page you're looking for doesn't exist or has been moved.,300,src/routes/__root.tsx,registry,3
+global.not_found.home,shared,Errors,link,"{""label"":""Go home"",""href"":""/""}",100,src/routes/__root.tsx,registry,3
+global.error.title,shared,Errors,text,This page didn't load,100,src/routes/__root.tsx,registry,3
+global.error.retry,shared,Errors,text,Try again,80,src/routes/__root.tsx,registry,3
+global.error.back,shared,Errors,text,Go back,80,src/routes/__root.tsx,registry,3
+forms.datasheet.eyebrow,shared,Datasheet form,text,Request datasheet · {{collection}},120,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.title,shared,Datasheet form,text,Send the technical pack.,150,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.disclosure,shared,Datasheet form,longtext,Submitting opens your email app with this request addressed to CDK sales; nothing is sent until you press send in your mail client.,400,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.name_label,shared,Datasheet form,text,Full name,80,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.practice_label,shared,Datasheet form,text,Practice / company,100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.email_label,shared,Datasheet form,text,Email,80,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.location_label,shared,Datasheet form,text,Project location,100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.brief_label,shared,Datasheet form,text,Project brief,100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.submit,shared,Datasheet form,text,Send request,80,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.success_eyebrow,shared,Datasheet form,text,Opening your email app,100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.success_body,shared,Datasheet form,longtext,"Your email client should now open with the request to {{contact_email}}. If nothing happens, write to us directly at [contact email].",400,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.edit,shared,Datasheet form,text,← Edit request,80,src/components/site/DatasheetForm.tsx,registry,4
+collections.concrete-stone.name,collections/concrete-stone,Identity,text,Concrete & Stone,100,src/data/collections.ts,registry,4
+collections.concrete-stone.effect,collections/concrete-stone,Identity,text,Concrete & Stone,100,src/data/collections.ts,registry,4
+collections.concrete-stone.tagline,collections/concrete-stone,Copy,text,Earth toned. Urban inspired.,180,src/data/collections.ts,registry,4
+collections.concrete-stone.intro,collections/concrete-stone,Copy,longtext,"From sleek urban floors to earthy, grounded interiors, this collection offers sophisticated surfaces with the strength of porcelain. Perfect for interiors, commercial spaces, and minimalist homes, it’s where form meets function with effortless style.",1000,src/data/collections.ts,registry,4
+collections.concrete-stone.cover,collections/concrete-stone,Images,image,"{""src"":""/images/covers/concrete-stone.webp"",""alt"":""Concrete & Stone collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.hero,collections/concrete-stone,Images,image,"{""src"":""/images/heroes/concrete-stone.webp"",""alt"":""Concrete & Stone porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.brochure,collections/concrete-stone,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/concrete-stone.pdf""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.gallery.01,collections/concrete-stone,Gallery,image,"{""src"":""/images/gallery/concrete-stone/concrete-stone-01.webp"",""alt"":""Concrete & Stone porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.gallery.02,collections/concrete-stone,Gallery,image,"{""src"":""/images/gallery/concrete-stone/concrete-stone-02.webp"",""alt"":""Concrete & Stone porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.gallery.03,collections/concrete-stone,Gallery,image,"{""src"":""/images/gallery/concrete-stone/concrete-stone-03.webp"",""alt"":""Concrete & Stone porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.gallery.04,collections/concrete-stone,Gallery,image,"{""src"":""/images/gallery/concrete-stone/concrete-stone-04.webp"",""alt"":""Concrete & Stone porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.gallery.05,collections/concrete-stone,Gallery,image,"{""src"":""/images/gallery/concrete-stone/concrete-stone-05.webp"",""alt"":""Concrete & Stone porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.uni.name,collections/uni,Identity,text,Uni,100,src/data/collections.ts,registry,4
+collections.uni.effect,collections/uni,Identity,text,Uni,100,src/data/collections.ts,registry,4
+collections.uni.tagline,collections/uni,Copy,text,Elegant surfaces for modern living.,180,src/data/collections.ts,registry,4
+collections.uni.intro,collections/uni,Copy,longtext,"With a clean palette and versatile finish, Uni collection offers a canvas for architects and designers to craft calm, cohesive spaces that speak with quiet confidence. From understated luxury to bold monochromes, Uni collection brings harmony, clarity, and timeless style to every surface.",1000,src/data/collections.ts,registry,4
+collections.uni.cover,collections/uni,Images,image,"{""src"":""/images/covers/uni.webp"",""alt"":""Uni collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.uni.hero,collections/uni,Images,image,"{""src"":""/images/heroes/uni.webp"",""alt"":""Uni porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.uni.brochure,collections/uni,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/uni.pdf""}",500,src/lib/assets.ts,registry,4
+collections.uni.gallery.01,collections/uni,Gallery,image,"{""src"":""/images/gallery/uni/uni-01.webp"",""alt"":""Uni porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.uni.gallery.02,collections/uni,Gallery,image,"{""src"":""/images/gallery/uni/uni-02.webp"",""alt"":""Uni porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.uni.gallery.03,collections/uni,Gallery,image,"{""src"":""/images/gallery/uni/uni-03.webp"",""alt"":""Uni porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.uni.gallery.04,collections/uni,Gallery,image,"{""src"":""/images/gallery/uni/uni-04.webp"",""alt"":""Uni porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.uni.gallery.05,collections/uni,Gallery,image,"{""src"":""/images/gallery/uni/uni-05.webp"",""alt"":""Uni porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.marble.name,collections/marble,Identity,text,Marble,100,src/data/collections.ts,registry,4
+collections.marble.effect,collections/marble,Identity,text,Marble,100,src/data/collections.ts,registry,4
+collections.marble.tagline,collections/marble,Copy,text,Crafted for beauty. Built to endure.,180,src/data/collections.ts,registry,4
+collections.marble.intro,collections/marble,Copy,longtext,"Expertly crafted porcelain tiles that mirror the depth, veining, and prestige of natural marble. Designed for those who demand both beauty and performance. Each tile offers refined aesthetics with superior durability, transforming interiors into enduring works of art.",1000,src/data/collections.ts,registry,4
+collections.marble.cover,collections/marble,Images,image,"{""src"":""/images/covers/marble.webp"",""alt"":""Marble collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.marble.hero,collections/marble,Images,image,"{""src"":""/images/heroes/marble.webp"",""alt"":""Marble porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.marble.brochure,collections/marble,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/marble.pdf""}",500,src/lib/assets.ts,registry,4
+collections.marble.gallery.01,collections/marble,Gallery,image,"{""src"":""/images/gallery/marble/marble-01.webp"",""alt"":""Marble porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.marble.gallery.02,collections/marble,Gallery,image,"{""src"":""/images/gallery/marble/marble-02.webp"",""alt"":""Marble porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.marble.gallery.03,collections/marble,Gallery,image,"{""src"":""/images/gallery/marble/marble-03.webp"",""alt"":""Marble porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.marble.gallery.04,collections/marble,Gallery,image,"{""src"":""/images/gallery/marble/marble-04.webp"",""alt"":""Marble porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.marble.gallery.05,collections/marble,Gallery,image,"{""src"":""/images/gallery/marble/marble-05.webp"",""alt"":""Marble porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.concrete-stone.group,collections/concrete-stone,Identity,text,Stone & Concrete,80,src/data/collections.ts,registry,4
+collections.concrete-stone.applications,collections/concrete-stone,Details,list-item,"[""Interiors; Commercial spaces; Minimalist homes""]",150,src/data/collections.ts,registry,4
+collections.concrete-stone.formats,collections/concrete-stone,Details,list-item,"[""600×600; 600×1200; 400×800; 300×600""]",40,src/data/collections.ts,registry,4
+collections.concrete-stone.finishes,collections/concrete-stone,Details,list-item,"[""Matt; Honed Matte; Satin; Ultra Polish; Rustic""]",100,src/data/collections.ts,registry,4
+collections.concrete-stone.summary,collections/concrete-stone,Details,longtext,"Glazed porcelain, fully vitrified. 35 products in the look book; 8–10 mm body; finishes Matte, Honed Matte, Satin, Ultra Polish and Matte Rustic; sizes 300×600 to 600×1200.",1000,src/data/collections.ts,registry,4
+collections.uni.group,collections/uni,Identity,text,Uni,80,src/data/collections.ts,registry,4
+collections.uni.applications,collections/uni,Details,list-item,"[""Offices; Residential floors; Retail""]",150,src/data/collections.ts,registry,4
+collections.uni.formats,collections/uni,Details,list-item,"[""600×600; 600×1200; 400×800""]",40,src/data/collections.ts,registry,4
+collections.uni.finishes,collections/uni,Details,list-item,"[""Matt; Ultra Polish; Satin""]",100,src/data/collections.ts,registry,4
+collections.uni.summary,collections/uni,Details,longtext,"Glazed porcelain, fully vitrified. 21 products in the look book; finishes Matte, Ultra Polish and Satin; sizes 400×800, 600×600 and 600×1200.",1000,src/data/collections.ts,registry,4
+collections.marble.group,collections/marble,Identity,text,Marble,80,src/data/collections.ts,registry,4
+collections.marble.applications,collections/marble,Details,list-item,"[""Hospitality; Residential; Feature floors""]",150,src/data/collections.ts,registry,4
+collections.marble.formats,collections/marble,Details,list-item,"[""600×600; 600×1200; 400×800; 300×600""]",40,src/data/collections.ts,registry,4
+collections.marble.finishes,collections/marble,Details,list-item,"[""Matt; Honed Matte; Satin; Ultra Polish; HDD Polish; Rustic""]",100,src/data/collections.ts,registry,4
+collections.marble.summary,collections/marble,Details,longtext,"Glazed porcelain, fully vitrified. 87 products in the look book; 8–10 mm body; finishes Matte, Honed Matte, Satin, Ultra Polish, HDD Polish and Matte Rustic; sizes 300×600 to 600×1200.",1000,src/data/collections.ts,registry,4
+collections.decor-series.group,collections/decor-series,Identity,text,Wall & Décor,80,src/data/collections.ts,registry,4
+collections.decor-series.applications,collections/decor-series,Details,list-item,"[""Accent walls; Feature panels; Bathrooms""]",150,src/data/collections.ts,registry,4
+collections.decor-series.formats,collections/decor-series,Details,list-item,"[""600×600; 600×1200""]",40,src/data/collections.ts,registry,4
+collections.decor-series.finishes,collections/decor-series,Details,list-item,"[""Gluecid Matte; Gluecid Effect; Matt; Ultra Polish; Satin""]",100,src/data/collections.ts,registry,4
+collections.decor-series.summary,collections/decor-series,Details,longtext,"Glazed porcelain, fully vitrified. 9 patterned products including 4-piece laying sets (set dimension 1800×2400 mm); finishes Gluecid Matte, Gluecid Effect, Matte, Ultra Polish and Satin.",1000,src/data/collections.ts,registry,4
+collections.la-pared.group,collections/la-pared,Identity,text,Wall & Décor,80,src/data/collections.ts,registry,4
+collections.la-pared.applications,collections/la-pared,Details,list-item,"[""Accent walls; Feature panels; Living rooms & bathrooms; Commercial interiors""]",150,src/data/collections.ts,registry,4
+collections.la-pared.formats,collections/la-pared,Details,list-item,"[""300×600; 400×800""]",40,src/data/collections.ts,registry,4
+collections.la-pared.finishes,collections/la-pared,Details,list-item,"[""Wall Glossy""]",100,src/data/collections.ts,registry,4
+collections.la-pared.summary,collections/la-pared,Details,longtext,"Glazed porcelain, fully vitrified. 38 wall decors in the look book; 8 mm; Wall Glossy finish; 300×600 mm with 400×800 mm options.",1000,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.group,collections/metal-sugar-effect,Identity,text,Special,80,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.applications,collections/metal-sugar-effect,Details,list-item,"[""Feature walls; Reception desks; Retail""]",150,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.formats,collections/metal-sugar-effect,Details,list-item,"[""600×1200""]",40,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.finishes,collections/metal-sugar-effect,Details,list-item,"[""Wall Metal Sugar""]",100,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.summary,collections/metal-sugar-effect,Details,longtext,"Glazed porcelain, fully vitrified. 6 metallic wall products in the look book; 10 mm; Wall Metal Sugar finish; 600×1200 mm.",1000,src/data/collections.ts,registry,4
+collections.multi-pattern.group,collections/multi-pattern,Identity,text,Special,80,src/data/collections.ts,registry,4
+collections.multi-pattern.applications,collections/multi-pattern,Details,list-item,"[""Feature floors; Hospitality; Boutique retail""]",150,src/data/collections.ts,registry,4
+collections.multi-pattern.formats,collections/multi-pattern,Details,list-item,"[""600×1200""]",40,src/data/collections.ts,registry,4
+collections.multi-pattern.finishes,collections/multi-pattern,Details,list-item,"[""Matt; Honed Matte; Ultra Polish""]",100,src/data/collections.ts,registry,4
+collections.multi-pattern.summary,collections/multi-pattern,Details,longtext,"Glazed porcelain, fully vitrified. 7 patterned products laid as 4-piece sets; 10 mm; finishes Matte, Honed Matte and Ultra Polish; 600×1200 mm.",1000,src/data/collections.ts,registry,4
+collections.rustic-punch.group,collections/rustic-punch,Identity,text,Wall & Décor,80,src/data/collections.ts,registry,4
+collections.rustic-punch.applications,collections/rustic-punch,Details,list-item,"[""Accent walls; Feature panels; Bold interiors""]",150,src/data/collections.ts,registry,4
+collections.rustic-punch.formats,collections/rustic-punch,Details,list-item,"[""300×600""]",40,src/data/collections.ts,registry,4
+collections.rustic-punch.finishes,collections/rustic-punch,Details,list-item,"[""Wall Glossy""]",100,src/data/collections.ts,registry,4
+collections.rustic-punch.summary,collections/rustic-punch,Details,longtext,"Glazed porcelain, fully vitrified. 28 wall decors in the look book; 8 mm; Wall Glossy finish; 300×600 mm.",1000,src/data/collections.ts,registry,4
+collections.wood.group,collections/wood,Identity,text,Wood,80,src/data/collections.ts,registry,4
+collections.wood.applications,collections/wood,Details,list-item,"[""Bathrooms; Living rooms; Residential floors""]",150,src/data/collections.ts,registry,4
+collections.wood.formats,collections/wood,Details,list-item,"[""300×1200; 150×1200""]",40,src/data/collections.ts,registry,4
+collections.wood.finishes,collections/wood,Details,list-item,"[""Matt; Honed Matte; Ultra Polish; Rustic""]",100,src/data/collections.ts,registry,4
+collections.wood.summary,collections/wood,Details,longtext,"Glazed porcelain, fully vitrified. 17 wood-look products in the look book; finishes Matte, Honed Matte, Ultra Polish and Matte Rustic; 150×1200 and 300×1200 planks.",1000,src/data/collections.ts,registry,4
+collections.decor-series.name,collections/decor-series,Identity,text,Decor Series,100,src/data/collections.ts,registry,4
+collections.decor-series.effect,collections/decor-series,Identity,text,Décor Series,100,src/data/collections.ts,registry,4
+collections.decor-series.tagline,collections/decor-series,Copy,text,Patterns with personality.,180,src/data/collections.ts,registry,4
+collections.decor-series.intro,collections/decor-series,Copy,longtext,"The Décor Series gathers CDK’s patterned wall tiles — florals, geometrics, and textured reliefs from across the range — into one indexed look book. Pair a décor with its plain-field companion tile to build accent walls with a single specification.",1000,src/data/collections.ts,registry,4
+collections.decor-series.cover,collections/decor-series,Images,image,"{""src"":""/images/covers/decor-series.webp"",""alt"":""Decor Series collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.hero,collections/decor-series,Images,image,"{""src"":""/images/covers/decor-series.webp"",""alt"":""Decor Series porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.brochure,collections/decor-series,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/decor-series.pdf""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.name,collections/la-pared,Identity,text,La Pared,100,src/data/collections.ts,registry,4
+collections.la-pared.effect,collections/la-pared,Identity,text,La Pared,100,src/data/collections.ts,registry,4
+collections.la-pared.tagline,collections/la-pared,Copy,text,Because ordinary is never enough.,180,src/data/collections.ts,registry,4
+collections.la-pared.intro,collections/la-pared,Copy,longtext,"From subtle, polished finishes to bold, sculptural patterns, La Pared is a curated expression of modern sophistication crafted for accent walls, feature panels, and interior spaces where design meets distinction. Designer-inspired 3D textures and finishes; ideal for living rooms, bathrooms and commercial interiors; durable, lightweight and easy to maintain; precision-crafted for seamless wall applications.",1000,src/data/collections.ts,registry,4
+collections.la-pared.cover,collections/la-pared,Images,image,"{""src"":""/images/covers/la-pared.webp"",""alt"":""La Pared collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.hero,collections/la-pared,Images,image,"{""src"":""/images/heroes/la-pared.webp"",""alt"":""La Pared porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.brochure,collections/la-pared,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/la-pared.pdf""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.name,collections/metal-sugar-effect,Identity,text,Metal Sugar Effect,100,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.effect,collections/metal-sugar-effect,Identity,text,Metal Sugar Effect,100,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.tagline,collections/metal-sugar-effect,Copy,text,A shimmer that holds its edge.,180,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.intro,collections/metal-sugar-effect,Copy,longtext,"The Metal Sugar Effect Collection brings a granular, light-catching surface to feature walls — a metallic sheen fired into a fully vitrified porcelain body, so the effect stays crisp where paint, wallpaper, or foil would fail.",1000,src/data/collections.ts,registry,4
+collections.metal-sugar-effect.cover,collections/metal-sugar-effect,Images,image,"{""src"":""/images/covers/metal-sugar-effect.webp"",""alt"":""Metal Sugar Effect collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.hero,collections/metal-sugar-effect,Images,image,"{""src"":""/images/heroes/metal-sugar-effect.webp"",""alt"":""Metal Sugar Effect porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.brochure,collections/metal-sugar-effect,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/metal-sugar-effect.pdf""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.name,collections/multi-pattern,Identity,text,Multi Pattern,100,src/data/collections.ts,registry,4
+collections.multi-pattern.effect,collections/multi-pattern,Identity,text,Multi Pattern,100,src/data/collections.ts,registry,4
+collections.multi-pattern.tagline,collections/multi-pattern,Copy,text,One floor. Many voices.,180,src/data/collections.ts,registry,4
+collections.multi-pattern.intro,collections/multi-pattern,Copy,longtext,Multi Pattern tiles are made for unique designs — mixed pattern bodies that read as a single composed surface once laid. Explore our Multi-Pattern tiles for interiors that refuse the ordinary.,1000,src/data/collections.ts,registry,4
+collections.multi-pattern.cover,collections/multi-pattern,Images,image,"{""src"":""/images/covers/multi-pattern.webp"",""alt"":""Multi Pattern collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.hero,collections/multi-pattern,Images,image,"{""src"":""/images/heroes/multi-pattern.webp"",""alt"":""Multi Pattern porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.brochure,collections/multi-pattern,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/multi-pattern.pdf""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.name,collections/rustic-punch,Identity,text,Rustic Punch,100,src/data/collections.ts,registry,4
+collections.rustic-punch.effect,collections/rustic-punch,Identity,text,Rustic Punch,100,src/data/collections.ts,registry,4
+collections.rustic-punch.tagline,collections/rustic-punch,Copy,text,Bold surfaces. Lasting impressions.,180,src/data/collections.ts,registry,4
+collections.rustic-punch.intro,collections/rustic-punch,Copy,longtext,"Turn your space into a masterpiece with accent wall tiles in an array of geometric shapes and patterns. Each tile is a tactile experience, capturing the warmth of natural stone with the resilience and beauty of premium porcelain. Perfect for expressive spaces, bold interiors, and architectural depth.",1000,src/data/collections.ts,registry,4
+collections.rustic-punch.cover,collections/rustic-punch,Images,image,"{""src"":""/images/covers/rustic-punch.webp"",""alt"":""Rustic Punch collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.hero,collections/rustic-punch,Images,image,"{""src"":""/images/heroes/rustic-punch.webp"",""alt"":""Rustic Punch porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.brochure,collections/rustic-punch,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/rustic-punch.pdf""}",500,src/lib/assets.ts,registry,4
+collections.wood.name,collections/wood,Identity,text,Wood,100,src/data/collections.ts,registry,4
+collections.wood.effect,collections/wood,Identity,text,Wood,100,src/data/collections.ts,registry,4
+collections.wood.tagline,collections/wood,Copy,text,"Warm, cozy, and fully vitrified.",180,src/data/collections.ts,registry,4
+collections.wood.intro,collections/wood,Copy,longtext,"Feel at home on warm and cozy wood-look porcelain tiles from our Wood Collection. These floor tiles, ranging from light to dark wood effect, are suitable for bathrooms and living rooms — the visual of timber with the water performance of fully vitrified porcelain.",1000,src/data/collections.ts,registry,4
+collections.wood.cover,collections/wood,Images,image,"{""src"":""/images/covers/wood.webp"",""alt"":""Wood collection look book cover""}",500,src/lib/assets.ts,registry,4
+collections.wood.hero,collections/wood,Images,image,"{""src"":""/images/heroes/wood.webp"",""alt"":""Wood porcelain collection hero image""}",500,src/lib/assets.ts,registry,4
+collections.wood.brochure,collections/wood,Downloads,link,"{""label"":""brochure"",""href"":""/brochures/wood.pdf""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.gallery.01,collections/decor-series,Gallery,image,"{""src"":""/images/gallery/decor-series/decor-series-01.webp"",""alt"":""Decor Series porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.gallery.02,collections/decor-series,Gallery,image,"{""src"":""/images/gallery/decor-series/decor-series-02.webp"",""alt"":""Decor Series porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.gallery.03,collections/decor-series,Gallery,image,"{""src"":""/images/gallery/decor-series/decor-series-03.webp"",""alt"":""Decor Series porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.gallery.04,collections/decor-series,Gallery,image,"{""src"":""/images/gallery/decor-series/decor-series-04.webp"",""alt"":""Decor Series porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.decor-series.gallery.05,collections/decor-series,Gallery,image,"{""src"":""/images/gallery/decor-series/decor-series-05.webp"",""alt"":""Decor Series porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.gallery.01,collections/la-pared,Gallery,image,"{""src"":""/images/gallery/la-pared/la-pared-01.webp"",""alt"":""La Pared porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.gallery.02,collections/la-pared,Gallery,image,"{""src"":""/images/gallery/la-pared/la-pared-02.webp"",""alt"":""La Pared porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.gallery.03,collections/la-pared,Gallery,image,"{""src"":""/images/gallery/la-pared/la-pared-03.webp"",""alt"":""La Pared porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.gallery.04,collections/la-pared,Gallery,image,"{""src"":""/images/gallery/la-pared/la-pared-04.webp"",""alt"":""La Pared porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.la-pared.gallery.05,collections/la-pared,Gallery,image,"{""src"":""/images/gallery/la-pared/la-pared-05.webp"",""alt"":""La Pared porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.gallery.01,collections/metal-sugar-effect,Gallery,image,"{""src"":""/images/gallery/metal-sugar-effect/metal-sugar-effect-01.webp"",""alt"":""Metal Sugar Effect porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.gallery.02,collections/metal-sugar-effect,Gallery,image,"{""src"":""/images/gallery/metal-sugar-effect/metal-sugar-effect-02.webp"",""alt"":""Metal Sugar Effect porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.gallery.03,collections/metal-sugar-effect,Gallery,image,"{""src"":""/images/gallery/metal-sugar-effect/metal-sugar-effect-03.webp"",""alt"":""Metal Sugar Effect porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.gallery.04,collections/metal-sugar-effect,Gallery,image,"{""src"":""/images/gallery/metal-sugar-effect/metal-sugar-effect-04.webp"",""alt"":""Metal Sugar Effect porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.metal-sugar-effect.gallery.05,collections/metal-sugar-effect,Gallery,image,"{""src"":""/images/gallery/metal-sugar-effect/metal-sugar-effect-05.webp"",""alt"":""Metal Sugar Effect porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.gallery.01,collections/multi-pattern,Gallery,image,"{""src"":""/images/gallery/multi-pattern/multi-pattern-01.webp"",""alt"":""Multi Pattern porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.gallery.02,collections/multi-pattern,Gallery,image,"{""src"":""/images/gallery/multi-pattern/multi-pattern-02.webp"",""alt"":""Multi Pattern porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.gallery.03,collections/multi-pattern,Gallery,image,"{""src"":""/images/gallery/multi-pattern/multi-pattern-03.webp"",""alt"":""Multi Pattern porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.gallery.04,collections/multi-pattern,Gallery,image,"{""src"":""/images/gallery/multi-pattern/multi-pattern-04.webp"",""alt"":""Multi Pattern porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.multi-pattern.gallery.05,collections/multi-pattern,Gallery,image,"{""src"":""/images/gallery/multi-pattern/multi-pattern-05.webp"",""alt"":""Multi Pattern porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.gallery.01,collections/rustic-punch,Gallery,image,"{""src"":""/images/gallery/rustic-punch/rustic-punch-01.webp"",""alt"":""Rustic Punch porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.gallery.02,collections/rustic-punch,Gallery,image,"{""src"":""/images/gallery/rustic-punch/rustic-punch-02.webp"",""alt"":""Rustic Punch porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.gallery.03,collections/rustic-punch,Gallery,image,"{""src"":""/images/gallery/rustic-punch/rustic-punch-03.webp"",""alt"":""Rustic Punch porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.gallery.04,collections/rustic-punch,Gallery,image,"{""src"":""/images/gallery/rustic-punch/rustic-punch-04.webp"",""alt"":""Rustic Punch porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.rustic-punch.gallery.05,collections/rustic-punch,Gallery,image,"{""src"":""/images/gallery/rustic-punch/rustic-punch-05.webp"",""alt"":""Rustic Punch porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.wood.gallery.01,collections/wood,Gallery,image,"{""src"":""/images/gallery/wood/wood-01.webp"",""alt"":""Wood porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.wood.gallery.02,collections/wood,Gallery,image,"{""src"":""/images/gallery/wood/wood-02.webp"",""alt"":""Wood porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.wood.gallery.03,collections/wood,Gallery,image,"{""src"":""/images/gallery/wood/wood-03.webp"",""alt"":""Wood porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.wood.gallery.04,collections/wood,Gallery,image,"{""src"":""/images/gallery/wood/wood-04.webp"",""alt"":""Wood porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+collections.wood.gallery.05,collections/wood,Gallery,image,"{""src"":""/images/gallery/wood/wood-05.webp"",""alt"":""Wood porcelain gallery image""}",500,src/lib/assets.ts,registry,4
+contact.details.phone.1,contact-us,Details,text,+234 906 206 9918,40,src/data/collections.ts,registry,4
+contact.details.phone.2,contact-us,Details,text,+234 906 268 4840,40,src/data/collections.ts,registry,4
+contact.details.email,contact-us,Details,text,sales@cdkindustries.com,254,src/data/collections.ts,registry,4
+contact.details.address.1,contact-us,Details,text,Sagamu Interchange (After Federal Road Safety Corps Station),250,src/data/collections.ts,registry,4
+contact.details.address.2,contact-us,Details,text,Lagos–Ibadan Expressway,250,src/data/collections.ts,registry,4
+contact.details.address.3,contact-us,Details,text,"P.O. Box 833, Sagamu, Ogun State, Nigeria",250,src/data/collections.ts,registry,4
+global.footer.site_label,shared,Footer,text,Site,80,src/components/site/Footer.tsx,registry,3
+global.footer.featured_label,shared,Footer,text,Featured,80,src/components/site/Footer.tsx,registry,3
+global.footer.links.home,shared,Footer,link,"{""label"":""Home"",""href"":""/""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.collections,shared,Footer,link,"{""label"":""Collections"",""href"":""/collections""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.company,shared,Footer,link,"{""label"":""Company"",""href"":""/company""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.projects,shared,Footer,link,"{""label"":""Our Projects"",""href"":""/projects""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.distributors,shared,Footer,link,"{""label"":""Distributors"",""href"":""/distributors""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.calculator,shared,Footer,link,"{""label"":""Tile Calculator"",""href"":""/tiles-calculator""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.faq,shared,Footer,link,"{""label"":""FAQ"",""href"":""/faq""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.blog,shared,Footer,link,"{""label"":""Blog"",""href"":""/blog""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.links.contact,shared,Footer,link,"{""label"":""Contact Us"",""href"":""/contact-us""}",100,src/components/site/Footer.tsx,registry,3
+global.footer.downloads.catalogue,shared,Footer,link,"{""label"":""Tiles Catalogue (PDF)"",""href"":""https://cdkindustriesng.com/wp-content/uploads/2025/12/CDK-TILES-CATALOGUE.pdf""}",120,src/components/site/Footer.tsx,registry,3
+global.footer.downloads.technical,shared,Footer,link,"{""label"":""Technical Specification (PDF)"",""href"":""https://cdkindustriesng.com/wp-content/uploads/2023/11/CDK-Technical-Specification.pdf""}",120,src/components/site/Footer.tsx,registry,3
+global.footer.copyright,shared,Footer,text,© {{year}} CDK Integrated Industries · A Chagoury Group Company,180,src/components/site/Footer.tsx,registry,3
+global.footer.certifications.1,shared,Footer,list-item,"[""SON""]",60,src/components/site/Footer.tsx,registry,3
+global.footer.certifications.2,shared,Footer,list-item,"[""MAN""]",60,src/components/site/Footer.tsx,registry,3
+global.footer.certifications.3,shared,Footer,list-item,"[""NEPC""]",60,src/components/site/Footer.tsx,registry,3
+global.footer.certifications.4,shared,Footer,list-item,"[""EN 14411 / ISO 13006""]",100,src/components/site/Footer.tsx,registry,3
+areas.redirect,areas,Route,link,"{""label"":""redirect"",""href"":""/projects""}",200,src/routes/areas.tsx,code-only,4
+collections.concrete-stone.meta.title,collections/concrete-stone,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.concrete-stone.meta.description,collections/concrete-stone,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.concrete-stone.meta.og_title,collections/concrete-stone,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.concrete-stone.meta.og_description,collections/concrete-stone,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.decor-series.meta.title,collections/decor-series,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.decor-series.meta.description,collections/decor-series,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.decor-series.meta.og_title,collections/decor-series,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.decor-series.meta.og_description,collections/decor-series,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.la-pared.meta.title,collections/la-pared,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.la-pared.meta.description,collections/la-pared,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.la-pared.meta.og_title,collections/la-pared,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.la-pared.meta.og_description,collections/la-pared,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.marble.meta.title,collections/marble,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.marble.meta.description,collections/marble,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.marble.meta.og_title,collections/marble,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.marble.meta.og_description,collections/marble,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.metal-sugar-effect.meta.title,collections/metal-sugar-effect,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.metal-sugar-effect.meta.description,collections/metal-sugar-effect,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.metal-sugar-effect.meta.og_title,collections/metal-sugar-effect,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.metal-sugar-effect.meta.og_description,collections/metal-sugar-effect,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.multi-pattern.meta.title,collections/multi-pattern,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.multi-pattern.meta.description,collections/multi-pattern,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.multi-pattern.meta.og_title,collections/multi-pattern,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.multi-pattern.meta.og_description,collections/multi-pattern,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.rustic-punch.meta.title,collections/rustic-punch,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.rustic-punch.meta.description,collections/rustic-punch,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.rustic-punch.meta.og_title,collections/rustic-punch,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.rustic-punch.meta.og_description,collections/rustic-punch,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.uni.meta.title,collections/uni,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.uni.meta.description,collections/uni,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.uni.meta.og_title,collections/uni,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.uni.meta.og_description,collections/uni,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.wood.meta.title,collections/wood,SEO,text,{{collection}} Collection — CDK Porcelain Tiles,120,src/routes/collections.$slug.tsx,registry,4
+collections.wood.meta.description,collections/wood,SEO,longtext,"{{collection}} by CDK Integrated Industries: {{tagline}} Fully vitrified, fully rectified porcelain tiles, ISO 13006 / EN 14411.",300,src/routes/collections.$slug.tsx,registry,4
+collections.wood.meta.og_title,collections/wood,SEO,text,{{collection}} Collection — CDK,120,src/routes/collections.$slug.tsx,registry,4
+collections.wood.meta.og_description,collections/wood,SEO,text,{{tagline}},300,src/routes/collections.$slug.tsx,registry,4
+collections.detail.breadcrumb,collections/*,Breadcrumb,text,Collections,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.intro.eyebrow,collections/*,Introduction,text,01 — The Collection,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.lookbook_prefix,collections/*,Introduction,text,From the look book —,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.applications_label,collections/*,Introduction,text,Specified for,80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.gallery.eyebrow,collections/*,Gallery,text,02 — Product Gallery,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.gallery.title,collections/*,Gallery,longtext,{{collection}} in place.,160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.gallery.description,collections/*,Gallery,longtext,Five selected looks from the official {{collection}} look book. The full brochure carries the complete gallery and every format.,400,src/routes/collections.$slug.tsx,registry,4
+collections.detail.gallery.caption,collections/*,Gallery,text,{{collection}} · Look {{number}},100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.gallery.brochure_link,collections/*,Gallery,link,"{""label"":""View more in the brochure"",""href"":""{{collection_brochure}}""}",120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.finishes.eyebrow,collections/*,Finishes,text,03 — Finishes,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.finishes.title,collections/*,Finishes,text,Colourways & surface.,140,src/routes/collections.$slug.tsx,registry,4
+collections.detail.finishes.disclaimer,collections/*,Finishes,longtext,"Swatches are indicative. Final colour, vein, and gloss are confirmed against 100×100 mm production samples dispatched on request.",400,src/routes/collections.$slug.tsx,registry,4
+collections.detail.finish.code_prefix,collections/*,Finishes,text,Finish,50,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.eyebrow,collections/*,Products,text,04 — Formats & Products,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.title,collections/*,Products,text,Available formats.,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.column.product,collections/*,Products,text,Product,80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.column.size,collections/*,Products,text,Size (mm),80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.column.finish,collections/*,Products,text,Finish,80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.empty,collections/*,Products,longtext,Product list pending confirmation.,300,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.contact,collections/*,Products,longtext,Contact {{contact_email}} for the current look book.,200,src/routes/collections.$slug.tsx,registry,4
+collections.detail.products.technical_line,collections/*,Products,text,Glazed porcelain · fully vitrified · ISO 13006:2018 / EN 14411,180,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.eyebrow,collections/*,Downloads,text,05 — Downloads,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.title,collections/*,Downloads,text,Catalogue & technical documents.,160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.lookbook_title,collections/*,Downloads,text,{{collection}} — Look Book,140,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.lookbook_note,collections/*,Downloads,text,This collection · official brochure · PDF,160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.catalogue_title,collections/*,Downloads,text,CDK Tiles Catalogue,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.catalogue_note,collections/*,Downloads,text,All collections · PDF (cdkindustriesng.com),160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.technical_title,collections/*,Downloads,text,Technical Specification,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.technical_note,collections/*,Downloads,text,ISO 13006:2018 test data · PDF,160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.eyebrow,collections/*,Specifier,text,06 — Specifier pack,100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.title,collections/*,Specifier,text,The full technical pack — on request.,180,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.item.1,collections/*,Specifier,list-item,"[""Full datasheet (PDF)""]",80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.item.2,collections/*,Specifier,list-item,"[""Slip & absorption certificates""]",100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.item.3,collections/*,Specifier,list-item,"[""Custom designs for hotels & institutions""]",120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.specifier.item.4,collections/*,Specifier,list-item,"[""100×100 production swatches""]",100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.crosssell.eyebrow,collections/*,Related collections,text,07 — Continue browsing,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.crosssell.link,collections/*,Related collections,link,"{""label"":""All collections"",""href"":""/collections""}",100,src/routes/collections.$slug.tsx,registry,4
+collections.detail.not_found.eyebrow,collections/*,Errors,text,Not found,80,src/routes/collections.$slug.tsx,registry,4
+collections.detail.not_found.title,collections/*,Errors,text,Collection unavailable.,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.not_found.link,collections/*,Errors,link,"{""label"":""← Back to all collections"",""href"":""/collections""}",150,src/routes/collections.$slug.tsx,registry,4
+collections.detail.error.title,collections/*,Errors,text,This page didn’t load,120,src/routes/collections.$slug.tsx,registry,4
+collections.detail.error.body,collections/*,Errors,text,Something went wrong.,160,src/routes/collections.$slug.tsx,registry,4
+collections.detail.error.link,collections/*,Errors,link,"{""label"":""← Back to all collections"",""href"":""/collections""}",150,src/routes/collections.$slug.tsx,registry,4
+global.error.message_fallback,shared,Errors,text,Something went wrong.,160,src/routes/__root.tsx,registry,3
+calculator.logic,tiles-calculator,Calculation logic,text,"Formula, validation and numerical computation remain code-only; no editable text value.",0,src/lib/tiles-calculator.ts,code-only,4
+global.nav.about_cdK,shared,Navigation,link,"{""label"":""About CDK"",""href"":""/company""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.collections_heading,shared,Navigation,text,The Collections,80,src/components/site/Nav.tsx,registry,3
+global.nav.collections_all,shared,Navigation,link,"{""label"":""All collections"",""href"":""/collections""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.contact_us,shared,Navigation,link,"{""label"":""Contact Us"",""href"":""/contact-us""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.calculator,shared,Navigation,link,"{""label"":""Tiles Calculator"",""href"":""/tiles-calculator""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.quote_mobile,shared,Navigation,link,"{""label"":""Request Quote"",""href"":""/contact-us""}",100,src/components/site/Nav.tsx,registry,3
+global.nav.menu_open,shared,Navigation,text,Open menu,50,src/components/site/Nav.tsx,registry,3
+global.nav.menu_close,shared,Navigation,text,Close menu,50,src/components/site/Nav.tsx,registry,3
+forms.datasheet.name_placeholder,shared,Datasheet form,text,Jane Architect,100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.practice_placeholder,shared,Datasheet form,text,Studio name,120,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.email_placeholder,shared,Datasheet form,text,you@practice.com,120,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.location_placeholder,shared,Datasheet form,text,"Lagos, NG",100,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.brief_placeholder,shared,Datasheet form,text,"Sector, square metres, target finishes…",200,src/components/site/DatasheetForm.tsx,registry,4
+collections.detail.downloads.catalogue_link,collections/*,Downloads,link,"{""label"":""CDK Tiles Catalogue"",""href"":""https://cdkindustriesng.com/wp-content/uploads/2025/12/CDK-TILES-CATALOGUE.pdf""}",140,src/routes/collections.$slug.tsx,registry,4
+collections.detail.downloads.technical_link,collections/*,Downloads,link,"{""label"":""Technical Specification"",""href"":""https://cdkindustriesng.com/wp-content/uploads/2023/11/CDK-Technical-Specification.pdf""}",140,src/routes/collections.$slug.tsx,registry,4
+contact.form.message_placeholder,contact-us,Form,text,"Project, location, quantities, timeline…",200,src/routes/contact-us.tsx,registry,4
+contact.form.submit,contact-us,Form,link,"{""label"":""Prepare email"",""href"":""#submit""}",100,src/routes/contact-us.tsx,registry,4
+faq.contact.email,faq,Contact,link,"{""label"":""{{contact_email}}"",""href"":""mailto:{{contact_email}}""}",300,src/routes/faq.tsx,registry,3
+blog.cta.email,blog,CTA,link,"{""label"":""Email {{contact_email}}"",""href"":""mailto:{{contact_email}}""}",300,src/routes/blog.tsx,registry,4
+calculator.sizes,tiles-calculator,Calculator configuration,list-item,"[{""id"":""300x300"",""label"":""300 × 300"",""w"":300,""h"":300,""pcsPerBox"":null},{""id"":""300x600"",""label"":""300 × 600"",""w"":300,""h"":600,""pcsPerBox"":null},{""id"":""400x400"",""label"":""400 × 400"",""w"":400,""h"":400,""pcsPerBox"":null},{""id"":""600x600"",""label"":""600 × 600"",""w"":600,""h"":600,""pcsPerBox"":4},{""id"":""600x1200"",""label"":""600 × 1200"",""w"":600,""h"":1200,""pcsPerBox"":2}]",0,src/lib/tiles-calculator.ts,code-only,4
