@@ -1,9 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { PageHero } from "@/components/site/PageHero";
 import { useState } from "react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Footer } from "@/components/site/Footer";
-import { ImagePlaceholder } from "@/components/site/ImagePlaceholder";
+import { ImageSlot } from "@/components/site/ImageSlot";
 import { Nav } from "@/components/site/Nav";
 import { projectContexts } from "@/data/project-contexts";
 import { publishedProjectsQuery } from "@/data/projects";
@@ -43,7 +44,7 @@ function ProjectsPage() {
   return (
     <main className="min-h-screen bg-background text-foreground">
       <Nav />
-      <section className="bg-ink pb-20 pt-40 text-ink-foreground">
+      <PageHero page="projects">
         <div className="max-frame container-edge">
           <p className="eyebrow !text-ink-foreground/60">CDK Integrated Industries</p>
           <h1 className="mt-6 max-w-5xl font-display text-[clamp(2.8rem,6.4vw,6rem)] leading-[0.98]">
@@ -61,7 +62,7 @@ function ProjectsPage() {
             </p>
           </div>
         </div>
-      </section>
+      </PageHero>
 
       <section className="py-20 md:py-28">
         <div className="max-frame container-edge">
@@ -88,6 +89,7 @@ function ProjectsPage() {
               </div>
             )}
           </div>
+          <ImageSlot slot="projects.intro" className="mt-10" />
 
           {projects.length > 0 ? (
             <div className="mt-10 grid gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
@@ -102,11 +104,7 @@ function ProjectsPage() {
                         className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.02]"
                       />
                     ) : (
-                      <ImagePlaceholder
-                        label={`${project.title} — ${project.location}`}
-                        ratio="4 / 3"
-                        className="h-full w-full border-0"
-                      />
+                      <div aria-hidden="true" className="h-full w-full bg-muted" />
                     )}
                     <span className="absolute left-4 top-4 bg-background/90 px-2.5 py-1 text-[10px] font-medium uppercase tracking-[0.16em] text-foreground">
                       {project.sector}
@@ -138,8 +136,8 @@ function ProjectsPage() {
               <div className="mt-10 grid gap-8 md:grid-cols-3">
                 {projectContexts.map((context) => (
                   <article key={context.id}>
-                    <ImagePlaceholder
-                      label={context.imageLabel}
+                    <ImageSlot
+                      slot={`projects.${context.id}`}
                       ratio="4 / 3"
                       className="w-full"
                     />

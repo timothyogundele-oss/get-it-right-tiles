@@ -19,6 +19,7 @@ dist-ssr
 # Wrangler / Cloudflare
 .wrangler/
 .dev.vars
+/docs/review/thumbs/
 
 # Editor directories and files
 .vscode/*
@@ -30,3 +31,16 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+.env
+.env.*
+!.env.example
+
+*.zip
+
+.env
+.env.*
+!.env.example
+*.zip
+desktop.ini
+Thumbs.db

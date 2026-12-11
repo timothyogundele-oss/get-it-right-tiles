@@ -154,3 +154,33 @@
   .container-edge { padding-left: clamp(1.25rem, 4vw, 3.5rem); padding-right: clamp(1.25rem, 4vw, 3.5rem); }
   .max-frame { max-width: 1440px; margin-inline: auto; }
 }
+
+html:has(.compendium-page) { scroll-behavior: smooth; }
+.compendium-page [id] { scroll-margin-top: 7rem; }
+@supports (animation-timeline: view()) {
+  .compendium-page section {
+    animation: compendium-reveal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 22%;
+  }
+  @keyframes compendium-reveal { from { opacity: .25; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+}
+@media (max-width: 767px) {
+  .compendium-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+  .compendium-table tbody, .compendium-table tr, .compendium-table td { display: block; width: 100%; }
+  .compendium-table tr { margin-bottom: .75rem; border: 1px solid var(--color-border); }
+  .compendium-table td { display: grid; grid-template-columns: minmax(7rem, .8fr) minmax(0, 1.2fr); gap: .75rem; padding: .65rem .75rem; }
+  .compendium-table td::before { content: attr(data-label); color: var(--color-muted-foreground); font-size: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.compendium-page) { scroll-behavior: auto; }
+  .compendium-page *, .compendium-page *::before, .compendium-page *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+@media print {
+  body:has(.compendium-page) { background: #fff !important; color: #000 !important; }
+  body:has(.compendium-page) header, body:has(.compendium-page) footer,
+  body:has(.compendium-page) .compendium-hero-image, body:has(.compendium-page) .print-hide,
+  body:has(.compendium-page) [data-catalogue-ribbon] { display: none !important; }
+  .compendium-page, .compendium-page * { background: #fff !important; color: #000 !important; box-shadow: none !important; }
+  .compendium-page table, .compendium-page tr, .compendium-page figure { break-inside: avoid; page-break-inside: avoid; }
+}

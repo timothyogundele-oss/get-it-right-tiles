@@ -1,8 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PageHero } from "@/components/site/PageHero";
 import { useState } from "react";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { CONTACT } from "@/data/collections";
+import { ContactMap } from "@/components/site/ContactMap";
 
 export const Route = createFileRoute("/contact-us")({
   head: () => ({
@@ -45,7 +47,7 @@ function ContactPage() {
     <main className="min-h-screen bg-background text-foreground">
       <Nav />
 
-      <section className="relative isolate bg-ink pb-20 pt-40 text-ink-foreground">
+      <PageHero page="contact-us">
         <div className="max-frame container-edge">
           <p className="eyebrow !text-ink-foreground/60">Contact</p>
           <h1 className="mt-6 max-w-4xl font-display text-[clamp(2.5rem,6vw,5.5rem)] leading-[0.98]">
@@ -54,7 +56,7 @@ function ContactPage() {
             <span className="italic text-ink-foreground/80">to schedule a consultation.</span>
           </h1>
         </div>
-      </section>
+      </PageHero>
 
       <section className="bg-background py-24">
         <div className="max-frame container-edge grid gap-16 md:grid-cols-12">
@@ -95,6 +97,7 @@ function ContactPage() {
                 </address>
               </div>
             </div>
+            <ContactMap />
 
             <p className="mt-8 text-[13px] leading-relaxed text-muted-foreground">
               Factory and head office at Sagamu Interchange, Ogun State — open Monday to

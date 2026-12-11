@@ -1,117 +1,104 @@
 import { Link } from "@tanstack/react-router";
-import { CONTACT, CATALOGUE_PDF, TECH_SPEC_PDF, collections } from "@/data/collections";
-import cdkLogo from "@/assets/cdk-logo.png.asset.json";
+import { CONTACT } from "@/data/collections";
+import { getDefault } from "@/content/registry";
+import { footerLogoAsset } from "@/lib/assets";
+
+type FooterLink = { label: string; href: string };
+
+function text(key: string, fallback: string) {
+  const value = getDefault(key);
+  return typeof value === "string" ? value : fallback;
+}
+
+function link(key: string, fallback: FooterLink): FooterLink {
+  const value = getDefault(key);
+  if (value && typeof value === "object" && !Array.isArray(value) && "label" in value && "href" in value) {
+    return { label: String(value.label), href: String(value.href) };
+  }
+  return fallback;
+}
+
+const focusLink = "transition-colors hover:underline hover:underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-foreground";
 
 export function Footer() {
+  const companyLinks = [
+    link("global.footer.links.company", { label: "Company", href: "/company" }),
+    link("global.footer.links.projects", { label: "Our Projects", href: "/projects" }),
+    link("global.footer.links.distributors", { label: "Our Showrooms", href: "/showrooms" }),
+    link("global.footer.links.faq", { label: "FAQ", href: "/faq" }),
+    link("global.footer.links.blog", { label: "Blog", href: "/blog" }),
+  ];
+  const exploreLinks = [
+    link("global.footer.links.collections", { label: "Collections", href: "/collections" }),
+    link("global.footer.compendium_link", { label: "Compendium", href: "/compendium" }),
+    link("global.footer.links.calculator", { label: "Tile Calculator", href: "/tiles-calculator" }),
+    link("global.footer.links.contact", { label: "Contact Us", href: "/contact-us" }),
+  ];
+  const quote = link("global.footer.quote", { label: "Request Quote", href: "/contact-us" });
+  const copyright = text("global.footer.copyright", "© {{year}} CDK Integrated Industries · A Chagoury Group Company")
+    .replaceAll("{{year}}", String(new Date().getFullYear()));
+
   return (
     <footer id="contact" className="bg-ink text-ink-foreground">
-      <div className="max-frame container-edge py-24">
-        <div className="grid gap-16 md:grid-cols-12">
-          <div className="md:col-span-5">
-            <img src={cdkLogo.url} alt="CDK Integrated Industries" className="h-8 w-auto" />
-            <p className="eyebrow mt-6 !text-ink-foreground/60">Specify CDK</p>
+      <div className="max-frame container-edge py-12 md:py-16">
+        <div className="flex flex-col gap-6 border-b border-ink-foreground/15 pb-10 sm:flex-row sm:items-center sm:justify-between">
+          <h2 className="font-display text-3xl leading-tight md:text-4xl">
+            {text("global.footer.title", "Begin the specification.")}
+          </h2>
+          <Link
+            to={quote.href}
+            className={`inline-flex w-fit items-center gap-3 border border-ink-foreground/40 px-6 py-3 text-xs font-medium uppercase tracking-[0.16em] hover:bg-ink-foreground hover:text-ink ${focusLink}`}
+          >
+            {quote.label}<span aria-hidden>→</span>
+          </Link>
+        </div>
 
-            <h2 className="mt-6 font-display text-[clamp(2.25rem,5vw,4.5rem)] leading-[0.98]">
-              Begin the
-              <br />
-              specification.
-            </h2>
-            <p className="mt-8 max-w-md text-[15px] leading-relaxed text-ink-foreground/70">
-              Tell us the project, the audience, and the timeline. A CDK specialist
-              responds with samples, datasheets, and the right distributor for your
-              location.
-            </p>
-            <Link
-              to="/contact-us"
-              className="mt-8 inline-flex items-center gap-3 border border-ink-foreground/40 px-6 py-3.5 text-[12px] font-medium uppercase tracking-[0.18em] text-ink-foreground transition-colors hover:bg-ink-foreground hover:text-ink"
-            >
-              Request Quote <span aria-hidden>→</span>
+        <div className="grid grid-cols-1 gap-10 py-10 text-sm leading-relaxed sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div>
+            <Link to="/" aria-label="CDK Integrated Industries home" className="inline-block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-foreground">
+              <img
+                src={footerLogoAsset.src}
+                alt={footerLogoAsset.alt}
+                width={footerLogoAsset.width}
+                height={footerLogoAsset.height}
+                className="h-12 w-auto md:h-16"
+              />
             </Link>
+            <p className="mt-4 text-ink-foreground/75">{text("global.nav.descriptor", "Tiles & Surfaces — Nigeria")}</p>
           </div>
 
-          <div className="grid gap-10 text-[14px] leading-relaxed md:col-span-7 md:grid-cols-3">
-            <div>
-              <p className="eyebrow !text-ink-foreground/60">Head Office</p>
-              <address className="mt-4 not-italic text-ink-foreground/85">
-                CDK Integrated Industries Ltd.
-                <br />
-                {CONTACT.addressLines.map((l) => (
-                  <span key={l}>
-                    {l}
-                    <br />
-                  </span>
-                ))}
-              </address>
-            </div>
-            <div>
-              <p className="eyebrow !text-ink-foreground/60">Direct</p>
-              <ul className="mt-4 space-y-1.5 text-ink-foreground/85">
-                {CONTACT.phones.map((p) => (
-                  <li key={p}>
-                    <a href={`tel:${p.replace(/\s/g, "")}`} className="hover:text-ink-foreground">
-                      {p}
-                    </a>
-                  </li>
-                ))}
-                <li>
-                  <a href={`mailto:${CONTACT.email}`} className="hover:text-ink-foreground">
-                    {CONTACT.email}
-                  </a>
-                </li>
-              </ul>
-              <p className="eyebrow mt-8 !text-ink-foreground/60">Downloads</p>
-              <ul className="mt-4 space-y-1.5 text-ink-foreground/85">
-                <li>
-                  <a href={CATALOGUE_PDF} target="_blank" rel="noreferrer" className="hover:text-ink-foreground">
-                    Tiles Catalogue (PDF)
-                  </a>
-                </li>
-                <li>
-                  <a href={TECH_SPEC_PDF} target="_blank" rel="noreferrer" className="hover:text-ink-foreground">
-                    Technical Specification (PDF)
-                  </a>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <p className="eyebrow !text-ink-foreground/60">Site</p>
-              <ul className="mt-4 space-y-1.5 text-ink-foreground/85">
-                <li><Link to="/" className="hover:text-ink-foreground">Home</Link></li>
-                <li><Link to="/collections" className="hover:text-ink-foreground">Collections</Link></li>
-                <li><Link to="/company" className="hover:text-ink-foreground">Company</Link></li>
-                <li><Link to="/projects" className="hover:text-ink-foreground">Our Projects</Link></li>
-                <li><Link to="/distributors" className="hover:text-ink-foreground">Distributors</Link></li>
-                <li><Link to="/tiles-calculator" className="hover:text-ink-foreground">Tile Calculator</Link></li>
-                <li><Link to="/faq" className="hover:text-ink-foreground">FAQ</Link></li>
-                <li><Link to="/blog" className="hover:text-ink-foreground">Blog</Link></li>
-                <li><Link to="/contact-us" className="hover:text-ink-foreground">Contact Us</Link></li>
-              </ul>
-              <p className="eyebrow mt-8 !text-ink-foreground/60">Featured</p>
-              <ul className="mt-4 space-y-1.5 text-ink-foreground/85">
-                {collections.slice(0, 4).map((c) => (
-                  <li key={c.slug}>
-                    <Link
-                      to="/collections/$slug"
-                      params={{ slug: c.slug }}
-                      className="hover:text-ink-foreground"
-                    >
-                      {c.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+          <div>
+            <h3 className="eyebrow !text-ink-foreground/60">{text("global.footer.company_label", "Company")}</h3>
+            <ul className="mt-4 space-y-2 text-ink-foreground/85">
+              {companyLinks.map((item) => <li key={item.href}><Link to={item.href} className={focusLink}>{item.label}</Link></li>)}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="eyebrow !text-ink-foreground/60">{text("global.footer.explore_label", "Explore")}</h3>
+            <ul className="mt-4 space-y-2 text-ink-foreground/85">
+              {exploreLinks.map((item) => <li key={item.href}><Link to={item.href} className={focusLink}>{item.label}</Link></li>)}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="eyebrow !text-ink-foreground/60">{text("global.footer.office_label", "Contact")}</h3>
+            <address className="mt-4 not-italic text-ink-foreground/85">
+              <span className="font-medium text-ink-foreground">{text("global.footer.office_name", "CDK Integrated Industries Ltd.")}</span><br />
+              {CONTACT.addressLines.map((line) => <span key={line}>{line}<br /></span>)}
+            </address>
+            <ul className="mt-3 space-y-1 text-ink-foreground/85">
+              {CONTACT.phones.map((phone) => <li key={phone}><a href={`tel:${phone.replace(/\s/g, "")}`} className={focusLink}>{phone}</a></li>)}
+              <li><a href={`mailto:${CONTACT.email}`} className={focusLink}>{CONTACT.email}</a></li>
+            </ul>
+            <Link to="/showrooms" className={`mt-3 inline-block text-ink-foreground/85 ${focusLink}`}>
+              {text("global.footer.showrooms_line", "Showrooms: Sagamu / Abuja")}
+            </Link>
           </div>
         </div>
 
-        <div className="mt-20 flex flex-col gap-6 border-t border-ink-foreground/15 pt-8 text-[11px] uppercase tracking-[0.16em] text-ink-foreground/55 md:flex-row md:items-center md:justify-between">
-          <span>© {new Date().getFullYear()} CDK Integrated Industries · A Chagoury Group Company</span>
-          <div className="flex flex-wrap gap-6">
-            <span>SON</span>
-            <span>MAN</span>
-            <span>NEPC</span>
-            <span>EN 14411 / ISO 13006</span>
-          </div>
+        <div className="border-t border-ink-foreground/15 pt-6 text-center text-xs text-ink-foreground/55 sm:text-left">
+          {copyright}
         </div>
       </div>
     </footer>

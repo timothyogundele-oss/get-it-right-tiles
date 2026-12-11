@@ -17,10 +17,17 @@ import { Route as ContactUsRouteImport } from './routes/contact-us'
 import { Route as DistributorsRouteImport } from './routes/distributors'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as ShowroomsRouteImport } from './routes/showrooms'
 import { Route as TilesCalculatorRouteImport } from './routes/tiles-calculator'
 import { Route as AdminProjectsRouteImport } from './routes/admin.projects'
 import { Route as CollectionsIndexRouteImport } from './routes/collections.index'
 import { Route as CollectionsSlugRouteImport } from './routes/collections.$slug'
+import { Route as CompendiumIndexRouteImport } from './routes/compendium.index'
+import { Route as CompendiumCareRouteImport } from './routes/compendium.care'
+import { Route as CompendiumColourAndSamplesRouteImport } from './routes/compendium.colour-and-samples'
+import { Route as CompendiumInstallationRouteImport } from './routes/compendium.installation'
+import { Route as CompendiumPackagingRouteImport } from './routes/compendium.packaging'
+import { Route as CompendiumTechnicalPerformanceRouteImport } from './routes/compendium.technical-performance'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -62,6 +69,11 @@ const ProjectsRoute = ProjectsRouteImport.update({
   path: '/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ShowroomsRoute = ShowroomsRouteImport.update({
+  id: '/showrooms',
+  path: '/showrooms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TilesCalculatorRoute = TilesCalculatorRouteImport.update({
   id: '/tiles-calculator',
   path: '/tiles-calculator',
@@ -82,6 +94,38 @@ const CollectionsSlugRoute = CollectionsSlugRouteImport.update({
   path: '/collections/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CompendiumIndexRoute = CompendiumIndexRouteImport.update({
+  id: '/compendium/',
+  path: '/compendium/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompendiumCareRoute = CompendiumCareRouteImport.update({
+  id: '/compendium/care',
+  path: '/compendium/care',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompendiumColourAndSamplesRoute =
+  CompendiumColourAndSamplesRouteImport.update({
+    id: '/compendium/colour-and-samples',
+    path: '/compendium/colour-and-samples',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CompendiumInstallationRoute = CompendiumInstallationRouteImport.update({
+  id: '/compendium/installation',
+  path: '/compendium/installation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompendiumPackagingRoute = CompendiumPackagingRouteImport.update({
+  id: '/compendium/packaging',
+  path: '/compendium/packaging',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompendiumTechnicalPerformanceRoute =
+  CompendiumTechnicalPerformanceRouteImport.update({
+    id: '/compendium/technical-performance',
+    path: '/compendium/technical-performance',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -92,10 +136,17 @@ export interface FileRoutesByFullPath {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/compendium/care': typeof CompendiumCareRoute
+  '/compendium/colour-and-samples': typeof CompendiumColourAndSamplesRoute
+  '/compendium/installation': typeof CompendiumInstallationRoute
+  '/compendium/packaging': typeof CompendiumPackagingRoute
+  '/compendium/technical-performance': typeof CompendiumTechnicalPerformanceRoute
   '/collections/': typeof CollectionsIndexRoute
+  '/compendium/': typeof CompendiumIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -106,10 +157,17 @@ export interface FileRoutesByTo {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/compendium/care': typeof CompendiumCareRoute
+  '/compendium/colour-and-samples': typeof CompendiumColourAndSamplesRoute
+  '/compendium/installation': typeof CompendiumInstallationRoute
+  '/compendium/packaging': typeof CompendiumPackagingRoute
+  '/compendium/technical-performance': typeof CompendiumTechnicalPerformanceRoute
   '/collections': typeof CollectionsIndexRoute
+  '/compendium': typeof CompendiumIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -121,10 +179,17 @@ export interface FileRoutesById {
   '/distributors': typeof DistributorsRoute
   '/faq': typeof FaqRoute
   '/projects': typeof ProjectsRoute
+  '/showrooms': typeof ShowroomsRoute
   '/tiles-calculator': typeof TilesCalculatorRoute
   '/admin/projects': typeof AdminProjectsRoute
   '/collections/$slug': typeof CollectionsSlugRoute
+  '/compendium/care': typeof CompendiumCareRoute
+  '/compendium/colour-and-samples': typeof CompendiumColourAndSamplesRoute
+  '/compendium/installation': typeof CompendiumInstallationRoute
+  '/compendium/packaging': typeof CompendiumPackagingRoute
+  '/compendium/technical-performance': typeof CompendiumTechnicalPerformanceRoute
   '/collections/': typeof CollectionsIndexRoute
+  '/compendium/': typeof CompendiumIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -137,10 +202,17 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
+    | '/compendium/care'
+    | '/compendium/colour-and-samples'
+    | '/compendium/installation'
+    | '/compendium/packaging'
+    | '/compendium/technical-performance'
     | '/collections/'
+    | '/compendium/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -151,10 +223,17 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
+    | '/compendium/care'
+    | '/compendium/colour-and-samples'
+    | '/compendium/installation'
+    | '/compendium/packaging'
+    | '/compendium/technical-performance'
     | '/collections'
+    | '/compendium'
   id:
     | '__root__'
     | '/'
@@ -165,10 +244,17 @@ export interface FileRouteTypes {
     | '/distributors'
     | '/faq'
     | '/projects'
+    | '/showrooms'
     | '/tiles-calculator'
     | '/admin/projects'
     | '/collections/$slug'
+    | '/compendium/care'
+    | '/compendium/colour-and-samples'
+    | '/compendium/installation'
+    | '/compendium/packaging'
+    | '/compendium/technical-performance'
     | '/collections/'
+    | '/compendium/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -180,10 +266,17 @@ export interface RootRouteChildren {
   DistributorsRoute: typeof DistributorsRoute
   FaqRoute: typeof FaqRoute
   ProjectsRoute: typeof ProjectsRoute
+  ShowroomsRoute: typeof ShowroomsRoute
   TilesCalculatorRoute: typeof TilesCalculatorRoute
   AdminProjectsRoute: typeof AdminProjectsRoute
   CollectionsSlugRoute: typeof CollectionsSlugRoute
+  CompendiumCareRoute: typeof CompendiumCareRoute
+  CompendiumColourAndSamplesRoute: typeof CompendiumColourAndSamplesRoute
+  CompendiumInstallationRoute: typeof CompendiumInstallationRoute
+  CompendiumPackagingRoute: typeof CompendiumPackagingRoute
+  CompendiumTechnicalPerformanceRoute: typeof CompendiumTechnicalPerformanceRoute
   CollectionsIndexRoute: typeof CollectionsIndexRoute
+  CompendiumIndexRoute: typeof CompendiumIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -244,6 +337,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/showrooms': {
+      id: '/showrooms'
+      path: '/showrooms'
+      fullPath: '/showrooms'
+      preLoaderRoute: typeof ShowroomsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/tiles-calculator': {
       id: '/tiles-calculator'
       path: '/tiles-calculator'
@@ -272,6 +372,48 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CollectionsSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/compendium/': {
+      id: '/compendium/'
+      path: '/compendium'
+      fullPath: '/compendium/'
+      preLoaderRoute: typeof CompendiumIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compendium/care': {
+      id: '/compendium/care'
+      path: '/compendium/care'
+      fullPath: '/compendium/care'
+      preLoaderRoute: typeof CompendiumCareRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compendium/colour-and-samples': {
+      id: '/compendium/colour-and-samples'
+      path: '/compendium/colour-and-samples'
+      fullPath: '/compendium/colour-and-samples'
+      preLoaderRoute: typeof CompendiumColourAndSamplesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compendium/installation': {
+      id: '/compendium/installation'
+      path: '/compendium/installation'
+      fullPath: '/compendium/installation'
+      preLoaderRoute: typeof CompendiumInstallationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compendium/packaging': {
+      id: '/compendium/packaging'
+      path: '/compendium/packaging'
+      fullPath: '/compendium/packaging'
+      preLoaderRoute: typeof CompendiumPackagingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/compendium/technical-performance': {
+      id: '/compendium/technical-performance'
+      path: '/compendium/technical-performance'
+      fullPath: '/compendium/technical-performance'
+      preLoaderRoute: typeof CompendiumTechnicalPerformanceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -284,10 +426,17 @@ const rootRouteChildren: RootRouteChildren = {
   DistributorsRoute: DistributorsRoute,
   FaqRoute: FaqRoute,
   ProjectsRoute: ProjectsRoute,
+  ShowroomsRoute: ShowroomsRoute,
   TilesCalculatorRoute: TilesCalculatorRoute,
   AdminProjectsRoute: AdminProjectsRoute,
   CollectionsSlugRoute: CollectionsSlugRoute,
+  CompendiumCareRoute: CompendiumCareRoute,
+  CompendiumColourAndSamplesRoute: CompendiumColourAndSamplesRoute,
+  CompendiumInstallationRoute: CompendiumInstallationRoute,
+  CompendiumPackagingRoute: CompendiumPackagingRoute,
+  CompendiumTechnicalPerformanceRoute: CompendiumTechnicalPerformanceRoute,
   CollectionsIndexRoute: CollectionsIndexRoute,
+  CompendiumIndexRoute: CompendiumIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
