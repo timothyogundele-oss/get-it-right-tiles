@@ -30,3 +30,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+docs/review/thumbs/
+desktop.ini
+Thumbs.db
+*.zip
+.env
+.env.*
+!.env.example
