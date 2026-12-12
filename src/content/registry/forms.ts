@@ -26,7 +26,7 @@ export const formsRegistry: RegistryEntry[] = [
     page: "global",
     group: "forms",
     maxLength: 400,
-    defaultValue: "Submitting opens your email app with this request addressed to CDK sales; nothing is sent until you press send in your mail client." as RegistryEntry["defaultValue"],
+    defaultValue: "We use the details you send only to respond to your enquiry." as RegistryEntry["defaultValue"],
   },
   {
     key: "forms.datasheet.name_label",
@@ -89,7 +89,7 @@ export const formsRegistry: RegistryEntry[] = [
     page: "global",
     group: "forms",
     maxLength: 100,
-    defaultValue: "Opening your email app" as RegistryEntry["defaultValue"],
+    defaultValue: "Thank you" as RegistryEntry["defaultValue"],
   },
   {
     key: "forms.datasheet.success_body",
@@ -98,7 +98,7 @@ export const formsRegistry: RegistryEntry[] = [
     page: "global",
     group: "forms",
     maxLength: 400,
-    defaultValue: "Your email client should now open with the request to {{contact_email}}. If nothing happens, write to us directly at [contact email]." as RegistryEntry["defaultValue"],
+    defaultValue: "Thank you. Your message has been received and the CDK team will be in touch." as RegistryEntry["defaultValue"],
   },
   {
     key: "forms.datasheet.edit",
@@ -107,7 +107,7 @@ export const formsRegistry: RegistryEntry[] = [
     page: "global",
     group: "forms",
     maxLength: 80,
-    defaultValue: "← Edit request" as RegistryEntry["defaultValue"],
+    defaultValue: "" as RegistryEntry["defaultValue"],
   },
   {
     key: "forms.datasheet.name_placeholder",
@@ -153,5 +153,23 @@ export const formsRegistry: RegistryEntry[] = [
     group: "forms",
     maxLength: 200,
     defaultValue: "Sector, square metres, target finishes…" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "forms.privacy_line",
+    label: "Privacy Line",
+    type: "longtext",
+    page: "global",
+    group: "forms",
+    maxLength: 200,
+    defaultValue: "We use the details you send only to respond to your enquiry." as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "forms.error_fallback",
+    label: "Error Fallback",
+    type: "longtext",
+    page: "global",
+    group: "forms",
+    maxLength: 500,
+    defaultValue: "We could not send your enquiry. Please try again, or contact CDK sales at sales@cdkindustries.com or +234 906 206 9918." as RegistryEntry["defaultValue"],
   },
 ];

@@ -60,6 +60,69 @@ export type Database = {
         }
         Relationships: []
       }
+      inquiries: {
+        Row: {
+          collection_slug: string | null
+          company: string | null
+          created_at: string
+          email: string
+          handled_at: string | null
+          handled_by: string | null
+          id: string
+          ip_hash: string | null
+          location: string | null
+          message: string
+          name: string
+          notes: string | null
+          notify_error: string | null
+          notified_at: string | null
+          phone: string | null
+          source_path: string | null
+          status: "new" | "contacted" | "closed"
+          type: "contact" | "datasheet"
+        }
+        Insert: {
+          collection_slug?: string | null
+          company?: string | null
+          created_at?: string
+          email: string
+          handled_at?: string | null
+          handled_by?: string | null
+          id?: string
+          ip_hash?: string | null
+          location?: string | null
+          message: string
+          name: string
+          notes?: string | null
+          notify_error?: string | null
+          notified_at?: string | null
+          phone?: string | null
+          source_path?: string | null
+          status?: "new" | "contacted" | "closed"
+          type: "contact" | "datasheet"
+        }
+        Update: {
+          collection_slug?: string | null
+          company?: string | null
+          created_at?: string
+          email?: string
+          handled_at?: string | null
+          handled_by?: string | null
+          id?: string
+          ip_hash?: string | null
+          location?: string | null
+          message?: string
+          name?: string
+          notes?: string | null
+          notify_error?: string | null
+          notified_at?: string | null
+          phone?: string | null
+          source_path?: string | null
+          status?: "new" | "contacted" | "closed"
+          type?: "contact" | "datasheet"
+        }
+        Relationships: []
+      }
       user_roles: {
         Row: {
           id: string

@@ -135,7 +135,7 @@ export const contactRegistry: RegistryEntry[] = [
     page: "contact",
     group: "contact",
     maxLength: 400,
-    defaultValue: "Submitting opens your email app with this message addressed to CDK sales — nothing is sent until you press send in your mail client." as RegistryEntry["defaultValue"],
+    defaultValue: "We use the details you send only to respond to your enquiry." as RegistryEntry["defaultValue"],
   },
   {
     key: "contact.form.name_label",
@@ -180,7 +180,7 @@ export const contactRegistry: RegistryEntry[] = [
     page: "contact",
     group: "contact",
     maxLength: 100,
-    defaultValue: "Opening your email app" as RegistryEntry["defaultValue"],
+    defaultValue: "Thank you" as RegistryEntry["defaultValue"],
   },
   {
     key: "contact.form.success_body",
@@ -189,7 +189,7 @@ export const contactRegistry: RegistryEntry[] = [
     page: "contact",
     group: "contact",
     maxLength: 500,
-    defaultValue: "Your email client should now open with this message addressed to {{contact_email}}. If nothing happens, write to us directly at [contact email]." as RegistryEntry["defaultValue"],
+    defaultValue: "Thank you. Your message has been received and the CDK team will be in touch." as RegistryEntry["defaultValue"],
   },
   {
     key: "contact.form.edit",
@@ -198,7 +198,7 @@ export const contactRegistry: RegistryEntry[] = [
     page: "contact",
     group: "contact",
     maxLength: 80,
-    defaultValue: "← Edit message" as RegistryEntry["defaultValue"],
+    defaultValue: "" as RegistryEntry["defaultValue"],
   },
   {
     key: "contact.details.phone.1",

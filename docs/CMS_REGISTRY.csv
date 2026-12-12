@@ -215,14 +215,14 @@ contact.details.address_label,contact-us,Details,text,Address,60,src/routes/cont
 contact.details.hours,contact-us,Details,longtext,"Factory and head office at Sagamu Interchange, Ogun State — open Monday to Friday, 8am–5pm; Saturday, 8am–2pm.",300,src/routes/contact-us.tsx,registry,4
 contact.form.section,contact-us,Form,text,02 — Send a message,100,src/routes/contact-us.tsx,registry,4
 contact.form.title,contact-us,Form,text,Tell us about your project.,180,src/routes/contact-us.tsx,registry,4
-contact.form.disclosure,contact-us,Form,longtext,Submitting opens your email app with this message addressed to CDK sales — nothing is sent until you press send in your mail client.,400,src/routes/contact-us.tsx,registry,4
+contact.form.disclosure,contact,contact,longtext,"""We use the details you send only to respond to your enquiry.""",400,src/routes/contact-us.tsx,registry,3
 contact.form.name_label,contact-us,Form,text,Full name,80,src/routes/contact-us.tsx,registry,4
 contact.form.email_label,contact-us,Form,text,Email,80,src/routes/contact-us.tsx,registry,4
 contact.form.phone_label,contact-us,Form,text,Phone,80,src/routes/contact-us.tsx,registry,4
 contact.form.message_label,contact-us,Form,text,Message *,80,src/routes/contact-us.tsx,registry,4
-contact.form.success_eyebrow,contact-us,Form,text,Opening your email app,100,src/routes/contact-us.tsx,registry,4
-contact.form.success_body,contact-us,Form,longtext,"Your email client should now open with this message addressed to {{contact_email}}. If nothing happens, write to us directly at [contact email].",500,src/routes/contact-us.tsx,registry,4
-contact.form.edit,contact-us,Form,text,← Edit message,80,src/routes/contact-us.tsx,registry,4
+contact.form.success_eyebrow,contact,contact,text,"""Thank you""",100,src/routes/contact-us.tsx,registry,3
+contact.form.success_body,contact,contact,longtext,"""Thank you. Your message has been received and the CDK team will be in touch.""",500,src/routes/contact-us.tsx,registry,3
+contact.form.edit,contact,contact,text,"""""",80,src/routes/contact-us.tsx,registry,3
 calculator.meta.title,tiles-calculator,SEO,text,Tile Calculator — CDK Integrated Industries,100,src/routes/tiles-calculator.tsx,registry,4
 calculator.meta.description,tiles-calculator,SEO,longtext,"Work out how many CDK porcelain tiles and cartons your room needs: select the tile size, enter the room area in square metres, add 10% wastage, and get the result.",300,src/routes/tiles-calculator.tsx,registry,4
 calculator.meta.og_title,tiles-calculator,SEO,text,CDK Tile Calculator,100,src/routes/tiles-calculator.tsx,registry,4
@@ -319,16 +319,16 @@ global.error.retry,shared,Errors,text,Try again,80,src/routes/__root.tsx,registr
 global.error.back,shared,Errors,text,Go back,80,src/routes/__root.tsx,registry,3
 forms.datasheet.eyebrow,shared,Datasheet form,text,Request datasheet · {{collection}},120,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.title,shared,Datasheet form,text,Send the technical pack.,150,src/components/site/DatasheetForm.tsx,registry,4
-forms.datasheet.disclosure,shared,Datasheet form,longtext,Submitting opens your email app with this request addressed to CDK sales; nothing is sent until you press send in your mail client.,400,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.disclosure,global,forms,longtext,"""We use the details you send only to respond to your enquiry.""",400,src/components/site/DatasheetForm.tsx,registry,3
 forms.datasheet.name_label,shared,Datasheet form,text,Full name,80,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.practice_label,shared,Datasheet form,text,Practice / company,100,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.email_label,shared,Datasheet form,text,Email,80,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.location_label,shared,Datasheet form,text,Project location,100,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.brief_label,shared,Datasheet form,text,Project brief,100,src/components/site/DatasheetForm.tsx,registry,4
 forms.datasheet.submit,shared,Datasheet form,text,Send request,80,src/components/site/DatasheetForm.tsx,registry,4
-forms.datasheet.success_eyebrow,shared,Datasheet form,text,Opening your email app,100,src/components/site/DatasheetForm.tsx,registry,4
-forms.datasheet.success_body,shared,Datasheet form,longtext,"Your email client should now open with the request to {{contact_email}}. If nothing happens, write to us directly at [contact email].",400,src/components/site/DatasheetForm.tsx,registry,4
-forms.datasheet.edit,shared,Datasheet form,text,← Edit request,80,src/components/site/DatasheetForm.tsx,registry,4
+forms.datasheet.success_eyebrow,global,forms,text,"""Thank you""",100,src/components/site/DatasheetForm.tsx,registry,3
+forms.datasheet.success_body,global,forms,longtext,"""Thank you. Your message has been received and the CDK team will be in touch.""",400,src/components/site/DatasheetForm.tsx,registry,3
+forms.datasheet.edit,global,forms,text,"""""",80,src/components/site/DatasheetForm.tsx,registry,3
 collections.concrete-stone.name,collections/concrete-stone,Identity,text,Concrete & Stone,100,src/data/collections.ts,registry,4
 collections.concrete-stone.effect,collections/concrete-stone,Identity,text,Concrete & Stone,100,src/data/collections.ts,registry,4
 collections.concrete-stone.tagline,collections/concrete-stone,Copy,text,Earth toned. Urban inspired.,180,src/data/collections.ts,registry,4
@@ -613,3 +613,5 @@ company.facilities.2.alt,company,company,text,"""Tiles on a roller conveyor feed
 company.facilities.3.alt,company,company,text,"""Entrance of the CDK Abuja Showroom""",34,src/lib/assets.ts,registry,3
 blog.technical,blog,blog,image,"{""src"":""/images/factory/factory-b.webp"",""alt"":""Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory""}",500,src/lib/assets.ts,registry,3
 home.heritage,home,home,image,"{""src"":""/images/factory/factory-c.webp"",""alt"":""Large-format white tiles on the production line""}",500,src/lib/assets.ts,registry,3
+forms.privacy_line,global,forms,longtext,"""We use the details you send only to respond to your enquiry.""",200,src/components/site/DatasheetForm.tsx,registry,3
+forms.error_fallback,global,forms,longtext,"""We could not send your enquiry. Please try again, or contact CDK sales at sales@cdkindustries.com or +234 906 206 9918.""",500,src/routes/contact-us.tsx,registry,3
