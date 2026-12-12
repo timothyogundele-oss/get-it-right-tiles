@@ -102,17 +102,17 @@ company.hero.eyebrow,company,Hero,text,Company,100,src/routes/company.tsx,regist
 company.hero.title,company,Hero,text,About Us.,150,src/routes/company.tsx,registry,4
 company.hero.subtitle,company,Hero,text,Best in the art of tiles.,180,src/routes/company.tsx,registry,4
 company.hero.body,company,Hero,longtext,"CDK Porcelain Tiles provide a versatile tiling solution for residential and commercial spaces — with contemporary designs and various sizes (600×1200, 600×600, 400×400, 300×600, 300×300) in matt, gloss, rustic, and polished finishes.",600,src/routes/company.tsx,registry,4
-company.hero.image,company,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/company.tsx,registry,7
+company.hero.image,company,company,image,"{""src"":""/images/factory/factory-d.webp"",""alt"":""Inside the CDK factory hall, with the tile finishing line""}",500,src/lib/assets.ts,registry,3
 company.applications.eyebrow,company,Applications,text,01 — Where CDK tiles belong,100,src/routes/company.tsx,registry,4
 company.applications.title,company,Applications,text,One body. Many rooms.,150,src/routes/company.tsx,registry,4
 company.applications.body.1,company,Applications,longtext,"In residential settings, these tiles enhance the living room, bedroom, bathroom, and kitchen — offering both aesthetics and comfort. In commercial spaces like offices, reception areas, lounges, and showrooms, they create a professional and lasting impression.",700,src/routes/company.tsx,registry,4
 company.applications.body.2,company,Applications,longtext,"Furthermore, CDK Porcelain Tiles are ideal for high-traffic areas — hotels, malls, hospitals, and schools — thanks to their durability and contemporary designs. They surpass international standards, ensuring longevity and easy maintenance, making them a dependable choice for any space.",700,src/routes/company.tsx,registry,4
 company.facilities.1.label,company,Facilities,text,factory — Sagamu plant placeholder,100,src/routes/company.tsx,registry,4
-company.facilities.1.image,company,Facilities,image,"{""src"":null,""alt"":""Verified factory image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.facilities.1.image,company,company,image,"{""src"":""/images/factory/factory-a.webp"",""alt"":""Tile moving along a finishing line in the CDK factory""}",500,src/lib/assets.ts,registry,3
 company.facilities.2.label,company,Facilities,text,production line placeholder,100,src/routes/company.tsx,registry,4
-company.facilities.2.image,company,Facilities,image,"{""src"":null,""alt"":""Verified production line image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.facilities.2.image,company,company,image,"{""src"":""/images/factory/factory-b.webp"",""alt"":""Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory""}",500,src/lib/assets.ts,registry,3
 company.facilities.3.label,company,Facilities,text,showroom placeholder,100,src/routes/company.tsx,registry,4
-company.facilities.3.image,company,Facilities,image,"{""src"":null,""alt"":""Verified showroom image needed; existing slot is a placeholder""}",500,src/routes/company.tsx,registry,7
+company.facilities.3.image,company,company,image,"{""src"":""/images/showrooms/abuja/abuja-01.webp"",""alt"":""Entrance of the CDK Abuja Showroom""}",500,src/lib/assets.ts,registry,3
 company.mission.section,company,Mission,text,02 — Mission & Vision,100,src/routes/company.tsx,registry,4
 company.mission.title,company,Mission,text,What we are here to do.,150,src/routes/company.tsx,registry,4
 company.mission.label,company,Mission,text,Mission,60,src/routes/company.tsx,registry,4
@@ -180,7 +180,7 @@ blog.meta.og_description,blog,SEO,text,"Technical guidance, project notes and ne
 blog.hero.eyebrow,blog,Hero,text,Journal,100,src/routes/blog.tsx,registry,4
 blog.hero.title,blog,Hero,text,Notes from the factory floor.,180,src/routes/blog.tsx,registry,4
 blog.hero.intro,blog,Hero,longtext,"The CDK journal — technical guidance, project notes and trade news from our Sagamu plant. The first stories are in preparation; nothing is published until it is verified.",500,src/routes/blog.tsx,registry,4
-blog.hero.image,blog,Hero,image,"{""src"":null,""alt"":""Hero image to select from reviewed room-image library""}",500,src/routes/blog.tsx,registry,7
+blog.hero.image,blog,blog,image,"{""src"":""/images/factory/factory-a.webp"",""alt"":""Tile moving along a finishing line in the CDK factory""}",500,src/lib/assets.ts,registry,3
 blog.topics.1.category,blog,Topics,text,Technical,80,src/routes/blog.tsx,table,5
 blog.topics.1.title,blog,Topics,text,Why 0.5% water absorption decides whether a tile survives,180,src/routes/blog.tsx,table,5
 blog.topics.1.body,blog,Topics,longtext,The single specification that separates porcelain from ordinary ceramic — and what EN 14411 / ISO 13006 testing actually proves.,500,src/routes/blog.tsx,table,5
@@ -608,3 +608,8 @@ contact.form.submit,contact-us,Form,link,"{""label"":""Prepare email"",""href"":
 faq.contact.email,faq,Contact,link,"{""label"":""{{contact_email}}"",""href"":""mailto:{{contact_email}}""}",300,src/routes/faq.tsx,registry,3
 blog.cta.email,blog,CTA,link,"{""label"":""Email {{contact_email}}"",""href"":""mailto:{{contact_email}}""}",300,src/routes/blog.tsx,registry,4
 calculator.sizes,tiles-calculator,Calculator configuration,list-item,"[{""id"":""300x300"",""label"":""300 × 300"",""w"":300,""h"":300,""pcsPerBox"":null},{""id"":""300x600"",""label"":""300 × 600"",""w"":300,""h"":600,""pcsPerBox"":null},{""id"":""400x400"",""label"":""400 × 400"",""w"":400,""h"":400,""pcsPerBox"":null},{""id"":""600x600"",""label"":""600 × 600"",""w"":600,""h"":600,""pcsPerBox"":4},{""id"":""600x1200"",""label"":""600 × 1200"",""w"":600,""h"":1200,""pcsPerBox"":2}]",0,src/lib/tiles-calculator.ts,code-only,4
+company.facilities.1.alt,company,company,text,"""Tile moving along a finishing line in the CDK factory""",53,src/lib/assets.ts,registry,3
+company.facilities.2.alt,company,company,text,"""Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory""",79,src/lib/assets.ts,registry,3
+company.facilities.3.alt,company,company,text,"""Entrance of the CDK Abuja Showroom""",34,src/lib/assets.ts,registry,3
+blog.technical,blog,blog,image,"{""src"":""/images/factory/factory-b.webp"",""alt"":""Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory""}",500,src/lib/assets.ts,registry,3
+home.heritage,home,home,image,"{""src"":""/images/factory/factory-c.webp"",""alt"":""Large-format white tiles on the production line""}",500,src/lib/assets.ts,registry,3

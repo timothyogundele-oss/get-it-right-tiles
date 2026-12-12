@@ -16,3 +16,4 @@ Compendium stand-in images are placeholders; Abuja photos 02-06 are stand-ins
 Move Compendium body text into the CMS registry (CMS phase 4); real photos to replace Compendium stand-ins
 Prune unused global.footer.* registry keys in CMS phase 4
 Register calculator copy and prune old calculator keys in CMS phase 4
+Confirm the factory photos show the Sagamu plant and correct captions if the process stage names are known

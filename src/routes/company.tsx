@@ -3,6 +3,8 @@ import { PageHero } from "@/components/site/PageHero";
 import { Nav } from "@/components/site/Nav";
 import { Footer } from "@/components/site/Footer";
 import { ImageSlot } from "@/components/site/ImageSlot";
+import { ShowroomGallery } from "@/components/site/ShowroomGallery";
+import { factoryImages } from "@/lib/assets";
 
 export const Route = createFileRoute("/company")({
   head: () => ({
@@ -68,12 +70,55 @@ function CompanyPage() {
               maintenance, making them a dependable choice for any space.
             </p>
           </div>
-        <ImageSlot slot="company.applications" className="mt-8 md:col-span-12" />
+        <ImageSlot
+          slot="company.applications"
+          ratio="16 / 3"
+          objectPosition="center bottom"
+          className="mt-8 md:col-span-12"
+        />
         </div>
-        <div className="mt-20 grid gap-px border-y border-border bg-border md:grid-cols-3">
-          <ImageSlot slot="company.facility.factory" className="bg-background" />
-          <ImageSlot slot="company.facility.production-line" className="bg-background" />
-          <ImageSlot slot="company.facility.showroom" className="bg-background" />
+        <div className="max-frame container-edge mt-20 grid gap-5 sm:gap-6 md:grid-cols-3">
+          {[
+            { slot: "company.facility.factory" as const, title: "Factory — Sagamu plant" },
+            { slot: "company.facility.production-line" as const, title: "Production line" },
+            { slot: "company.facility.showroom" as const, title: "CDK Abuja Showroom" },
+          ].map(({ slot, title }) => (
+            <figure
+              key={slot}
+              className="group overflow-hidden border border-border bg-background transition duration-300 hover:-translate-y-1 hover:border-foreground/30 hover:shadow-lg motion-reduce:transform-none motion-reduce:transition-none"
+            >
+              <div className="overflow-hidden">
+                <ImageSlot
+                  slot={slot}
+                  className="transition-transform duration-500 group-hover:scale-[1.025] motion-reduce:transform-none motion-reduce:transition-none"
+                />
+              </div>
+              <figcaption className="border-t border-border px-5 py-4">
+                <p className="text-sm font-medium tracking-[0.02em]">{title}</p>
+                <p className="mt-1 text-xs text-muted-foreground">CDK Integrated Industries</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+        <div className="max-frame container-edge mt-8">
+          <ShowroomGallery
+            showroomName="CDK factory"
+            buttonLabel="View the factory"
+            showCover={false}
+            images={[factoryImages.a, factoryImages.b, factoryImages.c, factoryImages.d].map((image, index) => ({
+              key: `factory.photo.${index + 1}`,
+              ordinal: index + 1,
+              src: image.src,
+              thumb: image.thumb,
+              alt: image.alt,
+              caption: image.caption,
+              enabled: true,
+              isPlaceholder: false,
+              width: image.width,
+              height: image.height,
+              position: image.position,
+            }))}
+          />
         </div>
       </section>
 

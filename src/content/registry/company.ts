@@ -136,9 +136,8 @@ export const companyRegistry: RegistryEntry[] = [
     group: "company",
     maxLength: 500,
     defaultValue: {
-  "src": null,
-  "alt": "Verified factory image needed; existing slot is a placeholder",
-  "isPlaceholder": true
+  "src": "/images/factory/factory-a.webp",
+  "alt": "Tile moving along a finishing line in the CDK factory"
 } as RegistryEntry["defaultValue"],
   },
   {
@@ -158,9 +157,8 @@ export const companyRegistry: RegistryEntry[] = [
     group: "company",
     maxLength: 500,
     defaultValue: {
-  "src": null,
-  "alt": "Verified production line image needed; existing slot is a placeholder",
-  "isPlaceholder": true
+  "src": "/images/factory/factory-b.webp",
+  "alt": "Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory"
 } as RegistryEntry["defaultValue"],
   },
   {
@@ -180,9 +178,8 @@ export const companyRegistry: RegistryEntry[] = [
     group: "company",
     maxLength: 500,
     defaultValue: {
-  "src": null,
-  "alt": "Verified showroom image needed; existing slot is a placeholder",
-  "isPlaceholder": true
+  "src": "/images/showrooms/abuja/abuja-01.webp",
+  "alt": "Entrance of the CDK Abuja Showroom"
 } as RegistryEntry["defaultValue"],
   },
   {
@@ -396,6 +393,33 @@ export const companyRegistry: RegistryEntry[] = [
 } as RegistryEntry["defaultValue"],
   },
   {
+    key: "company.facilities.1.alt",
+    label: "Alt",
+    type: "text",
+    page: "company",
+    group: "company",
+    maxLength: 53,
+    defaultValue: "Tile moving along a finishing line in the CDK factory" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "company.facilities.2.alt",
+    label: "Alt",
+    type: "text",
+    page: "company",
+    group: "company",
+    maxLength: 79,
+    defaultValue: "Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory" as RegistryEntry["defaultValue"],
+  },
+  {
+    key: "company.facilities.3.alt",
+    label: "Alt",
+    type: "text",
+    page: "company",
+    group: "company",
+    maxLength: 34,
+    defaultValue: "Entrance of the CDK Abuja Showroom" as RegistryEntry["defaultValue"],
+  },
+  {
     key: "company.applications",
     label: "Applications",
     type: "image",
@@ -403,24 +427,6 @@ export const companyRegistry: RegistryEntry[] = [
     group: "company",
     maxLength: 500,
     defaultValue: { src: imageSlotAssets["company.applications"].src, alt: imageSlotAssets["company.applications"].alt || imageSlotAssets["company.applications"].label, isPlaceholder: imageSlotAssets["company.applications"].isPlaceholder } as RegistryEntry["defaultValue"],
-  },
-  {
-    key: "company.facility.factory",
-    label: "Factory",
-    type: "image",
-    page: "company",
-    group: "company",
-    maxLength: 500,
-    defaultValue: { src: imageSlotAssets["company.facility.factory"].src, alt: imageSlotAssets["company.facility.factory"].alt || imageSlotAssets["company.facility.factory"].label, isPlaceholder: imageSlotAssets["company.facility.factory"].isPlaceholder } as RegistryEntry["defaultValue"],
-  },
-  {
-    key: "company.facility.production-line",
-    label: "Production Line",
-    type: "image",
-    page: "company",
-    group: "company",
-    maxLength: 500,
-    defaultValue: { src: imageSlotAssets["company.facility.production-line"].src, alt: imageSlotAssets["company.facility.production-line"].alt || imageSlotAssets["company.facility.production-line"].label, isPlaceholder: imageSlotAssets["company.facility.production-line"].isPlaceholder } as RegistryEntry["defaultValue"],
   },
   {
     key: "company.facility.showroom",

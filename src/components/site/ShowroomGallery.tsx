@@ -4,9 +4,13 @@ import type { ShowroomImage } from "@/data/showrooms";
 export function ShowroomGallery({
   showroomName,
   images,
+  buttonLabel = "View showroom interior",
+  showCover = true,
 }: {
   showroomName: string;
   images: ShowroomImage[];
+  buttonLabel?: string;
+  showCover?: boolean;
 }) {
   const enabledImages = images.filter((image) => image.enabled);
   const [open, setOpen] = useState(false);
@@ -61,7 +65,7 @@ export function ShowroomGallery({
 
   return (
     <>
-      <button
+      {showCover && <button
         ref={triggerRef}
         type="button"
         onClick={() => {
@@ -80,8 +84,9 @@ export function ShowroomGallery({
           style={{ objectPosition: enabledImages[0].position ?? "center" }}
           className="aspect-[16/9] w-full object-cover transition-transform duration-300 hover:scale-[1.02] motion-reduce:transition-none"
         />
-      </button>
+      </button>}
       <button
+        ref={showCover ? undefined : triggerRef}
         type="button"
         onClick={() => {
           setActiveIndex(0);
@@ -89,7 +94,7 @@ export function ShowroomGallery({
         }}
         className="mt-4 inline-flex border-b border-foreground pb-1 text-sm font-medium"
       >
-        View showroom interior
+        {buttonLabel}
       </button>
 
       <dialog

@@ -132,7 +132,10 @@ export const blogRegistry: RegistryEntry[] = [
     page: "blog",
     group: "blog",
     maxLength: 500,
-    defaultValue: { src: imageSlotAssets["blog.technical"].src, alt: imageSlotAssets["blog.technical"].alt || imageSlotAssets["blog.technical"].label, isPlaceholder: imageSlotAssets["blog.technical"].isPlaceholder } as RegistryEntry["defaultValue"],
+    defaultValue: {
+  "src": "/images/factory/factory-b.webp",
+  "alt": "Tiles on a roller conveyor feeding a multi-level buffer unit in the CDK factory"
+} as RegistryEntry["defaultValue"],
   },
   {
     key: "blog.projects",

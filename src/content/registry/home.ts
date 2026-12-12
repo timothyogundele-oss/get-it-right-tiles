@@ -994,6 +994,18 @@ export const homeRegistry: RegistryEntry[] = [
 ] as RegistryEntry["defaultValue"],
   },
   {
+    key: "home.heritage",
+    label: "Heritage",
+    type: "image",
+    page: "home",
+    group: "home",
+    maxLength: 500,
+    defaultValue: {
+  "src": "/images/factory/factory-c.webp",
+  "alt": "Large-format white tiles on the production line"
+} as RegistryEntry["defaultValue"],
+  },
+  {
     key: "home.audience.homeowner",
     label: "Homeowner",
     type: "image",
@@ -1046,15 +1058,6 @@ export const homeRegistry: RegistryEntry[] = [
     group: "home",
     maxLength: 500,
     defaultValue: { src: imageSlotAssets["home.projects.residential"].src, alt: imageSlotAssets["home.projects.residential"].alt || imageSlotAssets["home.projects.residential"].label, isPlaceholder: imageSlotAssets["home.projects.residential"].isPlaceholder } as RegistryEntry["defaultValue"],
-  },
-  {
-    key: "home.heritage",
-    label: "Heritage",
-    type: "image",
-    page: "home",
-    group: "home",
-    maxLength: 500,
-    defaultValue: { src: imageSlotAssets["home.heritage"].src, alt: imageSlotAssets["home.heritage"].alt || imageSlotAssets["home.heritage"].label, isPlaceholder: imageSlotAssets["home.heritage"].isPlaceholder } as RegistryEntry["defaultValue"],
   },
   {
     key: "home.catalogue-band",

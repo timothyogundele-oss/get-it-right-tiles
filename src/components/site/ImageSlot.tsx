@@ -4,10 +4,12 @@ export function ImageSlot({
   slot,
   className = "",
   ratio = "4 / 3",
+  objectPosition = "center",
 }: {
   slot: ImageSlotKey;
   className?: string;
   ratio?: string;
+  objectPosition?: string;
 }) {
   const asset = imageSlotAssets[slot];
 
@@ -32,6 +34,7 @@ export function ImageSlot({
         width={800}
         height={600}
         loading="lazy"
+        style={{ objectPosition }}
         className="h-full w-full object-cover"
       />
     </figure>
